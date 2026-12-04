@@ -1,0 +1,36 @@
+name: PCM ENF-001 development validation
+
+on:
+  push:
+    branches:
+      - dev/portable
+    paths:
+      - 'tools/pcm_integrity.py'
+      - 'contracts/pcm-integrity-v1.schema.json'
+      - 'tests/test_pcm_integrity.py'
+      - 'docs/PCM-ENF-001_IMPLEMENTATION.md'
+      - '.github/workflows/pcm-integrity-dev.yml'
+      - 'ci/pcm-meta-required-check-template.yml'
+  pull_request:
+    branches:
+      - dev/portable
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  structural-unit-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout development candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Python and git versions
+        run: python3 --version && git --version
+      - name: Run offline synthetic Git-fixture tests
+        run: python3 -m unittest discover -s tests -p 'test_pcm_integrity.py' -v
+      - name: Compile validator
+        run: python3 -m py_compile tools/pcm_integrity.py

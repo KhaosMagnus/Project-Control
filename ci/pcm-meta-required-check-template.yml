@@ -1,0 +1,45 @@
+# PREPARED TEMPLATE ONLY: NOT DEPLOYED TO meta/project-control.
+# This file intentionally cannot become a required check without authorized
+# migration of control/*.json and a separately approved branch-ruleset change.
+name: PCM control-state integrity (prepared template)
+
+on:
+  pull_request:
+    branches:
+      - meta/project-control
+
+permissions:
+  contents: read
+
+jobs:
+  control-state-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Obtain proposed control tree and its base
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          path: proposed-control
+      # REQUIRED OWNER-AUTHORIZED DEPLOYMENT STEP:
+      # Replace the next placeholder with the independently QA-accepted
+      # *full commit SHA* containing the exact validator, tests and schema.
+      # Never load executable validation code from the untrusted PR HEAD.
+      - name: Trusted validator checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: REPLACE_WITH_QA_ACCEPTED_DEV_COMMIT_SHA
+          persist-credentials: false
+          path: trusted-validator
+      - name: Check exact Git source and event scope
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          cd proposed-control
+          git fetch --no-tags origin "$PR_BASE" "$PR_HEAD"
+          events=$(git diff --name-only --no-renames "$PR_BASE" "$PR_HEAD" -- | grep -E '^control/events/[^/]+\.json$' || true)
+          test "$(printf '%s\n' "$events" | sed '/^$/d' | wc -l)" -eq 1 || { echo 'Exactly one control event per commit is required by ENF-001 MVP'; exit 1; }
+          python3 ../trusted-validator/tools/pcm_integrity.py --repo . --base "$PR_BASE" --head "$PR_HEAD" --event "$events"

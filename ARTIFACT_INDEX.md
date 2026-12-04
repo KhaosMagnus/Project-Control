@@ -152,3 +152,8 @@ Dev snapshot `dev/portable@e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, parent `6d
 - **Chat/instance evidence census:** `audits/PCM-STATE-INTEGRITY-002_ISOLATION_AND_CHAT_CENSUS_2026-12-04.md`, classify chat counts as unknown unless verifiable. No external-chat active-count claim.
 - **Current handoff:** corrected `PCM-IDQA-001 / IQA-008` registered and owner-copy instruction supplied in originating conversation; **not yet dispatched, no reviewer ACK**.
 - **Technical enforcement:** `OPEN / NOT IMPLEMENTED`; required CI check/ruleset update not made. Do not elevate policy to tested control.
+
+
+## PCM-STATE-INTEGRITY-002 — Published control readback
+
+- Exact publication/readback receipt: `operations/PCM-STATE-INTEGRITY-002_PUBLICATION_READBACK_2026-12-04.md` (resolve at this containing control revision). It attests two conditional commits and 9/9 blob readback. **No technical required-check enforcement** is claimed.

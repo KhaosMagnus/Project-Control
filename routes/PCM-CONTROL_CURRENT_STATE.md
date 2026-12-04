@@ -41,3 +41,6 @@ The root/identity/ledger repair was published at `meta/project-control@6b897e46f
 - [Chat/instance census and limitations](../audits/PCM-STATE-INTEGRITY-002_ISOLATION_AND_CHAT_CENSUS_2026-12-04.md): PCM-002 current logical coordinator, PCM-IDQA-001 unbound seat, PCM-001 historical, historic reviewer-chat counts unknown.
 - [Portable proposed amendment](https://github.com/KhaosMagnus/Project-Control/blob/91f6171d7c9d9c0eb9d9ab9e45c695c5eead7968/planning/reliability/PCM-STATE-INTEGRITY-002_PORTABLE_SUCCESSOR_CHANGE_PROPOSAL_2026-12-04.md): design-only, not merged into R8, not implemented/adopted, v1.0 remains frozen.
 - **Engineering blocker:** the active `R-META` ruleset provides deletion/non-fast-forward/linear-history protection but no required automated control-state integrity check. Next separate authorized engineering task: implement and independently test control validator, then enforce required check; until then `AUTOMATED_PREVENTION_UNVERIFIED`.
+
+
+**Reliability publication receipt:** [PCM-STATE-INTEGRITY-002_PUBLICATION_READBACK_2026-12-04.md](../operations/PCM-STATE-INTEGRITY-002_PUBLICATION_READBACK_2026-12-04.md). Portable change remains **PROPOSED**, local coordinator procedure is **EFFECTIVE**, required CI/status protection remains **PENDING**. Use the actual GitHub revision containing this pointer, not a stale conversational snapshot.

@@ -143,3 +143,12 @@ Dev snapshot `dev/portable@e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, parent `6d
 - **Verified:** 14/14 exact Git blobs and unchanged `main` / `dev/portable` at the readback cut.
 - **Receipt:** `operations/PCM-CONTROL-TRUTH-001_PUBLICATION_READBACK_2026-12-04.md` in this subsequent governance commit; check its actual Git blob and containing SHA after publication.
 - **Status:** CT-01..CT-08 corrected for the observed registry/index deficiency. CT-09..CT-24 remain open/qualified and are not silently accepted.
+
+
+## PCM-STATE-INTEGRITY-002 — Source-truth reliability / 2026-12-04
+
+- **Portable successor change design:** `dev/portable@91f6171d7c9d9c0eb9d9ab9e45c695c5eead7968:planning/reliability/PCM-STATE-INTEGRITY-002_PORTABLE_SUCCESSOR_CHANGE_PROPOSAL_2026-12-04.md` — blob `8a287d6610b5bb4c97dab06d15fa6a489a572f3e`; 10 proposed rules, 15 nonexecuted acceptance scenarios; **not adopted**.
+- **Local governance reliability policy:** `policies/PCM-STATE-INTEGRITY-002_LOCAL_CONTROL_RELIABILITY_POLICY_2026-12-04.md` in this containing control commit; **owner-directed coordinator procedure, not GitHub ruleset or automation**.
+- **Chat/instance evidence census:** `audits/PCM-STATE-INTEGRITY-002_ISOLATION_AND_CHAT_CENSUS_2026-12-04.md`, classify chat counts as unknown unless verifiable. No external-chat active-count claim.
+- **Current handoff:** corrected `PCM-IDQA-001 / IQA-008` registered and owner-copy instruction supplied in originating conversation; **not yet dispatched, no reviewer ACK**.
+- **Technical enforcement:** `OPEN / NOT IMPLEMENTED`; required CI check/ruleset update not made. Do not elevate policy to tested control.

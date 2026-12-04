@@ -43,3 +43,12 @@ La formulación MAJOR/MINOR/PATCH del borrador precedente sigue siendo propuesta
 | Main, v1.0, security rulesets, integration/release, other project adoptants | **NOT GRANTED BY CURRENT DIRECTIVE** | require their own competent authorization |
 
 **New logical recipient identity:** `PCM-IDQA-001` allocated for the already-authorized `PCM-P1-VNEXT-DES-008-IQA-008` seat, initial status `ASSIGNED_NOT_STARTED`. No real chat, human identity or independent QA is certified by the allocation.
+
+
+## PCM-STATE-INTEGRITY-002 — Local operating correction and portable proposal / 2026-12-04
+
+**Authority:** Owner explicitly directed correction of the protocol and practice to stop missing handoffs and out-of-sync Project Control source truth. This is a **direct Owner instruction observed by PCM-002**; GitHub is a secondary transcription for readers without the original turn.
+
+**Disposition:** `OWNER_DIRECTED_LOCAL_RELIABILITY_PROCEDURE` applies prospectively to the coordinator's existing authorized documentary operations: effective instance/assignment registration, synchronized ledgers, copy-ready handoffs in the same user-visible return, readback, no false closure. It does not constitute permission for other GitHub writes absent their grants.
+
+**Portable standard:** `PCM-STATE-INTEGRITY-002` ten proposed invariants and fifteen unexecuted tests on `dev/portable`; `DESIGN PROPOSAL / QA NOT DONE / NO OWNER VERSION ACCEPTANCE / NO ADOPTION`. No supersession of frozen v1.0. `R-META` prevents deletion/non-fast-forward but lacks a required state-integrity CI check. Separate implementation/security/ruleset authorization and actual QA needed to make automated prevention claim.

@@ -118,3 +118,10 @@ OWNER GRANTED (local): activar desarrollo del estándar en `dev/portable`, nacid
 | PCM-GOV-AUTHREQ R2 | historical focused dual QA reported DESIGN PASS (CONDITIONAL) in 2026-11-30 local improvement audit, sources not all publicly mirrored | archived R2 and older packet paths; report originals external/local | NOT NORMLY ADOPTED; pending provenance/custody and Owner normative decision |
 
 **Historic entries from the 2026-11-22 ledger above remain preserved as observed at their own date; e.g. an old `NEXT: re-QA` may have been superseded by later evidence. Never silently elevate historic reports to grants or QA gate satisfaction.**
+
+
+## PCM-STATE-INTEGRITY-002 — Owner-directed reliability remediation / 2026-12-04
+
+**Owner instruction (direct in originating conversation, secondary attributed to external GitHub readers):** make the master control store a real current source of truth; always provide a usable copy-ready external handoff; diagnose isolation/record drift; correct protocol design prospectively rather than perpetually blocking. **Status:** local operating procedure established as `policies/PCM-STATE-INTEGRITY-002_LOCAL_CONTROL_RELIABILITY_POLICY_2026-12-04.md`; portable successor **design proposed** in `dev/portable@91f6171d7c9d9c0eb9d9ab9e45c695c5eead7968` (not adopted). No authority to rewrite frozen v1.0 or pretend an untested CI check exists.
+
+**Current state:** IQA-008 recipient `PCM-IDQA-001` remains `ASSIGNED_NOT_STARTED`; corrected GitHub handoff exists; owner-mediated external delivery and actual ACK/QA pending. Physical count of active chats is `UNKNOWN` beyond this coordinator conversation. **Next:** owner dispatch, Control tracks ACK/results; independently request narrowly scoped engineering authorization for a required status check before claiming future state drift is mechanically impossible.

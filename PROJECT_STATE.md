@@ -109,3 +109,12 @@ Owner-approved `dev/portable` created from `main@6d6f3639bc0cb84bc76845ad66f859e
 **Next accountable action:** verify exact instance/assignment/route after this commit; Owner may route the corrective IQA-008 handoff to the single actual reviewer conversation, which must ACK its logical `PCM-IDQA-001` identity and disclose access/independence. No QA PASS or acceptance is inferred from registration alone. R5 implementation plan may be prepared separately; implementation writes are not granted.
 
 **Governance invariant for current operations:** synchronize evidence, decision, assignment/instance state, ledger and index in one authorized conditional control publication, or record `STATE_SYNC_PENDING`. This is a coordinator working procedure, not a new revision of portable v1.0.
+
+
+## STATE-TRUTH RELIABILITY CHANGE — PCM-STATE-INTEGRITY-002 / 2026-12-04
+
+- **Effective local coordinator rule:** `policies/PCM-STATE-INTEGRITY-002_LOCAL_CONTROL_RELIABILITY_POLICY_2026-12-04.md`. Every material event and handoff must be reconciled with identities, decisions, ledgers, index and next owner before declaring closeout. Same-response copy-ready dispatch is mandatory for external transfer.
+- **Portable design proposal:** `dev/portable@91f6171d7c9d9c0eb9d9ab9e45c695c5eead7968:planning/reliability/PCM-STATE-INTEGRITY-002_PORTABLE_SUCCESSOR_CHANGE_PROPOSAL_2026-12-04.md`, Git blob `8a287d6610b5bb4c97dab06d15fa6a489a572f3e`, `NOT ADOPTED / NO QA`. R8 and R5 bytes unchanged.
+- **Enforcement:** `POLICY_ONLY / TECHNICAL_REQUIRED_CHECK_NOT_INSTALLED`. Ruleset R-META currently deletion/non-fast-forward/linear-history, not required integrity CI. No guarantee of future automatic prevention yet.
+- **Chat census:** one current accountable logical coordinator PCM-002, one assigned-not-started reviewer PCM-IDQA-001, one historical PCM-001 predecessor; seven vNEXT QA report artifacts are **not** seven proven active chats. Actual external chat total `UNKNOWN`. See `audits/PCM-STATE-INTEGRITY-002_ISOLATION_AND_CHAT_CENSUS_2026-12-04.md`.
+- **Next:** owner may send already prepared IQA-008 message to new reviewer; after ACK, coordinator records effective binding/result under authorized control write. Future engineering gate needs its own authorization, validator/test/requisite status check and independent verification.

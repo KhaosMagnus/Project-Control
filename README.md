@@ -20,3 +20,12 @@ Status: PROVISIONAL — NO EXECUTABLE AUTHORITY.
 No new authority, release, or adoption is activated by this genesis.
 This branch holds documentary governance only; product files and tests belong on `main`.
 Do not merge `meta/project-control` into `main` or vice versa.
+
+
+## Control-state reliability — PCM-STATE-INTEGRITY-002
+
+- [Owner-directed local reliability policy](policies/PCM-STATE-INTEGRITY-002_LOCAL_CONTROL_RELIABILITY_POLICY_2026-12-04.md)
+- [Chat and logical-instance census](audits/PCM-STATE-INTEGRITY-002_ISOLATION_AND_CHAT_CENSUS_2026-12-04.md)
+- [Effective current control-state route](routes/PCM-CONTROL_CURRENT_STATE.md)
+
+A registered logical reviewer does not prove an active chat. Control-state sync is now a required coordinator procedure; **technical CI/ruleset enforcement remains pending**, and the portable successor change proposal is not yet accepted.

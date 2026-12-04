@@ -33,3 +33,11 @@ When recording a future authorized decision, grant, reviewer assignment, QA rece
 ## Publication evidence — reconciled checkpoint
 
 The root/identity/ledger repair was published at `meta/project-control@6b897e46f4450cfe97b89749bb0697cbccb5f398` and underwent exact blob readback. [Immutable execution receipt](../operations/PCM-CONTROL-TRUTH-001_PUBLICATION_READBACK_2026-12-04.md) records the 6 additions / 8 updates / 14-of-14 verification. Check this route's own containing commit to resolve its current state; the receipt is not Owner authentication or a new review.
+
+
+## Effective reliability improvement — PCM-STATE-INTEGRITY-002 / 2026-12-04
+
+- [Current local integrity and handoff operating policy](../policies/PCM-STATE-INTEGRITY-002_LOCAL_CONTROL_RELIABILITY_POLICY_2026-12-04.md): same-revision identity/ledger/route reconciliation before closing work; copy-ready Owner dispatch in the current reply; reliable Git readback. **POLICY ONLY, not automatically enforced.**
+- [Chat/instance census and limitations](../audits/PCM-STATE-INTEGRITY-002_ISOLATION_AND_CHAT_CENSUS_2026-12-04.md): PCM-002 current logical coordinator, PCM-IDQA-001 unbound seat, PCM-001 historical, historic reviewer-chat counts unknown.
+- [Portable proposed amendment](https://github.com/KhaosMagnus/Project-Control/blob/91f6171d7c9d9c0eb9d9ab9e45c695c5eead7968/planning/reliability/PCM-STATE-INTEGRITY-002_PORTABLE_SUCCESSOR_CHANGE_PROPOSAL_2026-12-04.md): design-only, not merged into R8, not implemented/adopted, v1.0 remains frozen.
+- **Engineering blocker:** the active `R-META` ruleset provides deletion/non-fast-forward/linear-history protection but no required automated control-state integrity check. Next separate authorized engineering task: implement and independently test control validator, then enforce required check; until then `AUTOMATED_PREVENTION_UNVERIFIED`.

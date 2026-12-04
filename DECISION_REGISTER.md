@@ -52,3 +52,16 @@ La formulación MAJOR/MINOR/PATCH del borrador precedente sigue siendo propuesta
 **Disposition:** `OWNER_DIRECTED_LOCAL_RELIABILITY_PROCEDURE` applies prospectively to the coordinator's existing authorized documentary operations: effective instance/assignment registration, synchronized ledgers, copy-ready handoffs in the same user-visible return, readback, no false closure. It does not constitute permission for other GitHub writes absent their grants.
 
 **Portable standard:** `PCM-STATE-INTEGRITY-002` ten proposed invariants and fifteen unexecuted tests on `dev/portable`; `DESIGN PROPOSAL / QA NOT DONE / NO OWNER VERSION ACCEPTANCE / NO ADOPTION`. No supersession of frozen v1.0. `R-META` prevents deletion/non-fast-forward but lacks a required state-integrity CI check. Separate implementation/security/ruleset authorization and actual QA needed to make automated prevention claim.
+
+
+---
+
+## ENF-002 — Decisión y no-decisiones / 2026-12-04
+
+- **Decision ID:** `PCM-STATE-INTEGRITY-002 / ENF-002`.
+- **Issued by:** Owner (mensaje directo recibido en conversación del coordinador PCM-002; registro externo `SECONDARY_ATTRIBUTED`).
+- **GRANTED:** publicación documental exclusivamente en `meta/project-control` del resultado exacto ENF-001, sus commits y CI; reconciliación de estado, ledgers, índice y ruta; comprobación de unicidad/alta de una instancia lógica de QA técnica, handoff autocontenido y despacho copiable en respuesta; expected-head, no-force, readback.
+- **QA assignment:** `PCM-STATE-INTEGRITY-002-ENF-001-IQA-001`; receptor nuevo `PCM-TQA-001` (rol `INDEPENDENT_TECHNICAL_QA`); `ASSIGNED_NOT_STARTED` en esta revisión. **La decisión de preparar el encargo no demuestra entrega, ACK, identidad real ni verdict.**
+- **NOT GRANTED:** ninguna escritura en `main` o `dev/portable`, ni cambios de código, permisos, rulesets, CI requerido, implementación, integración, release, adopciones, aceptación de ENF-001 o aceptación del diseño R8/IMP-07.
+- **Current objective status:** `ENF-001 DEVELOPMENT CI PASS / READBACK VERIFIED`, pero `TECHNICAL_QA_PENDING / META_REQUIRED_CHECK_NOT_DEPLOYED`. Actos de integración/aceptación futuros separados.
+- **Source/technical evidence:** `decisions/PCM-STATE-INTEGRITY-002_ENF-002_OWNER_GRANT_TRANSCRIPTION_2026-12-04.md`, `operations/PCM-STATE-INTEGRITY-002_ENF-002_ENF-001_READBACK_AND_GATES_2026-12-04.md`, run `47313745092`.

@@ -157,3 +157,23 @@ Dev snapshot `dev/portable@e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, parent `6d
 ## PCM-STATE-INTEGRITY-002 — Published control readback
 
 - Exact publication/readback receipt: `operations/PCM-STATE-INTEGRITY-002_PUBLICATION_READBACK_2026-12-04.md` (resolve at this containing control revision). It attests two conditional commits and 9/9 blob readback. **No technical required-check enforcement** is claimed.
+
+
+---
+
+## ENF-002 — Evidencia, QA técnica e identidad nueva / 2026-12-04
+
+| Objeto | Fuente congelada | Estado |
+|---|---|---|
+| ENF-001 código | `dev/portable@31c78939da93fc512880cf332e15ed9b0917e733` | exact implementation; `tools/pcm_integrity.py` blob `fb7a3a5000bca2dde10aee798cbef4c6b0b0d52f` |
+| Esquema ENF-001 | mismo commit `contracts/pcm-integrity-v1.schema.json` blob `313882def196b6b51cab71e57b59591b3c8e0b16` | experimental JSON schema |
+| Tests ENF-001 | mismo commit `tests/test_pcm_integrity.py` blob `3320a58422a0cc8b30ed933f1264d264be35e46a` | 23 local tests asserted in original receipt |
+| CI developmental | mismo commit workflow blob `4271284e2dfcf5fe0d5bf292cfa2f1c8aaabca05`; run `47313745092` | GitHub action `completed/success`; not required on meta |
+| Technical receipt | `dev/portable@a4db7829ad4851bf43752643ac6042f3b0fc25b3:evidence/PCM-ENF-001_GITHUB_CI_AND_PUBLICATION_RECEIPT_2026-12-04.md` blob `3e911b60a9d9e83b904a427cb4561acf46190661` | exact source, no QA acceptance |
+| ENF-002 grant | `decisions/PCM-STATE-INTEGRITY-002_ENF-002_OWNER_GRANT_TRANSCRIPTION_2026-12-04.md` | secondary Owner-message transcription |
+| ENF-002 verification | `operations/PCM-STATE-INTEGRITY-002_ENF-002_ENF-001_READBACK_AND_GATES_2026-12-04.md` | coordinator technical readback, not independent QA |
+| Technical QA recipient | `records/instances/PCM-STATE-INTEGRITY-002_ENF-002_PCM-TQA-001_FIRST_ASSIGNMENT_2026-12-04.md`; `INSTANCE_REGISTRY.md` | `PCM-TQA-001 ASSIGNED_NOT_STARTED` |
+| Technical QA handoff | `handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_READ_ONLY_2026-12-04.md` | prepared, Owner-mediated delivery, not yet dispatched |
+| R8 IQA-008 incoming text | Owner-conversation original not yet published | `REPORTED DESIGN PASS`, not archived/accepted by this operation |
+
+All new ENF-002 meta paths above are resolved at the **single containing governance commit**, which must be read back after a conditional branch update. No false inference of a required GitHub status check or acceptance of the technical candidate.

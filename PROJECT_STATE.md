@@ -118,3 +118,17 @@ Owner-approved `dev/portable` created from `main@6d6f3639bc0cb84bc76845ad66f859e
 - **Enforcement:** `POLICY_ONLY / TECHNICAL_REQUIRED_CHECK_NOT_INSTALLED`. Ruleset R-META currently deletion/non-fast-forward/linear-history, not required integrity CI. No guarantee of future automatic prevention yet.
 - **Chat census:** one current accountable logical coordinator PCM-002, one assigned-not-started reviewer PCM-IDQA-001, one historical PCM-001 predecessor; seven vNEXT QA report artifacts are **not** seven proven active chats. Actual external chat total `UNKNOWN`. See `audits/PCM-STATE-INTEGRITY-002_ISOLATION_AND_CHAT_CENSUS_2026-12-04.md`.
 - **Next:** owner may send already prepared IQA-008 message to new reviewer; after ACK, coordinator records effective binding/result under authorized control write. Future engineering gate needs its own authorization, validator/test/requisite status check and independent verification.
+
+
+---
+
+## ENF-002 — Proyección actualizada, 2026-12-04
+
+**Control revision:** commit que contiene esta actualización; inspeccionar HEAD real para acciones futuras. **Owner decision:** `PCM-STATE-INTEGRITY-002 / ENF-002 — GRANTED`, fuente directa en conversación PCM-002, transcripción secundaria en `decisions/PCM-STATE-INTEGRITY-002_ENF-002_OWNER_GRANT_TRANSCRIPTION_2026-12-04.md`.
+
+- **ENF-001 TECHNICAL CANDIDATE:** implementación exacta `dev/portable@31c78939da93fc512880cf332e15ed9b0917e733`; recibo posterior `dev/portable@a4db7829ad4851bf43752643ac6042f3b0fc25b3`. GitHub Actions run `47313745092` directamente observado `completed/success` con head exacto y job `structural-unit-tests` `success`. Informe de autor: `23/23` pruebas locales PASS. **No hay TECHNICAL QA independiente ni aceptación del Owner.**
+- **QA técnica:** `PCM-TQA-001`, nueva instancia lógica `INDEPENDENT_TECHNICAL_QA`, asignación `PCM-STATE-INTEGRITY-002-ENF-001-IQA-001`; `ASSIGNED_NOT_STARTED / NO ACK / NOT DISPATCHED`. El Owner puede entregar el encargo autocontenido publicado, pero su entrega no se supone realizada por el commit.
+- **Gobierno del producto:** `main` no alterado; `dev/portable` no alterado por ENF-002. `meta/project-control` solo actualización documental condicionada.
+- **ENFORCEMENT:** `NOT DEPLOYED / NOT TECHNICALLY ENFORCED`. El actual `meta/project-control` utiliza Markdown; el validador espera JSON estructurado y su CI experimental vive en dev. Ruleset `R-META` no exige status check de integridad. Requiere migración o adaptador fiel, QA, autorización e instalación verificada.
+- **Recibo original IQA-008 (fuera del alcance sustantivo ENF-002):** en la conversación del Owner se recibió texto atribuido a `PCM-IDQA-001` que declara `DESIGN PASS` para R8 SHA-256 `f3ae14dd9b43424b9c3d186a274cc677693e5d2a8e57a5f20ba8a508f3b83768`. **`INBOUND_REPORTED / ORIGINAL_NOT_ARCHIVED_IN_GITHUB / GOVERNANCE_DISPOSITION_PENDING`**. Esta nota no altera la aceptación de R8/IMP-07 ni acredita la identidad técnica del remitente; requiere recepción y custodia del informe original en operación propia.
+- **Next:** Owner despacha QA técnica a un chat real y el receptor ACK; PCM-002 registra la devolución/competencia/resultado bajo grant aplicable. La migración y required-check necesitan permisos e ingeniería separados, no inferidos.

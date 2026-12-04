@@ -44,3 +44,18 @@ The root/identity/ledger repair was published at `meta/project-control@6b897e46f
 
 
 **Reliability publication receipt:** [PCM-STATE-INTEGRITY-002_PUBLICATION_READBACK_2026-12-04.md](../operations/PCM-STATE-INTEGRITY-002_PUBLICATION_READBACK_2026-12-04.md). Portable change remains **PROPOSED**, local coordinator procedure is **EFFECTIVE**, required CI/status protection remains **PENDING**. Use the actual GitHub revision containing this pointer, not a stale conversational snapshot.
+
+
+---
+
+## ENF-002 — Current technical validator gate and transfer route / 2026-12-04
+
+**ENF-001 candidate exact:** `dev/portable@31c78939da93fc512880cf332e15ed9b0917e733`, source code blob `fb7a3a5000bca2dde10aee798cbef4c6b0b0d52f`, schema `313882def196b6b51cab71e57b59591b3c8e0b16`, test suite `3320a58422a0cc8b30ed933f1264d264be35e46a`. Later receipt `dev/portable@a4db7829ad4851bf43752643ac6042f3b0fc25b3`. [GitHub Actions run 47313745092](https://github.com/KhaosMagnus/Project-Control/actions/runs/47313745092) `completed/success` for candidate commit; independent technical QA pending.
+
+**Instance / assignment:** `PROJECT_CONTROL_MASTER/PCM-TQA-001`, `INDEPENDENT_TECHNICAL_QA`, `ASSIGNED_NOT_STARTED / ACTOR_NOT_VERIFIED`; `PCM-STATE-INTEGRITY-002-ENF-001-IQA-001`. [Registered handoff](../handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_READ_ONLY_2026-12-04.md), [instance event](../records/instances/PCM-STATE-INTEGRITY-002_ENF-002_PCM-TQA-001_FIRST_ASSIGNMENT_2026-12-04.md), [Owner grant transcription](../decisions/PCM-STATE-INTEGRITY-002_ENF-002_OWNER_GRANT_TRANSCRIPTION_2026-12-04.md).
+
+**Technical limits:** the current governance store remains Markdown, the validator expects structured JSON, the template is not installed on the governance branch, and `R-META` does not require an integrity check. Status `NOT_ENFORCED`, not a deployable gate. [Evidence and blockers](../operations/PCM-STATE-INTEGRITY-002_ENF-002_ENF-001_READBACK_AND_GATES_2026-12-04.md).
+
+**Next action:** coordinator must give Owner a **copy-ready transport message** with this exact source/target/assignment and frozen GitHub link. Owner routes to one actual technical reviewer chat. Recipient ACK and independent report, when returned, require their own authoritative control reconciliation. An earlier `PCM-IDQA-001` (R8 design QA) is a different logical assignment.
+
+**IQA-008 external return:** owner-conversation text attributed to `PCM-IDQA-001` reports DESIGN PASS on the exact R8 SHA, but its original is not archived in this ENF-002 control publication; no automatic Owner acceptance or IMP-07 adoption.

@@ -125,3 +125,16 @@ OWNER GRANTED (local): activar desarrollo del estándar en `dev/portable`, nacid
 **Owner instruction (direct in originating conversation, secondary attributed to external GitHub readers):** make the master control store a real current source of truth; always provide a usable copy-ready external handoff; diagnose isolation/record drift; correct protocol design prospectively rather than perpetually blocking. **Status:** local operating procedure established as `policies/PCM-STATE-INTEGRITY-002_LOCAL_CONTROL_RELIABILITY_POLICY_2026-12-04.md`; portable successor **design proposed** in `dev/portable@91f6171d7c9d9c0eb9d9ab9e45c695c5eead7968` (not adopted). No authority to rewrite frozen v1.0 or pretend an untested CI check exists.
 
 **Current state:** IQA-008 recipient `PCM-IDQA-001` remains `ASSIGNED_NOT_STARTED`; corrected GitHub handoff exists; owner-mediated external delivery and actual ACK/QA pending. Physical count of active chats is `UNKNOWN` beyond this coordinator conversation. **Next:** owner dispatch, Control tracks ACK/results; independently request narrowly scoped engineering authorization for a required status check before claiming future state drift is mechanically impossible.
+
+
+---
+
+## ENF-002 — Registro de solicitud y ejecución / 2026-12-04
+
+**`PCM-STATE-INTEGRITY-002 / ENF-001`:** Owner previamente GRANTED desarrollo y pruebas limitadas a `dev/portable`. Publicado `31c78939da93fc512880cf332e15ed9b0917e733` con 7 archivos nuevos; recibo `a4db7829ad4851bf43752643ac6042f3b0fc25b3`. GitHub Actions run `47313745092` `completed/success`, job `structural-unit-tests` `success` y código exacto sin cambios. Estado `DEV_TESTED / META_STATE_SYNC_RECONCILED_BY_ENF-002 / INDEPENDENT_QA_PENDING / NOT_ENFORCED`. Evidencia primaria técnica GitHub; texto de grant Owner secundario para lector externo.
+
+**`PCM-STATE-INTEGRITY-002 / ENF-002`:** Owner GRANTED exclusivamente reconciliación documental en meta, identidad lógica única de QA técnica e instrucción de solo lectura, con readback y entrega de texto copiable. Registro de fuente: `decisions/PCM-STATE-INTEGRITY-002_ENF-002_OWNER_GRANT_TRANSCRIPTION_2026-12-04.md`. Publicación de estos documentos no equivale a un despacho.
+
+**`PCM-STATE-INTEGRITY-002-ENF-001-IQA-001`:** nueva revisión técnica pendiente. Emisor `PCM-002`, destinatario `PCM-TQA-001`, `ASSIGNED_NOT_STARTED`, control/identidad registrados en el mismo commit. `OWNER_TO_SEND_HANDOFF / ACK_NOT_RECEIVED / REPORT_PENDING`. No se le confiere permiso para modificar GitHub ni emitir aceptación del Owner.
+
+**Observación de entrada ajena al alcance de QA técnica:** retorno de IQA-008 sobre R8 recibido en conversación Owner como texto atribuido, dictamen declarado `DESIGN PASS`; no está publicado ni conciliado como informe original bajo este grant `ENF-002`. Estado `REPORT_RECEIVED_UNARCHIVED / NOT_OWNER_ACCEPTED`. Debe tramitarse bajo su propio gate de evidencia.

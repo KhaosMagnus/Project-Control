@@ -25,3 +25,10 @@
 | IMPLEMENTER / INTEGRATOR / RELEASE_PUBLISHER | NOT_ASSIGNABLE_FROM_THIS_REPAIR | no appointment or authorization created | separate grant required |
 
 **Note:** PCM-001's previous active label below/above refers to its **historical cut**, not current coordinator status. Separate `role_id`, `instance_id`, `assignment_id`, conversation and actor. A QA report cannot be treated as independent merely because role/model IDs differ.
+
+
+---
+
+## ENF-002 — Rol acotado de QA técnica / 2026-12-04
+
+**Role ID:** `INDEPENDENT_TECHNICAL_QA`. Instancia lógica registrada `PCM-TQA-001`; único encargo actual `PCM-STATE-INTEGRITY-002-ENF-001-IQA-001` sobre commit de código `31c78939da93fc512880cf332e15ed9b0917e733`. Solo lectura de GitHub, pruebas locales descartables, análisis técnico y reporte al Owner → PCM-002. No modificaciones GitHub, diseño/aceptación por el Owner, cambios de permisos, integración, releases, adopciones, QA de R8 ni autorización de futuros encargos. La separación de rol no certifica independencia humana. `ASSIGNED_NOT_STARTED` hasta ACK verificable; ver `INSTANCE_REGISTRY.md` y la instrucción completa enlazada en el índice.

@@ -31,3 +31,19 @@ PCM-001 (provisional) created `dev/portable` from main `6d6f3639bc0cb84bc76845ad
 - **IQA-008 corrected handoff:** `handoffs/PCM-P1-VNEXT-DES-008_IQA-008_IDENTITY_CORRECTED_R1_2026-12-04.md`. Sender `PCM-002`; target logical instance `PCM-IDQA-001`; assignment `PCM-P1-VNEXT-DES-008-IQA-008`; only after verifying current revision, actor routing and recipient eligibility. `ASSIGNED_NOT_STARTED` is **not** `ACTIVE` or proof of an established chatbot.
 - **Historical QA:** Seven vNEXT reports IQA-001..007 and earlier external QA do not carry independently verified per-chat instance IDs. Mark `HISTORICAL_INSTANCE_ID_UNVERIFIED`; no synthetic retro-registration or independence claim.
 - **Responsibility:** Owner controls scope, appointment when reserved and release/adoption; PCM-002 coordinates within explicitly granted operations. The reviewer cannot publish its own registration or grant rights.
+
+
+---
+
+## ENF-002 — Nueva instancia lógica de QA técnica / 2026-12-04
+
+| Project ID | Instance ID | Role ID | Lifecycle | Encargo y autoridad |
+|---|---|---|---|---|
+| PROJECT_CONTROL_MASTER | **`PCM-TQA-001`** | `INDEPENDENT_TECHNICAL_QA` | **`ASSIGNED_NOT_STARTED`, actor y chat `NOT_VERIFIED`** | `PCM-STATE-INTEGRITY-002-ENF-001-IQA-001`, Owner `ENF-002 — GRANTED`, estrictamente QA técnica de solo lectura del commit `31c78939da93fc512880cf332e15ed9b0917e733` |
+
+- **Unique key:** `PROJECT_CONTROL_MASTER + PCM-TQA-001`; no coincidencia en `INSTANCE_REGISTRY` al corte `8b792b0d6dde593306a8c7e7f7747941a5433382`. GitHub code search devolvió 0 coincidencias; no sustituye la verificación final del registro al despachar.
+- **Source instance:** `PCM-002`, actualmente responsable de la coordinación documental autorizada. No hereda autoridad para juzgar su propia implementación como QA independiente.
+- **Original registration evidence:** `records/instances/PCM-STATE-INTEGRITY-002_ENF-002_PCM-TQA-001_FIRST_ASSIGNMENT_2026-12-04.md`. La revisión de registro efectiva es el commit que contiene este bloque.
+- **Handoff:** `handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_READ_ONLY_2026-12-04.md` (mismo commit de gobierno).
+- **Boundaries:** registro de una plaza lógica no crea una nueva sesión, cuenta, humano, identidad acreditada, prueba de independencia o ACK. `PCM-IDQA-001` (IQA-008) es **otra instancia y encargo**, sin modificación de su estado por ENF-002.
+- **Next:** Owner envía el mensaje copiable de ENF-002 al revisor elegido; el receptor verifica identidad y devuelve ACK; PCM-002 reconcilia bajo una autorización aplicable antes de declararlo `ACTIVE`.

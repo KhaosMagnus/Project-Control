@@ -28,3 +28,8 @@
 When recording a future authorized decision, grant, reviewer assignment, QA receipt or publication, reconcile its original evidence, ID, scope, effective state, ledger/index and next owner in the **same guarded control operation**, or explicitly leave `STATE_SYNC_PENDING` with a route to completion. Do not report closed on publication of a disconnected artifact. `EXPECTED_HEAD`, scoped writes, actual commit/tree/blob readback and preserved history are required for Git operations.
 
 **Current next handoff:** Owner routes IQA-008 to a real independent reviewer conversation only after verifying the registered target seat and corrected handoff. PCM-002 independently updates the binding/ACK state under allowed control-write authority, then receives the QA report. No release or implementation action is inferred.
+
+
+## Publication evidence — reconciled checkpoint
+
+The root/identity/ledger repair was published at `meta/project-control@6b897e46f4450cfe97b89749bb0697cbccb5f398` and underwent exact blob readback. [Immutable execution receipt](../operations/PCM-CONTROL-TRUTH-001_PUBLICATION_READBACK_2026-12-04.md) records the 6 additions / 8 updates / 14-of-14 verification. Check this route's own containing commit to resolve its current state; the receipt is not Owner authentication or a new review.

@@ -135,3 +135,11 @@ Dev snapshot `dev/portable@e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, parent `6d
 | Corrected IQA-008 handoff R1 | `handoffs/PCM-P1-VNEXT-DES-008_IQA-008_IDENTITY_CORRECTED_R1_2026-12-04.md` (containing corrective commit) | `PCM-002` → `PCM-IDQA-001`, status ASSIGNED_NOT_STARTED, not dispatched |
 | Root state repair / audit | `audits/PCM-CONTROL-TRUTH-001_GOVERNANCE_RECONCILIATION_AUDIT_2026-12-04.md`, `records/instances/PCM-CONTROL-TRUTH-001_INSTANCE_CONTINUITY_AND_IQA008_2026-12-04.md`, `inventory/PCM-CONTROL-TRUTH-001_GAP_REGISTER_2026-12-04.md` | content authored by current coordinator, not independent QA acceptance |
 | Local source backlog | SHA-256 inventory in gap register, not exported as part of this control repair | classified prospective metadata; do not assume persistence of isolated local bytes |
+
+
+## PCM-CONTROL-TRUTH-001 — Publication readback / 2026-12-04
+
+- **Published root reconciliation:** `meta/project-control@6b897e46f4450cfe97b89749bb0697cbccb5f398` (six new control records, eight root/routing updates, zero deletions).
+- **Verified:** 14/14 exact Git blobs and unchanged `main` / `dev/portable` at the readback cut.
+- **Receipt:** `operations/PCM-CONTROL-TRUTH-001_PUBLICATION_READBACK_2026-12-04.md` in this subsequent governance commit; check its actual Git blob and containing SHA after publication.
+- **Status:** CT-01..CT-08 corrected for the observed registry/index deficiency. CT-09..CT-24 remain open/qualified and are not silently accepted.

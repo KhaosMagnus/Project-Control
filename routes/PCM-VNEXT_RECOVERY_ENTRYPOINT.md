@@ -1,31 +1,13 @@
-# PCM-VNEXT — Single recovery entrypoint (staged proposal)
+# PCM vNEXT — Stable recovery entrypoint
 
-**Status at preparation:** LOCAL STAGING / NOT YET PUBLISHED. Not itself evidence that listed GitHub writes occurred.
+**Current operational route:** [PCM-VNEXT_RECOVERY_ENTRYPOINT-R2.md](PCM-VNEXT_RECOVERY_ENTRYPOINT-R2.md) in the same immutable Git revision as this file. Always resolve `refs/heads/meta/project-control` to a full commit SHA, open this entrypoint at that commit, then follow R2 and verify referenced sources.
 
-**Authority boundaries:** Owner accepted `PCM-P1-VNEXT-DES-005 / R5` as a DESIGN (G-C). R6 and R7 are unaccepted candidate successors, respectively IQA-006 and IQA-007 = DESIGN REVISE. The IMP-07 dynamic-instance proposal is not adopted. Neither G-C nor the proposed archive authorizes implementation, integration, release, alteration of v1.0, or adoption in other projects.
+**State after documented G-PUB-A (2026-12-04):** documentary publication completed and 18/18 source files verified. [Publication receipt](../operations/PCM-CENTRALIZATION-001_PUBLICATION_RETURN.md) is pinned at `65f9533e5dc49b07b643f8254f4789e7846713f1` (Git blob `e0e9f1cea97acda9edc1464882d234316e999d2e`). Do **not** request a second G-PUB-A publication.
 
-## Retrieval procedure for any LLM (no prior conversation required)
+**External recovery audits:** both report `RECOVERY CAPABILITY PASS` and `DOCUMENTARY CONSISTENCY REVISE`, subject to their different independence and retrieval limits. Their exact original reports are linked from R2. The historical verdicts remain unchanged; existence of this revised entrypoint is not independent re-QA PASS.
 
-1. Open GitHub repository `KhaosMagnus/Project-Control` and resolve **current** refs `dev/portable` and `meta/project-control` to full commit SHAs. The historical intake heads were `e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6` and `c5f23b9b1533e616a1593d2b74ae35beb696f026` respectively. Those are **historic baselines, not promised live heads**.
-2. On `dev/portable`, read `planning/vnext/README.md` and the exact artifacts for DES-005 R5, DES-007 R7 and IMP-07; check complete file hash and Git blob at the observed pinned revision.
-3. On `meta/project-control`, read IQA-005 (DESIGN PASS of R5), IQA-006 (DESIGN REVISE of R6), IQA-007 (DESIGN REVISE of R7), and the G-C decision record. Do not treat the archive of a QA report as proof that its candidate is approved or that a specific QA gate is satisfied.
-4. **Current documentary blocker:** R7 has two material findings from IQA-007: N01 (grant specific to B may be ONE_SHOT, still available), N02 (§12 candidate-gate targeting incorrectly refers to R6). Handoff the correction to an authorized author; do not auto-generate R8 or assume a further QA decision.
-5. The original §12 and v1.0 bootstrap remain at historical immutable sources on `dev/portable`. Keep all other adoptants on their own pinned protocol. `main` is not the documentary work branch.
-6. Distinguish *document exists*, *readback verified*, *QA verdict*, *Owner acceptance*, *implementation permission*, *release*, and *adoption*. No statement transfers between stages by default.
-7. If GitHub access returns 404, state the access limitation and verify repo/permissions/locator; **do not** ask the Owner to transport a ZIP as the standard remedy. Use a trusted read-only access route or a bounded exception with original SHA attestation.
+**Product status:** R5 accepted by the Owner for **design only**. R7 is a proposed successor with `DESIGN REVISE` and open N01/N02. IMP-07 is a scope proposal, not adopted. There is **no** implementation, integration, release or new R8 authority created by this pointer.
 
-## Authority and provenance
+**Historical route preserved:** the previous text of this same path is available at immutable commit `65f9533e5dc49b07b643f8254f4789e7846713f1`, Git blob `79e3378cbabc734e9a159948e038c3aa9dd1c617`. Its `LOCAL STAGING` and `Next decision` sections describe the preparatory state and are superseded operationally by R2. No frozen file is silently rewritten; Git history and pins preserve both.
 
-- `OWNER ACCEPTED` message in this conversation explicitly fixes G-C for DES-005 R5 (SHA-256 `25e0618857fb42d71a1c74157c9b977d55954feab944c6d9bb409b667ada47ea`). The record in GitHub would be a *secondary transcription* of the original turn unless the original platform source is separately verifiable. It must say so.
-- IQA independent reports identify their exact reviewed inputs and bounded conclusions. The reviewer and author are role-separated; no unsupported inference of independent humans.
-- Proposed archival paths and this route require actual publication grant and readback; no artifact here conveys that grant.
-
-## File map and proof
-
-`planning/vnext/` and `planning/imp07/` are product-design staging on `dev/portable`.
-`reviews/vnext/`, `decisions/` and `routes/` are local governance records on `meta/project-control`.
-Exact source checksums and intended paths are in the separately prepared `PCM-CENTRALIZATION-001_SOURCE_TO_GITHUB_MANIFEST.csv`, whose entry rows are not published-source claims.
-
-## Next decision
-
-Authorize a *bounded, additive, public documentary ingest* with separate paths, no deletion, no overwrite, no writes on `main`, no changes to frozen bootstrap or current GitHub rulesets. The publisher must first inspect the current HEADs, verify publicability of exact bytes, then perform guarded writes and readback every resulting blob; on mismatch or `UNKNOWN`, STOP and reconcile before retry. Prepare a final publication receipt in a later authorized additive commit, with the real GitHub commit/blob IDs.
+**Authority provenance:** this update was prepared under the Owner's bounded `PCM-CENTRALIZATION-001 / G-PUB-B` grant, received in the originating conversation. The document is a secondary record of that grant, not an externally authenticated Owner signature. Publication is established by the containing commit and subsequent readback, not by a claim in this file.

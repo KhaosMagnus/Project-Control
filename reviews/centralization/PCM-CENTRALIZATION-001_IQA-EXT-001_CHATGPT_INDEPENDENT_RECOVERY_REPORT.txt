@@ -1,0 +1,92 @@
+# PCM-CENTRALIZATION-001_IQA-EXT-001_INDEPENDENT_RECOVERY_REPORT
+
+| Campo | Resultado |
+|---|---|
+| Encargo | `PCM-CENTRALIZATION-001-IQA-EXT-001` |
+| Evaluador | Instancia de ChatGPT/Codex que emite este informe. Independencia y exposición previa declaradas en §1. |
+| Fecha de observación | 4 de diciembre de 2026 |
+| Repositorio | `KhaosMagnus/Project-Control` |
+| Alcance ejecutado | Recuperación documental, comparación de commits, verificación de bytes y análisis de autoridad. Todas las operaciones sobre GitHub fueron de lectura. |
+| **A. RECOVERY CAPABILITY** | **PASS** para la recuperación documental desde GitHub mediante la conexión disponible. La prueba estricta con una instancia sin conocimiento previo sigue abierta. |
+| **B. DOCUMENTARY CONSISTENCY** | **REVISE**. El estado del diseño es reconstruible, pero la instrucción de «siguiente decisión» del punto de entrada ya estaba superada en el propio commit congelado. |
+
+**Estado recuperado.** R5 es el diseño exacto cuya aceptación por el Owner consta en GitHub, con procedencia secundaria para el acto del Owner. R7 es el último candidato documentado y recibió `DESIGN REVISE`. La publicación documental G-PUB-A ya ocurrió. El expediente permite identificar la corrección que corresponde proponer y quién debe autorizarla. No encontré en los documentos examinados un despacho vigente para producir R8, implementar R5 ni adoptar IMP-07.
+
+## 1. Independencia, acceso y procedimiento real
+
+**Sí tenía conocimiento previo parcial.** El entorno de esta instancia incluía referencias históricas a Project Control y a encargos IQA anteriores, incluido IQA-007. Por tanto, este ejercicio acredita recuperación desde GitHub, pero no certifica una prueba ciega. Tampoco se estableció que la conexión utilizara una cuenta distinta de la del publicador. Los hechos, dictámenes y hashes que siguen se obtuvieron de GitHub o se calcularon sobre los bytes recuperados. No consulté conversaciones, expedientes de la biblioteca, ZIP ni archivos proporcionados por el coordinador para completar la cadena de evidencia.
+
+1. Abrí `routes/PCM-VNEXT_RECOVERY_ENTRYPOINT.md` por el SHA congelado indicado en el encargo. El conector GitHub devolvió su texto y el blob `79e3378cbabc734e9a159948e038c3aa9dd1c617`.
+2. Busqué ramas por el conector y resolví por nombre los tres HEAD relevantes. Consulté el commit de gobierno por rama y por el SHA congelado. Su cambio identificó la ruta del recibo de publicación, que el punto de entrada no enlaza directamente.
+3. Recuperé por rutas fijadas a los HEAD observados los siete diseños, los siete informes IQA, IMP-07, el índice de producto, la ruta de recuperación, la transcripción G-C, el recibo y el `README.md` de `main`. Son **20 archivos distintos**.
+4. Solicité los archivos en base64. Sobre los bytes decodificados calculé con Python el SHA-256 y el identificador Git `SHA-1("blob " + longitud_decimal + NUL + contenido)`. Los **20 de 20** identificadores calculados coinciden con el blob devuelto por GitHub. Para los **18 de 18** artefactos del inventario G-PUB-A coincidieron además longitud, SHA-256 y blob con el recibo. Los otros dos son el propio recibo y el README de `main`.
+5. Contrasté cada dictamen con el SHA-256 de su candidato. **Los siete informes contienen el hash exacto del diseño correspondiente.** Comparé también los tres intervalos de commits que separan las bases históricas, la publicación de contenido y la publicación del recibo.
+6. Un intento adicional de `git ls-remote` por la pasarela Git del entorno terminó por falta de credenciales en esa vía. El conector GitHub sí permitió completar la recuperación. **No observé un `404`** ni necesité transporte manual.
+
+## 2. Ramas y cortes históricos
+
+| Rama y función | HEAD observado | Antecedente y comprobación |
+|---|---|---|
+| `main` · reserva del estándar portable | `6d6f3639bc0cb84bc76845ad66f859e3fa1117bb` | El README del commit declara génesis de infraestructura. Este HEAD coincide con el que registra el recibo. |
+| `dev/portable` · historial de diseño y propuesta IMP-07 | `76f224cdf6d2039cf0cf9c8e4287870758dbe200` | Frente a `e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, GitHub devuelve un commit de avance y nueve archivos añadidos. |
+| `meta/project-control` · QA, decisiones, ruta y recibo | `65f9533e5dc49b07b643f8254f4789e7846713f1` | Desde `c5f23b9b1533e616a1593d2b74ae35beb696f026` hasta `a50be35551e5aa87510a141ce8cdc4720e13f6c6` hubo un commit y nueve altas. Desde `a50be355…` hasta el HEAD hubo otro commit y una sola alta, el recibo. |
+
+Los tres comparativos devolvieron `ahead_by=1`, `behind_by=0` y únicamente archivos `added`. Esto corrobora que los cambios publicados fueron aditivos, incluidos los del tramo posterior que incorporó el recibo. **`a50be355…` es el commit de publicación del contenido de gobierno. `65f9533e…` es el HEAD de gobierno observado y ya contiene el recibo.** [Génesis](https://github.com/KhaosMagnus/Project-Control/commit/6d6f3639bc0cb84bc76845ad66f859e3fa1117bb) · [Contenido de diseño](https://github.com/KhaosMagnus/Project-Control/commit/76f224cdf6d2039cf0cf9c8e4287870758dbe200) · [Contenido de gobierno](https://github.com/KhaosMagnus/Project-Control/commit/a50be35551e5aa87510a141ce8cdc4720e13f6c6) · [Recibo](https://github.com/KhaosMagnus/Project-Control/commit/65f9533e5dc49b07b643f8254f4789e7846713f1)
+
+## 3. Fuentes e integridad
+
+En la tabla, **D** representa el commit completo `76f224cdf6d2039cf0cf9c8e4287870758dbe200` y **G** representa `65f9533e5dc49b07b643f8254f4789e7846713f1`. Son los commits usados para recuperar estas rutas. Los hashes son resultados del cálculo sobre los bytes, incluida la fila del propio recibo.
+
+| Commit | Ruta exacta | Bytes | Git blob SHA-1 | SHA-256 |
+|---|---|---:|---|---|
+| D | `planning/vnext/PCM-P1-VNEXT-DES-005_R5_FOCUSED_CLOSURE_CORRECTIVE_SPEC_DRAFT_2026-12-02.md` | 80424 | `34b52c0ce02850c6de7ee16a0fee38cb80020304` | `25e0618857fb42d71a1c74157c9b977d55954feab944c6d9bb409b667ada47ea` |
+| D | `planning/vnext/PCM-P1-VNEXT-DES-006_R6_PROPOSED_IMP07_INTEGRATED_SPEC_2026-12-03.md` | 102450 | `be5d6d651abbfa9cd172deb211a0ba5253bbafaa` | `83279aeaf2240863758d65bc6e88bd3010e416cb2199074427942ec4a6983506` |
+| D | `planning/vnext/PCM-P1-VNEXT-DES-007_R7_IMP07_FOCUSED_CORRECTIVE_SPEC_2026-12-03.md` | 112496 | `248ee15b1fcf280715bfa82d8e8321ea508fa37f` | `555857648da6389cdc50dd00a82f76c925b16e56695e6da49c52fb3f1f46bc89` |
+| D | `planning/imp07/PCM-IMP-07-DES-001_DYNAMIC_SPECIALIZED_INSTANCE_MANAGEMENT_2026-12-02.md` | 31038 | `2f7fba3c937530f167d6b1aee0d17d5ff8b60e67` | `4c03181b6c91819aa6903798a546a87f874dc32f2c859938878edf8a2a2abacf` |
+| G | `reviews/vnext/PCM-P1-VNEXT-DES-005_IQA-005_INDEPENDENT_REPORT.md` | 17917 | `85463cd4a69f31b1c8f264102c140a3e02d609f5` | `e8fd0ab052165caa165831f7712b79f76109b6dce43bcbd70a089a665a157544` |
+| G | `reviews/vnext/PCM-P1-VNEXT-DES-006_IQA-006_INDEPENDENT_REPORT.md` | 34838 | `032d3eda07d3e9dbbb8c9d95065f52a9bca728e2` | `7cbcf730c0a90c11764e99aa92867c124a0b04317f2135ea4063ee3714a4cb31` |
+| G | `reviews/vnext/PCM-P1-VNEXT-DES-007_IQA-007_INDEPENDENT_REPORT.md` | 33856 | `78ccf66dbcfb30fe65c84c9feace15f3cdc8b315` | `ea74b90b7366804721cb6bce48c0be51a8f6f7baaf6475dbefc9b557ac42d9b5` |
+| G | `decisions/PCM-P1-VNEXT-G-C_OWNER_DESIGN_ACCEPTANCE_TRANSCRIPTION.md` | 1576 | `d19fde6805753bea9eac43cf26bbee1361e3f595` | `8716f6066afb7de4484dff0e0f852e79079a206a4ca0fcbb9c0b014567941618` |
+| G | `routes/PCM-VNEXT_RECOVERY_ENTRYPOINT.md` | 3962 | `79e3378cbabc734e9a159948e038c3aa9dd1c617` | `bd1b1660c007189571cc7bb039282ff6d3999313b20d3df56e53ce5580f6131c` |
+| G | `operations/PCM-CENTRALIZATION-001_PUBLICATION_RETURN.md` | 8316 | `e0e9f1cea97acda9edc1464882d234316e999d2e` | `4b657cc35e4617cc74c5283abb628f8eecdad945c77bc0336bb2ef9c62778a16` |
+
+Los otros diez archivos recuperados directamente fueron DES-001 a DES-004, IQA-001 a IQA-004, `planning/vnext/README.md` y `main:README.md`. El recibo contiene las rutas completas y los hashes de los ocho expedientes históricos y del índice. El README de `main`, fuera de ese inventario, dio 414 bytes, blob `56fd6d6560434e067c126c152ab86298bd57d61f` y SHA-256 `e924a5791fae6d7cb4b380c351a77bb7982301b93cfa78455a2166d63121e340`. [Inventario inmutable](https://github.com/KhaosMagnus/Project-Control/blob/65f9533e5dc49b07b643f8254f4789e7846713f1/operations/PCM-CENTRALIZATION-001_PUBLICATION_RETURN.md) · [Índice de diseños](https://github.com/KhaosMagnus/Project-Control/blob/76f224cdf6d2039cf0cf9c8e4287870758dbe200/planning/vnext/README.md)
+
+## 4. Estado del diseño y atribución de autoridad
+
+| Objeto | Fuente de QA consultada | Estado reconstruido |
+|---|---|---|
+| DES-001 / R1 | IQA-001 · `DESIGN REVISE` | Primer diseño archivado con correcciones pendientes. |
+| DES-002 / R2 | IQA-002 · `DESIGN REVISE` | Revisión correctiva histórica. Persistieron defectos materiales. |
+| DES-003 / R3 | IQA-003 · `DESIGN REVISE` | Permanecieron H02, H03 y M03. |
+| DES-004 / R4 | IQA-004 · `DESIGN REVISE` | H02 y H03 quedaron cerrados en diseño. M03 quedó parcial. |
+| **DES-005 / R5** | **IQA-005 · `DESIGN PASS`** | M03 cerrado en diseño. El registro G-C atribuye al Owner la aceptación de estos bytes exactos **para diseño**. Sirve de base para planear una implementación futura. |
+| DES-006 / R6 | IQA-006 · `DESIGN REVISE` | Candidato que incorpora IMP-07. Tres hallazgos materiales sobre completar una reserva, comprobar el estado del destino y determinar la autoridad aplicable al encargo B. Sin aceptación documentada como sucesor. |
+| **DES-007 / R7** | **IQA-007 · `DESIGN REVISE`** | Último candidato localizado. F01 y F02 cerrados en diseño, F03 parcial. N01 y N02 materiales. Sin aceptación documentada como sucesor. |
+| IMP-07-DES-001 | Propuesta propia. IQA-006 e IQA-007 evalúan candidatos que la incorporan. | La fuente registra permiso histórico de preparación documental. No se acredita aprobación independiente de la propuesta autónoma ni adopción como estándar. |
+
+El dictamen IQA-005 y el acto G-C cumplen funciones diferentes. El primero es fuente directa del juicio QA sobre R5. El archivo G-C es fuente directa de **lo que PCM-002 transcribió** y secundaria para la declaración original del Owner. Ambos identifican el mismo diseño por hash. El recibo posterior prueba la publicación de esos documentos, sin ampliar las facultades registradas. [IQA-005](https://github.com/KhaosMagnus/Project-Control/blob/65f9533e5dc49b07b643f8254f4789e7846713f1/reviews/vnext/PCM-P1-VNEXT-DES-005_IQA-005_INDEPENDENT_REPORT.md) · [Decisión G-C transcrita](https://github.com/KhaosMagnus/Project-Control/blob/65f9533e5dc49b07b643f8254f4789e7846713f1/decisions/PCM-P1-VNEXT-G-C_OWNER_DESIGN_ACCEPTANCE_TRANSCRIPTION.md)
+
+**Recuperación operativa.** Esta instancia tenía autorización para verificar y emitir el informe, que concluye con esta entrega. Para el producto, IQA-007 identifica un trabajo concreto susceptible de despacho. Corresponde al **Owner** decidir el alcance de IMP-07 y autorizar, si procede, a un autor para preparar un sucesor documental con identidad y delta nuevos. Seguiría una re-QA sobre ese objeto exacto. No encontré un grant posterior que habilite a esta instancia a iniciar la corrección. Tampoco se acredita autorización para implementación, integración, release, adopción en otros proyectos, cambios sobre v1.0, `main` o permisos. [Retorno de IQA-007](https://github.com/KhaosMagnus/Project-Control/blob/65f9533e5dc49b07b643f8254f4789e7846713f1/reviews/vnext/PCM-P1-VNEXT-DES-007_IQA-007_INDEPENDENT_REPORT.md#L173)
+
+## 5. Hallazgos, efectos y cierre mínimo
+
+| Hallazgo | Severidad y evidencia | Efecto | Requisito mínimo de cierre |
+|---|---|---|---|
+| **EXT-01. La ruta congelada presenta como siguiente decisión una publicación ya realizada.** | **Alta para recuperación operativa.** En el mismo commit `65f9533e…`, la sección `Next decision` pide autorizar el ingreso documental y preparar después el recibo. El recibo ya existe y los tres comparativos corroboran el resultado publicado. | Un lector puede solicitar dos veces G-PUB-A o confundir el cierre de la publicación con el bloqueo de diseño. La etiqueta «al preparar» explica el historial, pero la sección operativa no dirige al lector al resultado posterior. | Conservar el objeto histórico y, bajo autorización separada, establecer una ruta vigente que enlace el recibo por commit, identifique G-PUB-A como completado y exponga la decisión de diseño pendiente. |
+| **EXT-02. La fuente primaria de las decisiones del Owner queda fuera del expediente GitHub.** | **Media para trazabilidad de autoridad.** G-C declara expresamente que carece de localizador verificable del turno original. El recibo declara la misma limitación para G-PUB-A. | Se pueden autenticar los bytes de la transcripción y comprobar los cambios publicados. No se puede autenticar desde esos documentos la declaración original del Owner ni extender su alcance. | Mantener visible la calificación de fuente secundaria. Si se requiere prueba primaria autónoma, incorporar una atestación verificable del Owner vinculada al objeto, alcance y acto exactos. |
+| **EXT-03. El procedimiento remite a un manifiesto local para identificar la prueba.** | **Baja para integridad, media para descubrimiento.** La ruta apunta al CSV preparado localmente. El recibo aclara que su hash identifica un original local y ofrece el inventario publicado. | La recuperación funciona, pero obliga a descubrir el recibo por el historial del commit. El índice de producto también conserva su voz de preparación. | Enlazar desde la ruta vigente el inventario público e identificar el CSV y el runbook como fuentes locales históricas. El inventario público ya permite validar los 18 objetos. |
+| **R7-N01. Primera utilización de un `ONE_SHOT` específico de B.** | **Media**, conforme a IQA-007 §5.2. R7, línea 550, condiciona la referencia a un grant existente a `REUSABLE_WITHIN_SCOPE`. El caso de un `ONE_SHOT` propio de B, vigente y disponible, queda sin salida inequívoca. | Un despacho válido puede bloquearse o aplicarse con criterios diferentes. F03 sigue parcial. | Si se autoriza un sucesor, distinguir primer uso para B de reutilización de un grant anterior y probar B disponible, consumido, expirado y cubierto solo para A. |
+| **R7-N02. La tabla de gates del candidato identifica R6 dentro de R7.** | **Media**, conforme a IQA-007 §5.3 y a la tabla de §12 del candidato. | Puede asociarse el despacho, el dictamen o la aceptación a la revisión equivocada. La identificación por hash fuera de esa tabla permite detectar el error, pero no corrige la instrucción. | Alinear el objeto en despacho, QA y aceptación del sucesor. Comprobar su pin exacto y hacer regresión focal de F01, F02 y G-E3. |
+
+Fuentes de contraste de los hallazgos: [ruta congelada](https://github.com/KhaosMagnus/Project-Control/blob/65f9533e5dc49b07b643f8254f4789e7846713f1/routes/PCM-VNEXT_RECOVERY_ENTRYPOINT.md) · [recibo publicado](https://github.com/KhaosMagnus/Project-Control/blob/65f9533e5dc49b07b643f8254f4789e7846713f1/operations/PCM-CENTRALIZATION-001_PUBLICATION_RETURN.md) · [diseño R7](https://github.com/KhaosMagnus/Project-Control/blob/76f224cdf6d2039cf0cf9c8e4287870758dbe200/planning/vnext/PCM-P1-VNEXT-DES-007_R7_IMP07_FOCUSED_CORRECTIVE_SPEC_2026-12-03.md) · [IQA-007](https://github.com/KhaosMagnus/Project-Control/blob/65f9533e5dc49b07b643f8254f4789e7846713f1/reviews/vnext/PCM-P1-VNEXT-DES-007_IQA-007_INDEPENDENT_REPORT.md)
+
+## 6. Límites y dictámenes finales
+
+**Operaciones y hechos sin verificación independiente.** No comprobé el turno original del Owner, los bytes del CSV y del runbook locales, la identidad de la cuenta conectada, el acceso anónimo ni el uso efectivo de `update_ref(expected_sha=…, force=false)` durante la publicación. El historial sí permite verificar el resultado aditivo de las operaciones. Tampoco reproduje la QA completa de cada revisión, la historia de campo de Bot MO-SHI ni una ejecución del protocolo. El recibo conserva `EXTERNAL_INDEPENDENT_RECOVERY_PENDING` como estado histórico de su propio corte. Este informe no modifica ese registro.
+
+**A. RECOVERY CAPABILITY — `PASS`.** Desde el enlace suministrado se recuperaron el contenido publicado, sus revisiones exactas, los dictámenes, el alcance documentado de G-C y los bloqueos operativos, sin asistencia documental externa. La correspondencia de 18/18 entradas con sus bytes y de 7/7 dictámenes con el hash de su candidato respalda el resultado. **La afirmación más fuerte —que una instancia sin exposición previa y con acceso independiente logra lo mismo— permanece sin demostrar.** Para cerrar esa condición experimental hace falta una ejecución con esas dos propiedades declaradas y comprobables.
+
+**B. DOCUMENTARY CONSISTENCY — `REVISE`.** La identidad de los artefactos y la secuencia de diseño son trazables. La deficiencia decisiva es que una instancia que ejecute literalmente la última instrucción del punto de entrada pedirá autorizar una operación ya completada. El expediente contiene evidencia suficiente para corregir esa lectura, pero obliga al evaluador a reconciliarla por su cuenta.
+
+**Recomendación al Owner.** Priorizar una ruta sucesora que apunte al recibo inmutable y distinga las dos decisiones pendientes: cerrar la prueba de recuperación ciega y resolver el alcance de IMP-07. Dar por terminada la ingestión ya verificada y mantener cualquier trabajo sobre un sucesor de R7 sujeto a despacho propio.

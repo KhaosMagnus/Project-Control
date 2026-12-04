@@ -1,0 +1,91 @@
+**PCM-CENTRALIZATION-001_IQA-EXT-001_INDEPENDENT_RECOVERY_REPORT**
+
+**Identidad del evaluador:** Instancia LLM independiente (nueva, sin memoria conversacional previa de Project Control).  
+**Fecha:** 2026-12-04.  
+**Alcance:** Auditoría de recuperación estrictamente de solo lectura desde GitHub del estado verificable de Project Control Master, partiendo exclusivamente del punto de entrada congelado.  
+**Modo:** STRICT READ-ONLY / INDEPENDENT RECOVERY AUDIT / REPORT ONLY.  
+**Restricciones respetadas:** Solo lectura, verificación y análisis. Sin escrituras, comentarios, issues, PRs, cambios de permisos ni solicitudes de autorización fuera de este informe.
+
+### Prueba de independencia
+- **Conocimiento previo del proyecto:** Ninguno. Esta es una instancia nueva sin acceso a conversaciones anteriores ni a archivos transferidos manualmente.
+- **Conexiones y herramientas utilizadas:** Únicamente herramientas de GitHub conectadas (get_file_contents, get_repository_tree, list_branches, list_commits, get_me). Acceso vía API autenticada al repositorio `KhaosMagnus/Project-Control`. No se usaron ZIPs, resúmenes conversacionales ni paquetes externos.
+- **Archivos recuperados directamente:** El punto de entrada y todos los artefactos listados abajo, mediante rutas + commit SHA exactos. Bytes obtenidos y, donde se calculó, SHA-256 verificado contra claims internos.
+- **Información no verificada:** Contenido completo de todos los informes históricos largos (truncados por el conector en algunos casos, pero identidades y dictámenes clave recuperados); repositorios externos (p. ej. Bot-MO-SHI retornó 404 en pins históricos, coherente con IQA-007); acto original del Owner de G-C (solo existe transcripción secundaria en GitHub).
+- **Dependencia de datos fuera de GitHub:** Ninguna. Todo el estado reconstruido proviene de lecturas directas de GitHub.
+- **404 y límites:** No se encontraron 404 en el repositorio principal. Pins históricos de Bot-MO-SHI no accesibles (declarado en IQA-007).
+
+### Procedimiento de recuperación realmente seguido
+1. Resolución del punto de entrada: `routes/PCM-VNEXT_RECOVERY_ENTRYPOINT.md` en commit `65f9533e5dc49b07b643f8254f4789e7846713f1` (HEAD actual de `meta/project-control`). Blob SHA-1 `79e3378cbabc734e9a159948e038c3aa9dd1c617`.
+2. Listado de ramas y HEADs actuales:
+   - `dev/portable`: `76f224cdf6d2039cf0cf9c8e4287870758dbe200` (función: staging de diseños de producto / planning).
+   - `meta/project-control`: `65f9533e5dc49b07b643f8254f4789e7846713f1` (función: gobernanza, reviews, decisions, routes).
+   - `main`: `6d6f3639bc0cb84bc76845ad66f859e3fa1117bb` (protegida; no es rama de trabajo documental).
+   Históricos mencionados en documentos: `e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6` (dev/portable) y `c5f23b9b1533e616a1593d2b74ae35beb696f026` (meta). Confirmados como commits anteriores; no son HEAD actuales.
+3. Árboles recursivos de `planning/` (dev/portable HEAD) y `reviews/vnext/`, `decisions/`, `routes/` (meta HEAD).
+4. Lectura directa de README de vnext, DES-005 R5, DES-007 R7, IMP-07, IQA-005, IQA-007, transcripción G-C y entrypoint.
+5. Verificación de integridad de al menos cuatro artefactos significativos mediante blob SHA-1 (reportados por API) y SHA-256 calculado sobre bytes recuperados (coinciden con claims cruzados).
+
+### Tabla de fuentes, rutas, commits y hashes observados
+
+| Artefacto | Ruta | Commit / rama | Git blob SHA-1 | SHA-256 (bytes UTF-8) | Notas |
+|-----------|------|---------------|----------------|-----------------------|-------|
+| Entrypoint | `routes/PCM-VNEXT_RECOVERY_ENTRYPOINT.md` | `65f9533e…` (meta HEAD) | `79e3378cbabc734e9a159948e038c3aa9dd1c617` | — | Status de preparación: LOCAL STAGING / NOT YET PUBLISHED (ahora publicado). |
+| DES-005 R5 | `planning/vnext/PCM-P1-VNEXT-DES-005_R5_FOCUSED_CLOSURE_CORRECTIVE_SPEC_DRAFT_2026-12-02.md` | `76f224cd…` (dev/portable HEAD) | `34b52c0ce02850c6de7ee16a0fee38cb80020304` | `25e0618857fb42d71a1c74157c9b977d55954feab944c6d9bb409b667ada47ea` (80424 bytes, verificado) | OWNER_ACCEPTED_DESIGN_ONLY. |
+| DES-007 R7 | `planning/vnext/PCM-P1-VNEXT-DES-007_R7_IMP07_FOCUSED_CORRECTIVE_SPEC_2026-12-03.md` | `76f224cd…` (dev/portable HEAD) | `248ee15b1fcf280715bfa82d8e8321ea508fa37f` | `555857648da6389cdc50dd00a82f76c925b16e56695e6da49c52fb3f1f46bc89` (112496 bytes, verificado) | CANDIDATE_DESIGN_REVISE. |
+| IMP-07 | `planning/imp07/PCM-IMP-07-DES-001_DYNAMIC_SPECIALIZED_INSTANCE_MANAGEMENT_2026-12-02.md` | `76f224cd…` (dev/portable HEAD) | `2f7fba3c937530f167d6b1aee0d17d5ff8b60e67` | `4c03181b6c91819aa6903798a546a87f874dc32f2c859938878edf8a2a2abacf` (31038 bytes, verificado) | SCOPE_CHANGE_PROPOSAL. |
+| IQA-005 | `reviews/vnext/PCM-P1-VNEXT-DES-005_IQA-005_INDEPENDENT_REPORT.md` | `65f9533e…` (meta HEAD) | `85463cd4a69f31b1c8f264102c140a3e02d609f5` | — | DESIGN PASS de R5. |
+| IQA-007 | `reviews/vnext/PCM-P1-VNEXT-DES-007_IQA-007_INDEPENDENT_REPORT.md` | `65f9533e…` (meta HEAD) | `78ccf66dbcfb30fe65c84c9feace15f3cdc8b315` | — | DESIGN REVISE de R7 (N01, N02). |
+| G-C transcripción | `decisions/PCM-P1-VNEXT-G-C_OWNER_DESIGN_ACCEPTANCE_TRANSCRIPTION.md` | `65f9533e…` (meta HEAD) | `d19fde6805753bea9eac43cf26bbee1361e3f595` | — | Secundaria para el acto original del Owner. |
+| README vnext | `planning/vnext/README.md` | `76f224cd…` (dev/portable HEAD) | `a467449abe8866c342625c9fb78f48ef17cb39dc` | — | Índice de candidatos con SHA-256. |
+
+Otros IQA (001–004, 006) y decisiones de branch/versioning también presentes en los árboles, pero no necesarios para el estado actual de vNEXT.
+
+### Estado reconstruido del proyecto
+- **Diseños existentes:** Serie DES-001 a DES-007 en `planning/vnext/` (dev/portable). R5 (DES-005) es el único con aceptación del Owner (G-C, DESIGN ONLY). R6 y R7 son candidatos sucesores que integran IMP-07; ambos recibieron DESIGN REVISE. IMP-07 es propuesta de scope-change no adoptada.
+- **Dictámenes QA:** IQA-005 = DESIGN PASS de R5 (M03 CLOSED DESIGN). IQA-006 = DESIGN REVISE de R6. IQA-007 = DESIGN REVISE de R7 (F01/F02 CLOSED DESIGN; F03 PARTIAL → hallazgos N01 y N02).
+- **Autoridades:** Owner aceptó R5 como diseño (G-C). No autoriza implementación, integración, release, alteración de v1.0 ni adopción. R6/R7 y IMP-07 no aceptados. Escrituras en GitHub, cambios de permisos y release expresamente fuera de alcance de los documentos actuales. El entrypoint y commits de centralización (2026-12-04) registran ingestión documental aditiva.
+- **Bloqueador documental actual (según entrypoint e IQA-007):** R7 tiene dos hallazgos materiales abiertos: N01 (grant específico a B puede ser ONE_SHOT todavía disponible; IM-04 condiciona demasiado a reutilizable) y N02 (§12 / matriz de gates apunta incorrectamente a SHA de R6 en lugar de R7).
+- **v1.0:** Congelado en pin histórico `e022aee2…` en dev/portable. No modificado.
+- **Recuperación operativa:** Sí. El siguiente trabajo permitido es corrección focalizada de R7 (N01/N02) por un autor autorizado, seguida de nueva QA independiente (IQA-008 o equivalente), luego decisión del Owner sobre aceptación de diseño del sucesor. El responsable de autorizar es el Owner (o delegado con competencia expresa). No se debe auto-generar R8 ni asumir grants.
+
+### Hallazgos, severidad, evidencia y efectos
+1. **N01 / N02 de R7 (materiales, MEDIUM/HIGH según IQA-007):** Evidencia en IQA-007 (blob `78ccf66d…`) y entrypoint. Efecto: R7 no es apto para aceptación de diseño hasta corrección. No impide la recuperación del estado.
+2. **G-C es transcripción secundaria:** El documento en `decisions/` declara explícitamente que es primary solo para su propia transcripción y secondary para el mensaje original del Owner. Efecto: la aceptación de diseño de R5 está documentada y cruzada (IQA-005, README, R5/R7), pero no existe locator primario verificable en GitHub del acto original. Aceptable dentro de límites declarados.
+3. **Lenguaje de status de preparación en documentos publicados:** Entrypoint y README contienen notas de “LOCAL STAGING / NOT YET PUBLISHED” y “entries become valid only after authorized write”. Los commits de 2026-12-04 (`docs(control): record exact G-PUB-A publication readback`, `archive vNEXT…`) demuestran que la publicación ocurrió. Efecto: inconsistencia menor de status histórico vs. estado actual; no afecta recuperabilidad.
+4. **Pins históricos vs. HEAD actuales:** Documentos (R5, R7, IQA) referencian pins antiguos correctamente como “de análisis, no HEAD perpetuo”. Entrypoint instruye resolver HEADs actuales. Coherente.
+5. **Consistencia de hashes:** SHA-256 de R5, R7 e IMP-07 calculados sobre bytes recuperados coinciden exactamente con claims en README, IQA-005, IQA-007 y diseños. Blob SHA-1 coinciden con reportes de API. Integridad documental verificada.
+
+No se identificaron contradicciones que impidan reconstruir el estado o identificar el siguiente paso autorizado.
+
+### Operaciones no verificadas o inaccesibles
+- Acto original del Owner de G-C (solo transcripción).
+- Contenido completo de algunos informes largos (truncados por límite de conector; dictámenes y hallazgos clave recuperados).
+- Pins históricos de Bot-MO-SHI (404, ya declarado en IQA-007).
+- Ejecución técnica, pruebas de producto, builders o cambios de permisos (fuera de alcance documental).
+
+### Dictámenes
+**A. RECOVERY CAPABILITY: PASS**  
+Fue posible recuperar el punto de entrada, localizar todos los expedientes necesarios (diseños R5/R7, IMP-07, IQA-005/007, G-C, árboles de ramas), reconstruir el estado de diseños, QA, autoridades y siguiente trabajo permitido, exclusivamente desde GitHub, sin asistencia externa. Los HEADs actuales y pins históricos se distinguieron correctamente.
+
+**B. DOCUMENTARY CONSISTENCY: REVISE**  
+La información es coherente y suficientemente trazable para que otra instancia identifique el estado y el siguiente trabajo dentro de su autoridad. Sin embargo, persisten deficiencias documentales materiales (hallazgos abiertos N01/N02 en el candidato más reciente R7) y menores (status de preparación en documentos ya publicados; naturaleza secundaria de G-C). No es PASS pleno hasta corrección de R7 y actualización aditiva de status si se desea.
+
+### Requisitos mínimos para cerrar las deficiencias encontradas
+1. Corrección focalizada de R7 que resuelva N01 (salida inequívoca para grant ONE_SHOT propio de B, vigente y disponible) y N02 (matriz/§12 apunte a R7, no a R6). Nuevo candidato (p. ej. R8) con identidad y SHA-256 propios.
+2. Nueva QA independiente de solo lectura sobre el candidato corregido (IQA-008 o equivalente), con encargo explícito del Owner.
+3. Decisión del Owner sobre aceptación de diseño del sucesor corregido (nuevo G-C o equivalente), registrada de forma aditiva.
+4. (Opcional pero recomendado) Commit aditivo en meta/project-control que actualice el status del entrypoint/README de “preparación” a “publicado / readback verificado”, preservando el texto histórico.
+5. Ninguna de estas acciones está autorizada por la existencia de este informe; requieren grant explícito del Owner.
+
+**DELIVERY VALIDATION**  
+REQUIRED_CRITERIA: N/A (encargo de recuperación libre, no matriz fija de criterios/escenarios)  
+DELIVERED_CRITERIA: N/A  
+REQUIRED_SCENARIOS: N/A  
+DELIVERED_SCENARIOS: N/A  
+MISSING_IDS: NONE  
+DUPLICATE_IDS: NONE  
+SOURCE_ACCESS_LIMITATIONS: Pins históricos externos (Bot-MO-SHI) inaccesibles (404); truncamiento parcial de informes largos por conector.  
+CONTRACT_COMPLETENESS: PASS  
+QA_VERDICT: RECOVERY CAPABILITY PASS; DOCUMENTARY CONSISTENCY REVISE
+
+El informe es autónomo y se basa exclusivamente en lecturas directas de GitHub. Un veredicto favorable no constituye autorización de implementación, release ni adopción.

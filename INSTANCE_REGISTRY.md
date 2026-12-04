@@ -13,3 +13,21 @@
 ## PCM-P1-INIT-001 — Bootstrap snapshot instance return / 2026-11-22
 
 PCM-001 (provisional) created `dev/portable` from main `6d6f3639bc0cb84bc76845ad66f859e3fa1117bb`, published exact v1.0 snapshot `e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, and verified original blob identities/readback. Authority: `decisions/PCM-BRANCH-STRATEGY-001_OWNER_APPROVAL_2026-11-22.md`. No replacement of the master control instance, no new adoption for YU3DOH or other repositories. See `operations/PCM-P1-INIT-001_DEV_WORKSPACE_IMPORT_RETURN_2026-11-22.md`.
+
+
+---
+
+## CURRENT AUTHORIZED RECONCILIATION — 2026-12-04 / PCM-CONTROL-TRUTH-001
+
+**Effective at the containing Git commit, without rewriting the 2026-11-22 historic register.** Supersedes operationally the earlier description of PCM-001 as the only coordinator; its earlier entries remain historical.
+
+| Project ID | Instance ID | Role ID | Lifecycle | Assignment / relation | Authority and evidence |
+|---|---|---|---|---|---|
+| PROJECT_CONTROL_MASTER | `PCM-001` | CONTROL_COORDINATOR | INACTIVE_PREDECESSOR | Before `PCM-002`; 2026-11-22 rollover reported | Original registry blob `4c81c26f260d49994929d730520d5e84a8ceea2e`, read-only takeover original SHA-256 `c5d053f37c4ddb5f675c1686cf7a486c1a547f6c670b9fa41ffe85ed8c971ae5`; owner original not externally authenticated |
+| PROJECT_CONTROL_MASTER | **`PCM-002`** | CONTROL_COORDINATOR | **ACTIVE_BOUNDED_DOCUMENTARY** | Successor to PCM-001; responsible for state reconciliation and limited approved GitHub documentation | Owner recognized PCM-002 in current direct instruction; local historical succession report; no general authority inherited |
+| PROJECT_CONTROL_MASTER | **`PCM-IDQA-001`** | INDEPENDENT_DESIGN_QA | **ASSIGNED_NOT_STARTED — actor unbound** | `PCM-P1-VNEXT-DES-008-IQA-008`; logical recipient for first intake only | Owner G-PUB-C + IQA-008 read-only review authorization and current direct identity remediation; NO active chat/ACK/report yet |
+
+- **Source:** `records/instances/PCM-CONTROL-TRUTH-001_INSTANCE_CONTINUITY_AND_IQA008_2026-12-04.md`; Owner instruction source/limits: `decisions/PCM-CONTROL-TRUTH-001_OWNER_DIRECTION_AND_AUTHORITY_2026-12-04.md`.
+- **IQA-008 corrected handoff:** `handoffs/PCM-P1-VNEXT-DES-008_IQA-008_IDENTITY_CORRECTED_R1_2026-12-04.md`. Sender `PCM-002`; target logical instance `PCM-IDQA-001`; assignment `PCM-P1-VNEXT-DES-008-IQA-008`; only after verifying current revision, actor routing and recipient eligibility. `ASSIGNED_NOT_STARTED` is **not** `ACTIVE` or proof of an established chatbot.
+- **Historical QA:** Seven vNEXT reports IQA-001..007 and earlier external QA do not carry independently verified per-chat instance IDs. Mark `HISTORICAL_INSTANCE_ID_UNVERIFIED`; no synthetic retro-registration or independence claim.
+- **Responsibility:** Owner controls scope, appointment when reserved and release/adoption; PCM-002 coordinates within explicitly granted operations. The reviewer cannot publish its own registration or grant rights.

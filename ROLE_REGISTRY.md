@@ -11,3 +11,17 @@
 **Integrador / release:** no asignado para operaciones nuevas en `main`. **Bloqueo:** requiere decisión Owner y controles técnicos apropiados.
 
 **Retorno y bloqueo:** hallazgos y propuestas → PCM-001 → Owner; QA → Owner → PCM-001; cuestiones fuera de alcance → STOP y solicitud de decisión. La intermediación manual del Owner en QA externa debe indicarse explícitamente y no convierte el transporte en emisión del informe.
+
+
+---
+
+## CURRENT ROLE BINDINGS — PCM-CONTROL-TRUTH-001 / 2026-12-04
+
+| Role ID | Current responsible logical instance | Authority boundary | Verification |
+|---|---|---|---|
+| OWNER / RESERVED_DECISIONS | Owner (not represented as an LLM instance) | scope, identity/authority exceptions, adoption, infrastructure, integration, release | Direct Owner request in chat; external transcript secondary |
+| CONTROL_COORDINATOR | `PCM-002` | bounded documentary coordination and specific authorized writes; **not** blanket publish/merge rights | `INSTANCE_REGISTRY.md` and decision register |
+| INDEPENDENT_DESIGN_QA | `PCM-IDQA-001` prospective seat | only authorized `PCM-P1-VNEXT-DES-008-IQA-008` read-only review after actor/recipient eligibility and intake verification; cannot self-accept product | `ASSIGNED_NOT_STARTED`; no reviewer/ACK evidence yet |
+| IMPLEMENTER / INTEGRATOR / RELEASE_PUBLISHER | NOT_ASSIGNABLE_FROM_THIS_REPAIR | no appointment or authorization created | separate grant required |
+
+**Note:** PCM-001's previous active label below/above refers to its **historical cut**, not current coordinator status. Separate `role_id`, `instance_id`, `assignment_id`, conversation and actor. A QA report cannot be treated as independent merely because role/model IDs differ.

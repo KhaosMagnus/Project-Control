@@ -114,3 +114,24 @@ Dev snapshot `dev/portable@e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, parent `6d
 - **F1–F3:** cierre diferido solo por decisión competente; tabla de rechazo/decisión/estado; seguimiento de permisos one-shot y resultado incierto. AR-AC01–14 y AR-T01–18 + AR-N01–06 son cobertura de diseño propuesta, **NO TESTED / NO INDEPENDENT R2 QA**.
 - **Estado actual:** `PUBLISHED CANDIDATE / NOT FROZEN AS NORMATIVE CONTROL / NOT QA ACCEPTED`. La cabecera del candidato registra el estado al redactarse; la publicación efectiva debe acreditarse con el commit Git y el readback.
 - **Próxima etapa:** propuesta de re-QA focalizada R2 a autorización separada del Owner. Sin escrituras a `main` o `dev/portable`.
+
+
+---
+
+## CURRENT DOCUMENTARY MAP — PCM-CONTROL-TRUTH-001 / 2026-12-04
+
+**Use actual observed HEADs and pin exact commits.** Authoritative current navigation `routes/PCM-CONTROL_CURRENT_STATE.md`; gap matrix `inventory/PCM-CONTROL-TRUTH-001_GAP_REGISTER_2026-12-04.md`.
+
+| Family | Pinned GitHub locator | Scope and status |
+|---|---|---|
+| Design vNEXT R1–R7 + IMP-07 | `dev/portable@76f224cdf6d2039cf0cf9c8e4287870758dbe200:planning/vnext/` and `planning/imp07/` | R5 only design-accepted; R6/R7 DESIGN REVISE; old candidates preserved |
+| Design R8 | `dev/portable@8c73a14dbe0802e00b87a42e3c1532502c9b279d:planning/vnext/PCM-P1-VNEXT-DES-008_R8_N01_N02_FOCUSED_CORRECTIVE_SPEC_2026-12-04.md`; blob `0370926e36696c520238a1b73e41e122cbeada36` | SHA-256 `f3ae14dd9b43424b9c3d186a274cc677693e5d2a8e57a5f20ba8a508f3b83768`; QA NOT YET REPORTED |
+| Independent QA of designs | `meta@a50be35551e5aa87510a141ce8cdc4720e13f6c6:reviews/vnext/` | IQA-001..007 exact reports; IQA-005 PASS, IQA-006/007 REVISE |
+| Owner R5 G-C transcription | `meta@a50be35551e5aa87510a141ce8cdc4720e13f6c6:decisions/PCM-P1-VNEXT-G-C_OWNER_DESIGN_ACCEPTANCE_TRANSCRIPTION.md` | secondary evidence of exact design-only acceptance |
+| External GitHub-only recovery audit | `meta@320824f81d7ddc89ba4748d9de1b90653c390406:reviews/centralization/` | ChatGPT and Grok original reports, A PASS/B REVISE |
+| G-PUB-A publication receipt | `meta@65f9533e5dc49b07b643f8254f4789e7846713f1:operations/PCM-CENTRALIZATION-001_PUBLICATION_RETURN.md` | 18/18 exact byte readback |
+| G-PUB-B current recovery R2 | `meta@320824f81d7ddc89ba4748d9de1b90653c390406:routes/PCM-VNEXT_RECOVERY_ENTRYPOINT-R2.md` | route successor to originally stale publication instruction |
+| Original IQA-008 handoff | `meta@7f34b2b235b76efffda5c94db18211cd1f5be680:handoffs/PCM-P1-VNEXT-DES-008_IQA-008_READ_ONLY_ASSIGNMENT_2026-12-04.md`, blob `c7057bf05fe95d1bb4526e93d9df420aa6f6c9f4` | **IDENTITY-DEFICIENT / DO NOT USE FOR ROUTING ALONE** |
+| Corrected IQA-008 handoff R1 | `handoffs/PCM-P1-VNEXT-DES-008_IQA-008_IDENTITY_CORRECTED_R1_2026-12-04.md` (containing corrective commit) | `PCM-002` → `PCM-IDQA-001`, status ASSIGNED_NOT_STARTED, not dispatched |
+| Root state repair / audit | `audits/PCM-CONTROL-TRUTH-001_GOVERNANCE_RECONCILIATION_AUDIT_2026-12-04.md`, `records/instances/PCM-CONTROL-TRUTH-001_INSTANCE_CONTINUITY_AND_IQA008_2026-12-04.md`, `inventory/PCM-CONTROL-TRUTH-001_GAP_REGISTER_2026-12-04.md` | content authored by current coordinator, not independent QA acceptance |
+| Local source backlog | SHA-256 inventory in gap register, not exported as part of this control repair | classified prospective metadata; do not assume persistence of isolated local bytes |

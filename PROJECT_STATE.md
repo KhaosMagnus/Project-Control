@@ -1,3 +1,5 @@
+> **CURRENT STATE:** see [the 2026-12-04 projection](#current-projection--pcm-control-truth-001--2026-12-04-effective-only-at-this-files-containing-commit) and `routes/PCM-CONTROL_CURRENT_STATE.md`; sections below/above preserve their original historical cuts.
+
 # PCM-001 — Estado de gobierno local (checkpoint documental)
 
 - **Proyecto:** Project Control Master / `KhaosMagnus/Project-Control`.
@@ -82,3 +84,28 @@ Owner aprobó comenzar desarrollo fuera de main mediante `dev/portable`, con `ma
 ## P1-INIT-001 — Desarrollo portable activado (2026-11-22)
 
 Owner-approved `dev/portable` created from `main@6d6f3639bc0cb84bc76845ad66f859e3fa1117bb`; historical frozen bootstrap v1.0 imported byte-exact into development commit `e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`. Fourteen original blobs matched, including ZIP, manifest sources and historical builder; no release/QA acceptance. Execution return: `operations/PCM-P1-INIT-001_DEV_WORKSPACE_IMPORT_RETURN_2026-11-22.md`. Main remains `6d6f3639bc0cb84bc76845ad66f859e3fa1117bb`. The v1.0 directory is frozen; use successor paths for changes.
+
+
+---
+
+## CURRENT PROJECTION — PCM-CONTROL-TRUTH-001 / 2026-12-04 (effective only at this file's containing commit)
+
+**Do not treat earlier dated checkpoint paragraphs above as current mutable state.** See `routes/PCM-CONTROL_CURRENT_STATE.md`; inspect the actual live refs.
+
+| Dimension | Observed or authorized state |
+|---|---|
+| Coordinator | **PCM-002**, bounded documentary; predecessor PCM-001 inactive. Identity recovery in `INSTANCE_REGISTRY.md`. |
+| main | `6d6f3639bc0cb84bc76845ad66f859e3fa1117bb` at preflight, README only; no product release. |
+| dev/portable | `8c73a14dbe0802e00b87a42e3c1532502c9b279d` at preflight; R8 SHA-256 `f3ae14dd9b43424b9c3d186a274cc677693e5d2a8e57a5f20ba8a508f3b83768`, not QA accepted. |
+| meta/project-control | pre-remediation `7f34b2b235b76efffda5c94db18211cd1f5be680`. Actual effective revision is the **new containing commit**; never use this preflight pin as live HEAD after publication. |
+| Accepted design | R5, IQA-005 PASS + Owner G-C design only; no implementation grant. |
+| R6/R7 | DESIGN REVISE historical. R7 N01/N02 led to R8 author correction. |
+| IQA-008 | Owner-authorized read-only review; target **PCM-IDQA-001** registered `ASSIGNED_NOT_STARTED`; **NOT DISPATCHED**, no ACK, independent QA pending. Original unbound handoff superseded for routing by corrective R1. |
+| IMP-07 | scope proposal, not accepted/adopted. R5 remains unchanged. |
+| GitHub centralization | G-PUB-A/B/C readback verified; independent recovery audits A PASS/B REVISE; corrective R2 route published. |
+| Historical | G2-B P8 INCONCLUSIVE / NOT ACCEPTED; G3/G4/G5 deferred; SemVer unadopted; P0 restricted raw custody unresolved; no automatic reactivation. |
+| Gaps | `inventory/PCM-CONTROL-TRUTH-001_GAP_REGISTER_2026-12-04.md` (24 items), including unverifiable historic chats and primary Owner turns. |
+
+**Next accountable action:** verify exact instance/assignment/route after this commit; Owner may route the corrective IQA-008 handoff to the single actual reviewer conversation, which must ACK its logical `PCM-IDQA-001` identity and disclose access/independence. No QA PASS or acceptance is inferred from registration alone. R5 implementation plan may be prepared separately; implementation writes are not granted.
+
+**Governance invariant for current operations:** synchronize evidence, decision, assignment/instance state, ledger and index in one authorized conditional control publication, or record `STATE_SYNC_PENDING`. This is a coordinator working procedure, not a new revision of portable v1.0.

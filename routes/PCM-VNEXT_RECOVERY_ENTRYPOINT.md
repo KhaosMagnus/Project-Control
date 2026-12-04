@@ -1,3 +1,10 @@
+## CURRENT ADMINISTRATIVE POINTER / PCM-CONTROL-TRUTH-001
+
+**For project-wide operative governance, open [PCM-CONTROL_CURRENT_STATE.md](PCM-CONTROL_CURRENT_STATE.md).** The R2 successor below describes the vNEXT centralization and external audit at its earlier cut; this current pointer additionally tracks PCM-002, reviewer instance identity, the R8 author candidate, and the required corrected IQA-008 handoff. Never use the 2026-11-22 instance registry state as present-tense authority.
+
+**IQA-008:** original handoff was missing a target-instance ID. The corrected live route is `handoffs/PCM-P1-VNEXT-DES-008_IQA-008_IDENTITY_CORRECTED_R1_2026-12-04.md`; recipient `PCM-IDQA-001` is a logical `ASSIGNED_NOT_STARTED` seat, not an established chat or completed review.
+
+---
 # PCM vNEXT — Stable recovery entrypoint
 
 **Current operational route:** [PCM-VNEXT_RECOVERY_ENTRYPOINT-R2.md](PCM-VNEXT_RECOVERY_ENTRYPOINT-R2.md) in the same immutable Git revision as this file. Always resolve `refs/heads/meta/project-control` to a full commit SHA, open this entrypoint at that commit, then follow R2 and verify referenced sources.

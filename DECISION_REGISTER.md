@@ -23,3 +23,23 @@ La formulación MAJOR/MINOR/PATCH del borrador precedente sigue siendo propuesta
 ## PCM-BRANCH-STRATEGY-001 — Aprobación del Owner / 2026-11-22
 
 | Estrategia local del maestro | Owner | Aprobó aplicar desarrollo mediante `dev/portable` desde `main`, ramas de función/fix temporales cuando proceda; mantener main protegida y no integrar sin QA y autorización | Mensaje Owner observado directamente en esta conversación; constancia secundaria reproducible `decisions/PCM-BRANCH-STRATEGY-001_OWNER_APPROVAL_2026-11-22.md`. No es adopción global del protocolo |
+
+
+---
+
+## Prospective reconciliation of Owner decisions — PCM-CONTROL-TRUTH-001 / 2026-12-04
+
+**Evidence qualifier:** Direct Owner conversation turns can be observed by PCM-002 in this originating chat. A GitHub record authored by PCM-002 is **secondary transcription** for an external party without the original turn. Git commits prove publication, not message authorship. Do not invent direct durable Owner signatures or original chat URLs.
+
+| ID / domain | Status | Source and limit |
+|---|---|---|
+| PCM-001→PCM-002 coordinator continuity | OWNER DIRECTED / CURRENT OWNER RECOGNIZED | 2026-11-22 takeover report local SHA-256 `c5d053f37c4ddb5f675c1686cf7a486c1a547f6c670b9fa41ffe85ed8c971ae5`; direct current Owner instruction; no general executive authority |
+| PCM-P1-VNEXT-G-C / R5 | ACCEPTED DESIGN ONLY | exact SHA-256 `25e0618857fb42d71a1c74157c9b977d55954feab944c6d9bb409b667ada47ea`; secondary Git transcription and independent IQA-005 PASS |
+| G-PUB-A | GRANTED/CONSUMED | 18 exact public files and verification receipt; no repeat grant |
+| G-PUB-B | GRANTED/CONSUMED | external QA archive and route update, meta commit `320824f81d7ddc89ba4748d9de1b90653c390406` |
+| G-PUB-C + IQA-008 | GRANTED, DOCUMENTARY WRITES CONSUMED; QA READ-ONLY ASSIGNMENT AVAILABLE, DELIVERY PENDING | R8 exact `f3ae14dd9b43424b9c3d186a274cc677693e5d2a8e57a5f20ba8a508f3b83768`, 2 commits on dev/meta; no product implementation |
+| PCM-CONTROL-TRUTH-001 | OWNER DIRECTED RECONCILIATION / BOUNDED DOCUMENTARY AUTHORITY | Owner demanded complete discoverable gap audit and instance/ledger repair; see decision file; not an unbounded repository/admin grant |
+| IMP-07 inclusion, R8 acceptance | **PENDING SEPARATE OWNER DECISIONS** | publication of R8 and review assignment do not accept or adopt |
+| Main, v1.0, security rulesets, integration/release, other project adoptants | **NOT GRANTED BY CURRENT DIRECTIVE** | require their own competent authorization |
+
+**New logical recipient identity:** `PCM-IDQA-001` allocated for the already-authorized `PCM-P1-VNEXT-DES-008-IQA-008` seat, initial status `ASSIGNED_NOT_STARTED`. No real chat, human identity or independent QA is certified by the allocation.

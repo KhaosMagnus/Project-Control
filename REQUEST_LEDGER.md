@@ -98,3 +98,23 @@ OWNER GRANTED (local): activar desarrollo del estándar en `dev/portable`, nacid
 **Candidato R2 publicado documentalmente:** SHA-256 de bytes de origen `fcf3acab3927731b61e6c7ca3a8f4ab4ca9b1b0fe27b19a3be152fd369fdfc15`, 23,117 bytes, 221 líneas; Git blob exacto `3e817012a1207eec3fe20a058333724b13b20506`. **Estado de diseño:** `PUBLISHED CANDIDATE / CORRECTIVE R2 / NOT QA ACCEPTED / NOT NORMATIVELY ADOPTED`. La cabecera interna `PREPARED OFF-REPO / NOT PUBLISHED` describe su estado histórico al redactarse; no se editó el contenido para alterar el artefacto cuya identidad aprobó publicar el Owner. El commit exacto de esta publicación debe resolverse mediante la rama y el historial Git, sin auto-referencia circular.
 
 **Correcciones preparadas:** F1 `DEFERRED_BY_AUTHORITY` requiere decisión; F2 mapea `REJECT` y estados por ámbito; F3 modela grant de un solo uso e incertidumbre/readback. Se proponen 14 criterios AR-AC01–14 y 24 escenarios documentales (18 AR-T, 6 AR-N), no ejecutados. QA1 R1 `DOCUMENTARY REVISE`, QA2 R1 `DESIGN PASS (CONDITIONAL)`; los informes siguen en sus custodias anteriores y no se incorporan en este commit público. **NEXT:** solicitud distinta al Owner para preparar/activar re-QA focalizada de R2 sobre candidato exacto. No inferir autorización de QA de esta decisión de publicación.
+
+
+---
+
+## PCM-CONTROL-TRUTH-001 — Current request and execution reconciliation / 2026-12-04
+
+| Work ID | Owner decision / source grade | Observable Git action or candidate | Current status / next owner |
+|---|---|---|---|
+| PCM-001 → PCM-002 succession | Owner-directed rollover of 2026-11-22 reported in local takeover audit; current Owner explicitly recognizes PCM-002; original historic turn not independently portable | Prior registry omitted PCM-002 until this corrective publication | DOCUMENTARY IDENTITY RECONCILED; no grant inherited; PCM-002/Owner |
+| PCM-P1-VNEXT G-C | Owner acceptance of exact R5 design; primary turn not externally available, Git transcription secondary | `decisions/PCM-P1-VNEXT-G-C_OWNER_DESIGN_ACCEPTANCE_TRANSCRIPTION.md` + IQA-005 | ACCEPTED_DESIGN_ONLY; no implementation/IMP-07 authorization |
+| G-PUB-A / PCM-CENTRALIZATION-001 | GRANTED documentary ingest | dev `76f224cdf6d2039cf0cf9c8e4287870758dbe200`, meta `a50be35551e5aa87510a141ce8cdc4720e13f6c6`, receipt `65f9533e5dc49b07b643f8254f4789e7846713f1` | COMPLETED VERIFIED, no repetition needed |
+| G-PUB-B | GRANTED read-only external QA archive and successor route | meta `320824f81d7ddc89ba4748d9de1b90653c390406`; 2 external reports + route | COMPLETED VERIFIED; external A PASS/B REVISE historical |
+| G-PUB-C + IQA-008 | Owner GRANTED R8+instruction publication and one bounded read-only independent review | dev `8c73a14dbe0802e00b87a42e3c1532502c9b279d`, meta `7f34b2b235b76efffda5c94db18211cd1f5be680` | PUBLISH VERIFIED; REVIEW NOT DISPATCHED; target ID defect |
+| PCM-CONTROL-TRUTH-001 | **Owner current direct instruction:** execute identity repair and audit/document missing governance state; source grade primary observed in originating conversation, secondary external | This containing corrective control commit after readback | DOCUMENTARY REPAIR; unproven external facts remain OPEN |
+| PCM-P1-VNEXT-DES-008-IQA-008 | prior read-only QA grant + corrected target allocation `PCM-IDQA-001` | `handoffs/PCM-P1-VNEXT-DES-008_IQA-008_IDENTITY_CORRECTED_R1_2026-12-04.md` | ASSIGNED_NOT_STARTED / NO CHAT ACK / QA PENDING; Owner routes to reviewer |
+| IMP-07 inclusion | preparation authorized only; no adoption decision observed | R8 author draft pending independent QA | SCOPE DECISION PENDING; Owner |
+| R5 implementation | design acceptance only | portable builder and successor implementation not present in product branch | IMPLEMENTATION NOT AUTHORIZED; Owner for execution |
+| PCM-GOV-AUTHREQ R2 | historical focused dual QA reported DESIGN PASS (CONDITIONAL) in 2026-11-30 local improvement audit, sources not all publicly mirrored | archived R2 and older packet paths; report originals external/local | NOT NORMLY ADOPTED; pending provenance/custody and Owner normative decision |
+
+**Historic entries from the 2026-11-22 ledger above remain preserved as observed at their own date; e.g. an old `NEXT: re-QA` may have been superseded by later evidence. Never silently elevate historic reports to grants or QA gate satisfaction.**

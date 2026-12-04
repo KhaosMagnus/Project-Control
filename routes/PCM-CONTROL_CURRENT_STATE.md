@@ -1,0 +1,30 @@
+# Project Control Master — Canonical current control route
+
+**Purpose:** recovery without past chat memory. Read this file and live `meta/project-control` HEAD first. The original files remain frozen at their own commits; this route is a mutable control projection subject to authorized conditional updates.
+
+**Coordinator:** `PROJECT_CONTROL_MASTER / PCM-002`, provisional accountable successor of `PCM-001`, Owner-recognized for bounded documentary coordination. See [instance continuity](../records/instances/PCM-CONTROL-TRUTH-001_INSTANCE_CONTINUITY_AND_IQA008_2026-12-04.md) and [instance registry](../INSTANCE_REGISTRY.md). Never infer permanent executive or release authority from the coordinator label.
+
+**Repo at pre-repair observation:**
+- `main@6d6f3639bc0cb84bc76845ad66f859e3fa1117bb` — README-only, no release.
+- `dev/portable@8c73a14dbe0802e00b87a42e3c1532502c9b279d` — exact v1.0 frozen archive plus R1–R8 product design candidates.
+- `meta/project-control@7f34b2b235b76efffda5c94db18211cd1f5be680` — governance state before this reconciliation. Determine actual containing commit via GitHub and revalidate live refs. Never assume these old heads remain current.
+
+## Effective work state
+1. **R5 / DES-005:** IQA-005 `DESIGN PASS`, Owner `G-C` design acceptance only; R5 SHA-256 `25e0618857fb42d71a1c74157c9b977d55954feab944c6d9bb409b667ada47ea`. No implementation grant.
+2. **R6 and R7:** design REVISE; historical candidates remain frozen.
+3. **R8 / DES-008:** exact SHA-256 `f3ae14dd9b43424b9c3d186a274cc677693e5d2a8e57a5f20ba8a508f3b83768`; author correction, QA not completed, Owner has NOT accepted as successor.
+4. **IQA-008:** Owner granted read-only review; original handoff lacked a named target instance. Logical seat `PCM-IDQA-001` is registered `ASSIGNED_NOT_STARTED` with actor/chat unverified, and [corrective handoff R1](../handoffs/PCM-P1-VNEXT-DES-008_IQA-008_IDENTITY_CORRECTED_R1_2026-12-04.md) is prepared. Actual delivery and ACK pending; independently verify current status before sending.
+5. **IMP-07:** proposed module, scope/adoption not accepted. R8 does not alter R5 acceptance, frozen v1.0 or any adopter's pin.
+6. **G-PUB-A/B/C:** documentary publications completed and readback verified (receipt and Git commits linked in [audit](../audits/PCM-CONTROL-TRUTH-001_GOVERNANCE_RECONCILIATION_AUDIT_2026-12-04.md)); their grants never authorize new product execution.
+
+## Authoritative supporting index
+- [Gap matrix](../inventory/PCM-CONTROL-TRUTH-001_GAP_REGISTER_2026-12-04.md): unresolved identity/evidence/legacy/source continuity, with closure criteria.
+- [Owner direction](../decisions/PCM-CONTROL-TRUTH-001_OWNER_DIRECTION_AND_AUTHORITY_2026-12-04.md): scoped remediation, secondary-transcribed externally.
+- [Request ledger](../REQUEST_LEDGER.md), [decision register](../DECISION_REGISTER.md), [artifact index](../ARTIFACT_INDEX.md), [role registry](../ROLE_REGISTRY.md), [instance registry](../INSTANCE_REGISTRY.md) and [project state](../PROJECT_STATE.md).
+- [vNEXT recovery R2](PCM-VNEXT_RECOVERY_ENTRYPOINT-R2.md) and [G-PUB-A receipt](../operations/PCM-CENTRALIZATION-001_PUBLICATION_RETURN.md).
+- [R8 exact candidate](https://github.com/KhaosMagnus/Project-Control/blob/8c73a14dbe0802e00b87a42e3c1532502c9b279d/planning/vnext/PCM-P1-VNEXT-DES-008_R8_N01_N02_FOCUSED_CORRECTIVE_SPEC_2026-12-04.md).
+
+## Operational invariant (coordinator practice, not newly adopted portable standard)
+When recording a future authorized decision, grant, reviewer assignment, QA receipt or publication, reconcile its original evidence, ID, scope, effective state, ledger/index and next owner in the **same guarded control operation**, or explicitly leave `STATE_SYNC_PENDING` with a route to completion. Do not report closed on publication of a disconnected artifact. `EXPECTED_HEAD`, scoped writes, actual commit/tree/blob readback and preserved history are required for Git operations.
+
+**Current next handoff:** Owner routes IQA-008 to a real independent reviewer conversation only after verifying the registered target seat and corrected handoff. PCM-002 independently updates the binding/ACK state under allowed control-write authority, then receives the QA report. No release or implementation action is inferred.

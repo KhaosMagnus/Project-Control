@@ -155,3 +155,11 @@ Owner-approved `dev/portable` created from `main@6d6f3639bc0cb84bc76845ad66f859e
 
 Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
 OPERATIONAL_STATE_RECOVERED / HISTORICAL_EVIDENCE_PARTIAL. [Checkpoint](operations/PCM-003_EMERGENCY_SUCCESSION_CHECKPOINT_2026-12-05.md) current recovery entry; CT/LC gaps qualified. R5 accepted design only, R8 reported DESIGN PASS, IMP-07/R8 decisions pending. ENF-001 dev CI pass, technical QA pending, not enforced on meta. Main README-only, dev candidate preserved. PCM-RECOVERY-004 registered, awaiting Owner dispatch; historical recovery does not block unrelated product planning.
+
+
+---
+
+## PCM-003 — return receipt / 2026-12-05
+
+Latest delta to emergency succession; previous projections historical for affected items. PCM-003 remains active bounded coordinator. RECOVERY-004 REPORT_RECEIVED / ORIGINALS_LOCATED / REVIEW_PENDING; ENF-001 IQA-001 REPORT_RECOVERED / ORIGINAL_HASH_VERIFIED / TECHNICAL_REVISE_REPORTED / OWNER_DISPOSITION_PENDING; ENF remains NOT_ENFORCED. No acceptance, product authorization or full historical recovery implied.
+[Receipt](operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md) records actual recovery return and independently recalculated report hashes, not underlying custody certification. R5 design accepted; R8 DESIGN PASS reported, no scope/acceptance change. ENF report TECHNICAL REVISE, TQA-01..08, CI success preserved; no deployment. Return transport deficiency identified; [R1 draft](proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md) not adopted.

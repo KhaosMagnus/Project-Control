@@ -219,3 +219,11 @@ Effective at the containing published and read-back revision; prior dated states
 | PCM-RECOVERY-004 | [assignment](handoffs/PCM-RECOVERY-004_PCM-REC-001_READ_ONLY_2026-12-05.md) | Registered, dispatch pending |
 
 All exact objects resolve at containing commit. No pre-claimed receipt.
+
+
+---
+
+## PCM-003 — return receipt / 2026-12-05
+
+Latest delta to emergency succession; previous projections historical for affected items. PCM-003 remains active bounded coordinator. RECOVERY-004 REPORT_RECEIVED / ORIGINALS_LOCATED / REVIEW_PENDING; ENF-001 IQA-001 REPORT_RECOVERED / ORIGINAL_HASH_VERIFIED / TECHNICAL_REVISE_REPORTED / OWNER_DISPOSITION_PENDING; ENF remains NOT_ENFORCED. No acceptance, product authorization or full historical recovery implied.
+[Return receipt](operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md) contains exact names, sizes and SHA-256 of two recovery report files and technical QA original, held privately. [Return envelope R1 draft](proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md) is an unadopted local pilot proposal. No private source bytes or locators published.

@@ -88,3 +88,11 @@ La formulación MAJOR/MINOR/PATCH del borrador precedente sigue siendo propuesta
 
 Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
 [PCM-003-AUTHREQ-001](decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md) GRANTED, seven points/restrictions. Direct Owner decision observed, secondary attribution externally. PCM-003 may record material events and delegate read-only work during recovery. Owner direction: challenge inherited assumptions, reduce overhead, advance usable successor through ordinary branch development. No silent revocation of policy. PCM-RECOVERY-004 assigned under point 6. No product implementation, permission changes, main writes, acceptance or release authorized.
+
+
+---
+
+## PCM-003 — return receipt / 2026-12-05
+
+Latest delta to emergency succession; previous projections historical for affected items. PCM-003 remains active bounded coordinator. RECOVERY-004 REPORT_RECEIVED / ORIGINALS_LOCATED / REVIEW_PENDING; ENF-001 IQA-001 REPORT_RECOVERED / ORIGINAL_HASH_VERIFIED / TECHNICAL_REVISE_REPORTED / OWNER_DISPOSITION_PENDING; ENF remains NOT_ENFORCED. No acceptance, product authorization or full historical recovery implied.
+Owner asked to assess deficient specialist returns. PCM-003 diagnosed asymmetric copy-ready transport requirements. [PCM-RETURN-001 R1](proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md) is a draft, not Owner-approved normative change. [Receipt](operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md) records evidence, no acceptance or policy revocation.

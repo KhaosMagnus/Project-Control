@@ -91,3 +91,11 @@ The initial continuity tree was published and **18/18 exact Git blobs** independ
 
 Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
 Read [grant](../decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md), [checkpoint](../operations/PCM-003_EMERGENCY_SUCCESSION_CHECKPOINT_2026-12-05.md), [instance event](../records/instances/PCM-003_SUCCESSION_AND_PCM-REC-001_ASSIGNMENT_2026-12-05.md) and [registered PCM-RECOVERY-004 handoff](../handoffs/PCM-RECOVERY-004_PCM-REC-001_READ_ONLY_2026-12-05.md). Next: Owner dispatches to PCM-REC-001; PCM-003 receives pending TQA under existing R2, then registers critical review and technical preparation. Historical recovery parallel to bootstrap planning. R8 DESIGN PASS reported, IMP-07 scope/R8 acceptance pending. ENF-001 not enforced. Main/dev unchanged.
+
+
+---
+
+## PCM-003 — return receipt / 2026-12-05
+
+Latest delta to emergency succession; previous projections historical for affected items. PCM-003 remains active bounded coordinator. RECOVERY-004 REPORT_RECEIVED / ORIGINALS_LOCATED / REVIEW_PENDING; ENF-001 IQA-001 REPORT_RECOVERED / ORIGINAL_HASH_VERIFIED / TECHNICAL_REVISE_REPORTED / OWNER_DISPOSITION_PENDING; ENF remains NOT_ENFORCED. No acceptance, product authorization or full historical recovery implied.
+See [receipt](../operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md) and [return envelope R1 draft](../proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md). Next: PCM-003 review recovered reports, evaluate ENF correction/defer and register next specialist tasks; Owner retains reserved decisions. No repeat retrieval request to Owner. R8/IMP-07 pending.

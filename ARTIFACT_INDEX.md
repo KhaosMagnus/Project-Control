@@ -197,3 +197,10 @@ All new ENF-002 meta paths above are resolved at the **single containing governa
 | Historical docs held outside public Git | earlier Grok CAL-002, restricted P0 custody originals, chat transcript | NOT ASSUMED PORTABLE, classifications pending |
 
 These new current-control documents resolve at this publication's **containing Git commit**; verify actual blob/parent/readback rather than inventing SHA before the commit exists.
+
+
+### PCM-CONTINUITY-003 — Published verification and direct Owner transport / 2026-12-05
+
+- `operations/PCM-002_PRESATURATION_PUBLICATION_READBACK_2026-12-05.md`: exact parent `a42668bee4ffbeba9b973c85d3ce43443fe2af09`, committed `91a6c2b8b3ebda05e7054caa7b390bccd9e469f6`, 18/18 target blob readback, no main/dev change.
+- `handoffs/PCM-CONTINUITY-003_COPY_READY_DISPATCH_SCRIPTS_2026-12-05.md`: actual text prompts for PCM-TQA-001 corrected R2 continuation and PCM-003 **read-only** recovery rehearsal. Published Owner transport scripts, **not evidence that another chat received them**.
+- **Remaining open:** TQA effective QA and actor conflicts, independent recovery rehearsal, full original chat preservation, ENF-001 installed enforcement, and Owner dispositions for R8/IMP-07.

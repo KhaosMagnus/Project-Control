@@ -78,3 +78,8 @@ The root/identity/ledger repair was published at `meta/project-control@6b897e46f
 **ENF-001 deployment:** developed/tested `dev@31c78939da93fc512880cf332e15ed9b0917e733`, receipt `dev@a4db7829ad4851bf43752643ac6042f3b0fc25b3`, GitHub Actions run `47313745092` success. `NOT_ENFORCED_ON_META`; Markdown→JSON migration/adapter and actual required status check unimplemented.
 
 **Next two Owner-routed actions:** send ready-to-copy *corrected* TQA R2 message; independently test the standby PCM-003 recovery entrypoint in a fresh chat before any actual coordinator migration. Preserve exact source IDs and a qualified gap list; no code/protection modifications implied.
+
+
+### PCM-002 checkpoint publication verification / 2026-12-05
+
+The initial continuity tree was published and **18/18 exact Git blobs** independently read back at `meta/project-control@91a6c2b8b3ebda05e7054caa7b390bccd9e469f6` (9 new + 9 modified files; zero deletions; main and dev unchanged). [Execution/readback receipt](../operations/PCM-002_PRESATURATION_PUBLICATION_READBACK_2026-12-05.md) and [Owner copy-ready TQA/PCM-003 dispatch scripts](../handoffs/PCM-CONTINUITY-003_COPY_READY_DISPATCH_SCRIPTS_2026-12-05.md) are preserved in this subsequent control revision. Do not claim an independent fresh-chat recovery test yet; standby PCM-003 remains RESERVED_NOT_ACTIVE.

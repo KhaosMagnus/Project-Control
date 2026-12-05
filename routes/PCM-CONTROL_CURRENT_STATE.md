@@ -59,3 +59,22 @@ The root/identity/ledger repair was published at `meta/project-control@6b897e46f
 **Next action:** coordinator must give Owner a **copy-ready transport message** with this exact source/target/assignment and frozen GitHub link. Owner routes to one actual technical reviewer chat. Recipient ACK and independent report, when returned, require their own authoritative control reconciliation. An earlier `PCM-IDQA-001` (R8 design QA) is a different logical assignment.
 
 **IQA-008 external return:** owner-conversation text attributed to `PCM-IDQA-001` reports DESIGN PASS on the exact R8 SHA, but its original is not archived in this ENF-002 control publication; no automatic Owner acceptance or IMP-07 adoption.
+
+
+---
+
+## CURRENT RECOVERY OVERRIDE — PCM-CONTINUITY-003 / 2026-12-05
+
+**Use this most recent projection** over any previous dated "CURRENT" section in this same historical route. First resolve actual HEAD of `refs/heads/meta/project-control` and read the corresponding `PROJECT_STATE.md`, `INSTANCE_REGISTRY.md`, `REQUEST_LEDGER.md`, `DECISION_REGISTER.md`, `ARTIFACT_INDEX.md` and `ROLE_REGISTRY.md`.
+
+**Presaturation checkpoint:** [PCM-002 recovery record](../operations/PCM-002_PRESATURATION_RECOVERY_CHECKPOINT_2026-12-05.md), [source-loss audit](../audits/PCM-002_CONTEXT_LOSS_RISK_AUDIT_2026-12-05.md), [24-gap matrix](../inventory/PCM-002_CONTEXT_LOSS_GAP_MATRIX_2026-12-05.md). Private chat **not** wholly backed up, no reliable remaining-token estimate.
+
+**Coordinators:** PCM-002 remains accountable. PCM-003 is a **reserved, inactive** successor seat. [Owner-routed standby handoff](../handoffs/PCM-003_STANDBY_RECOVERY_HANDOFF_2026-12-05.md) and [registered limits](../records/instances/PCM-003_STANDBY_REGISTRATION_2026-12-05.md). A new chat must verify GitHub and actual Owner activation; no implicit baton passing.
+
+**ENF-001 QA intake:** original TQA-001 handoff at `meta@a42668bee4ffbeba9b973c85d3ce43443fe2af09` had internal contradictory actor verification rule. Its [R2 successor](../handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_INTAKE_CORRECTION_R2_2026-12-05.md) permits conditional read-only review after logical identity/current pin/conflict preflight and explicit uncertainty. Owner-forwarded ACK is [transcribed with provenance](../records/instances/PCM-TQA-001_OWNER_FORWARDED_ACK_RECEIPT_2026-12-05.md); actor/platform and technical independence remain NOT_VERIFIED. **No independent ENF-001 QA verdict received**.
+
+**R8 QA:** exact original [IQA-008 DESIGN PASS report](../reviews/vnext/PCM-P1-VNEXT-DES-008_IQA-008_INDEPENDENT_REPORT.md), blob `6061e0316e6f66845f426a7ded135c14951e5910`, SHA-256 `af31b08905261de9934084daaf5dbd77d118fb209c2ed8c2c776eaba2fc60578`. Reviewer reported PASS on exact R8, **no Owner acceptance, integration or IMP-07 adoption**.
+
+**ENF-001 deployment:** developed/tested `dev@31c78939da93fc512880cf332e15ed9b0917e733`, receipt `dev@a4db7829ad4851bf43752643ac6042f3b0fc25b3`, GitHub Actions run `47313745092` success. `NOT_ENFORCED_ON_META`; Markdown→JSON migration/adapter and actual required status check unimplemented.
+
+**Next two Owner-routed actions:** send ready-to-copy *corrected* TQA R2 message; independently test the standby PCM-003 recovery entrypoint in a fresh chat before any actual coordinator migration. Preserve exact source IDs and a qualified gap list; no code/protection modifications implied.

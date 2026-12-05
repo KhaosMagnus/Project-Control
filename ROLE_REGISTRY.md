@@ -32,3 +32,16 @@
 ## ENF-002 — Rol acotado de QA técnica / 2026-12-04
 
 **Role ID:** `INDEPENDENT_TECHNICAL_QA`. Instancia lógica registrada `PCM-TQA-001`; único encargo actual `PCM-STATE-INTEGRITY-002-ENF-001-IQA-001` sobre commit de código `31c78939da93fc512880cf332e15ed9b0917e733`. Solo lectura de GitHub, pruebas locales descartables, análisis técnico y reporte al Owner → PCM-002. No modificaciones GitHub, diseño/aceptación por el Owner, cambios de permisos, integración, releases, adopciones, QA de R8 ni autorización de futuros encargos. La separación de rol no certifica independencia humana. `ASSIGNED_NOT_STARTED` hasta ACK verificable; ver `INSTANCE_REGISTRY.md` y la instrucción completa enlazada en el índice.
+
+
+---
+
+## PCM-CONTINUITY-003 — Effective roles and retention / 2026-12-05
+
+**CONTROL_COORDINATOR:** `PCM-002` remains the current accountable instance for bounded documentary governance; `PCM-003` is a `RESERVED_NOT_ACTIVE` successor seat only. No simultaneous second coordinator and no inherited GitHub permissions.
+
+**INDEPENDENT_TECHNICAL_QA:** `PCM-TQA-001`, assigned ENF-001 read-only review, Owner-forwarded ACK recorded. Platform actor/human independence not verified; report not received. Operative intake R2 resolves a contradictory trigger while preserving conflict-based STOP.
+
+**INDEPENDENT_DESIGN_QA:** `PCM-IDQA-001`, Owner-delivered IQA-008 return reports R8 exact `DESIGN PASS`, original now archived. Reviewer identity limits and separate Owner product acceptance apply.
+
+**Owner-reserved rights unchanged:** policy-version adoption, actual implementation/integration/release, permissions, scope, and other projects' own control.

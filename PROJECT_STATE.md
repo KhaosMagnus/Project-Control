@@ -132,3 +132,18 @@ Owner-approved `dev/portable` created from `main@6d6f3639bc0cb84bc76845ad66f859e
 - **ENFORCEMENT:** `NOT DEPLOYED / NOT TECHNICALLY ENFORCED`. El actual `meta/project-control` utiliza Markdown; el validador espera JSON estructurado y su CI experimental vive en dev. Ruleset `R-META` no exige status check de integridad. Requiere migración o adaptador fiel, QA, autorización e instalación verificada.
 - **Recibo original IQA-008 (fuera del alcance sustantivo ENF-002):** en la conversación del Owner se recibió texto atribuido a `PCM-IDQA-001` que declara `DESIGN PASS` para R8 SHA-256 `f3ae14dd9b43424b9c3d186a274cc677693e5d2a8e57a5f20ba8a508f3b83768`. **`INBOUND_REPORTED / ORIGINAL_NOT_ARCHIVED_IN_GITHUB / GOVERNANCE_DISPOSITION_PENDING`**. Esta nota no altera la aceptación de R8/IMP-07 ni acredita la identidad técnica del remitente; requiere recepción y custodia del informe original en operación propia.
 - **Next:** Owner despacha QA técnica a un chat real y el receptor ACK; PCM-002 registra la devolución/competencia/resultado bajo grant aplicable. La migración y required-check necesitan permisos e ingeniería separados, no inferidos.
+
+
+---
+
+## MOST RECENT OPERATIVE CHECKPOINT — PCM-CONTINUITY-003 / 2026-12-05
+
+**Source:** this file's containing exact `meta/project-control` commit. Earlier dated sections are retained as historic snapshots, **not** authoritative current operational values. See `routes/PCM-CONTROL_CURRENT_STATE.md`.
+
+- **Current coordinator:** `PCM-002 ACTIVE_BOUNDED_DOCUMENTARY`; `PCM-003 RESERVED_NOT_ACTIVE`, never silently activated by saturation.
+- **ENF-001:** exact code `dev/portable@31c78939da93fc512880cf332e15ed9b0917e733`; receipt `a4db7829ad4851bf43752643ac6042f3b0fc25b3`; run `47313745092` success. `TECHNICAL_QA_REPORT_PENDING`. Current meta Markdown not supported by JSON-only ENF validator; no required check, no enforcement.
+- **PCM-TQA-001:** Owner forwarded an ACK referencing `meta@a42668bee4ffbeba9b973c85d3ce43443fe2af09`, exact ENF code and assignment. `ACTOR_ID=NOT_VERIFIED` and `INDEPENDENCE=HUMAN_AND_TECHNICAL_NOT_VERIFIED`. Old intake contradictory; R2 current clarification permits **conditional read-only assessment** after current revision and no-conflict/no-prior-authorship declaration. No active actor certified and no technical QA verdict.
+- **R8:** exact blob `0370926e36696c520238a1b73e41e122cbeada36`, SHA-256 `f3ae14dd9b43424b9c3d186a274cc677693e5d2a8e57a5f20ba8a508f3b83768`. Original IQA-008 report `reviews/vnext/PCM-P1-VNEXT-DES-008_IQA-008_INDEPENDENT_REPORT.md`, 34,078 bytes, Git blob `6061e0316e6f66845f426a7ded135c14951e5910`; reports DESIGN PASS on **design only**, N01/N02 closed, two LOW editorial findings. **Owner acceptance of R8/IMP-07 not observed** and not inferred.
+- **Presaturation risk:** exact source-loss audit `audits/PCM-002_CONTEXT_LOSS_RISK_AUDIT_2026-12-05.md`, 24-gap matrix `inventory/PCM-002_CONTEXT_LOSS_GAP_MATRIX_2026-12-05.md`, current checkpoint `operations/PCM-002_PRESATURATION_RECOVERY_CHECKPOINT_2026-12-05.md`. No exact remaining ChatGPT capacity known. Full private chats NOT exhaustively archived.
+- **Standby recovery:** `PCM-003 RESERVED_NOT_ACTIVE` and `handoffs/PCM-003_STANDBY_RECOVERY_HANDOFF_2026-12-05.md`. Owner must explicitly designate successor and reader must independently verify GitHub head before using it as current.
+- **Continuing dependencies:** independent ENF-001 technical QA, R8/IMP-07 scope+Owner acceptance, Markdown adapter/migration, branch required status check with proof of blocking, restricted local source custody, historic Owner turn provenance. No automatic new Git rights.

@@ -29,3 +29,13 @@ Do not merge `meta/project-control` into `main` or vice versa.
 - [Effective current control-state route](routes/PCM-CONTROL_CURRENT_STATE.md)
 
 A registered logical reviewer does not prove an active chat. Control-state sync is now a required coordinator procedure; **technical CI/ruleset enforcement remains pending**, and the portable successor change proposal is not yet accepted.
+
+
+## Continuity / source-of-truth entrypoint — 2026-12-05
+
+For current recoverable Project Control Master governance, start at [live control route](routes/PCM-CONTROL_CURRENT_STATE.md), [PCM-002 presaturation checkpoint](operations/PCM-002_PRESATURATION_RECOVERY_CHECKPOINT_2026-12-05.md), [loss-risk audit](audits/PCM-002_CONTEXT_LOSS_RISK_AUDIT_2026-12-05.md) and [24-item evidence gap matrix](inventory/PCM-002_CONTEXT_LOSS_GAP_MATRIX_2026-12-05.md).
+
+PCM-002 is the accountable coordinator. PCM-003 is a standby **NOT ACTIVE**. PCM-TQA-001 ACK was forwarded by Owner with actor NOT_VERIFIED; corrected intake R2 permits qualified read-only QA only after source/role/conflict preflight. Original R8 IQA-008 reviewer report is now archived exactly but is **not** Owner product acceptance. Machine-enforced control integrity remains absent from the meta ruleset.
+
+Use latest verified branch HEAD, not the historical commit pins in dated snapshots. This public index does not assert that the original PCM-002 conversation is exhaustively archived.
+

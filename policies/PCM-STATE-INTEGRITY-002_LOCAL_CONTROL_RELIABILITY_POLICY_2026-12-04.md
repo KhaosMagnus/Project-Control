@@ -46,3 +46,16 @@ Observed active ruleset `R-META` has deletion, non-fast-forward and linear-histo
 **Therefore this policy is immediately binding for PCM-002's stated documentary procedure, but prevention is only procedure-enforced, not platform-enforced.** Technical guarantee requires: owner-approved code/test implementation in `dev/portable`, machine-readable event schema, tests for instance/handoff/ledger deltas, an installed CI check, branch ruleset required-check configuration with effective privileges, negative tests proving direct bypass is rejected and independent QA. Do not claim it exists before that evidence.
 
 **Next accountable action:** prepare a bounded engineering authorization for the integrity validator and required-check integration. Keep IQA-008 review separate and in read-only mode. Product implementation/release remains Owner-controlled.
+
+
+---
+
+## ENF-001 TQA first-intake interpretation correction / 2026-12-05
+
+**Additive prospective clarification:** the logical instance identifier `PCM-TQA-001` belongs to the registered **assignment seat**, not to a verifiable human/platform actor. Receipt `ACK_REPORTED_OWNER_FORWARDED` and actor evidentiary grade `NOT_VERIFIED` may coexist; the latter does **not** automatically prevent a qualified **read-only functional evaluation** if role, assignment, owner-routed handoff, source SHA and no concurrent binding match, and if the reviewer discloses known participation/conflicts and uncertainty. Do not assert `ACTIVE_VERIFIED_ACTOR` or `INDEPENDENCE_PROVEN` in that case. Any actual mismatch, known authorship conflict, revoked authority or unsafe request still requires STOP.
+
+**Authoritative operative R2:** `handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_INTAKE_CORRECTION_R2_2026-12-05.md`. The original contradictory handoff remains unchanged and historically pinned; R2 only corrects the intake condition, not the technical QA scope/grants.
+
+**Continuity operationalization:** after each Owner grant, independent QA return, ACK, product/control publication or high-impact decision, reconcile event evidence, actor/instance/assignment distinctions, state, decision/ledger/index, pending next owner and recoverable route before asserting closed. For chat limits, record a checkpoint **without relying on unavailable remaining-token estimates**. A standby instance may be preallocated `RESERVED_NOT_ACTIVE`, but cannot self-activate or inherit permissions merely because the previous conversation is saturated. A ready-to-copy Owner message must be delivered whenever an actual transfer is requested.
+
+**Enforcement grade:** policy-only as of this cut. No automated required meta status check, actor authentication or cross-chat event ingestion has been proven.

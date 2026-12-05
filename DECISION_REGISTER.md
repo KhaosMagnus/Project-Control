@@ -65,3 +65,18 @@ La formulación MAJOR/MINOR/PATCH del borrador precedente sigue siendo propuesta
 - **NOT GRANTED:** ninguna escritura en `main` o `dev/portable`, ni cambios de código, permisos, rulesets, CI requerido, implementación, integración, release, adopciones, aceptación de ENF-001 o aceptación del diseño R8/IMP-07.
 - **Current objective status:** `ENF-001 DEVELOPMENT CI PASS / READBACK VERIFIED`, pero `TECHNICAL_QA_PENDING / META_REQUIRED_CHECK_NOT_DEPLOYED`. Actos de integración/aceptación futuros separados.
 - **Source/technical evidence:** `decisions/PCM-STATE-INTEGRITY-002_ENF-002_OWNER_GRANT_TRANSCRIPTION_2026-12-04.md`, `operations/PCM-STATE-INTEGRITY-002_ENF-002_ENF-001_READBACK_AND_GATES_2026-12-04.md`, run `47313745092`.
+
+
+---
+
+## PCM-CONTINUITY-003 — Corrective owner direction / 2026-12-05
+
+**Owner direct in PCM-002 originating chat; secondary transcription in public GitHub**: the intake contradiction must be corrected under the actual protocol, and a source-of-truth loss audit / presaturation continuity checkpoint must be prepared. `GRANTED_BOUNDED_DOCUMENTARY_CORRECTION`; exact archived source is not an externally authenticated Owner turn. See `decisions/PCM-CONTINUITY-003_OWNER_CORRECTION_AND_PRESATURATION_DIRECTIVE_2026-12-05.md`.
+
+**Interpretation:** `ACTOR_ID=NOT_VERIFIED` in the **Owner-forwarded** technical QA ACK is honest evidence grade, not standalone permanent STOP. Reviewer functional independence, past participation, conflict, scope and actual source still require verification. This is **not** a waiver of independent QA or permission for the author to review itself.
+
+**IQA-008 report observed:** exact source report 34,078 bytes / SHA-256 `af31b08905261de9934084daaf5dbd77d118fb209c2ed8c2c776eaba2fc60578`; `DESIGN PASS_REPORTED` for R8 exact, no material open, E01/E02 editorial LOW. Owner has **not** granted R8 acceptance or IMP-07 adoption by passing this report to coordinator.
+
+**PCM-003:** standby `RESERVED_NOT_ACTIVE`, no current new coordinator rights or automatic takeover.
+
+**Unchanged reserved decisions:** code implementation, permissions, required-check rollout, main merge/release, frozen protocol version, cross-project adoption all require their own competent authorizations. This directive does not grant any such act.

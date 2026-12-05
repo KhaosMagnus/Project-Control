@@ -47,3 +47,24 @@ PCM-001 (provisional) created `dev/portable` from main `6d6f3639bc0cb84bc76845ad
 - **Handoff:** `handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_READ_ONLY_2026-12-04.md` (mismo commit de gobierno).
 - **Boundaries:** registro de una plaza lógica no crea una nueva sesión, cuenta, humano, identidad acreditada, prueba de independencia o ACK. `PCM-IDQA-001` (IQA-008) es **otra instancia y encargo**, sin modificación de su estado por ENF-002.
 - **Next:** Owner envía el mensaje copiable de ENF-002 al revisor elegido; el receptor verifica identidad y devuelve ACK; PCM-002 reconcilia bajo una autorización aplicable antes de declararlo `ACTIVE`.
+
+
+---
+
+## CONTINUITY CHECKPOINT — 2026-12-05 / PCM-CONTINUITY-003
+
+This section is the **most recent effective identity projection** after publication/readback. Earlier initial labels are historic cuts.
+
+| Project | Instance ID | Role | Current logical status and evidence |
+|---|---|---|---|
+| PROJECT_CONTROL_MASTER | `PCM-001` | CONTROL_COORDINATOR | `INACTIVE_PREDECESSOR`, historical 2026-11-22 |
+| PROJECT_CONTROL_MASTER | **`PCM-002`** | CONTROL_COORDINATOR | **`ACTIVE_BOUNDED_DOCUMENTARY`**; accountable coordinator on this cut |
+| PROJECT_CONTROL_MASTER | `PCM-IDQA-001` | INDEPENDENT_DESIGN_QA | `IQA-008 REPORT_RECEIVED_OWNER_CONVEYED / ACTOR_NOT_VERIFIED / OWNER_DISPOSITION_PENDING`; not automatically ACTIVE or an adopted product decision; original 34,078 B in `reviews/vnext/PCM-P1-VNEXT-DES-008_IQA-008_INDEPENDENT_REPORT.md` |
+| PROJECT_CONTROL_MASTER | `PCM-TQA-001` | INDEPENDENT_TECHNICAL_QA | `ASSIGNED_NOT_STARTED` for **verified actor binding**, with **`ACK_REPORTED_OWNER_FORWARDED`** as separate evidence; `ACTOR_ID=NOT_VERIFIED`, technical/human independence NOT_VERIFIED, no technical report or pass |
+| PROJECT_CONTROL_MASTER | **`PCM-003`** | CONTROL_COORDINATOR | **`RESERVED_NOT_ACTIVE`** for potential future successor; no conversation, ACK, credentials or write authority |
+
+**TQA intake correction:** `handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_INTAKE_CORRECTION_R2_2026-12-05.md`, Owner-forwarded original fields in `records/instances/PCM-TQA-001_OWNER_FORWARDED_ACK_RECEIPT_2026-12-05.md`. A platform `ACTOR_ID=NOT_VERIFIED` alone is a disclosed limitation and not automatic STOP; real identity/role/authority/competency conflicts still STOP. Owner must route R2 and obtain conflict/previous-participation declaration before continuing substantive report.
+
+**Standby ID:** `records/instances/PCM-003_STANDBY_REGISTRATION_2026-12-05.md` and `handoffs/PCM-003_STANDBY_RECOVERY_HANDOFF_2026-12-05.md`. Prepared identity ≠ activation. On an actual Owner-recognized handoff, verify latest control HEAD and record succession before claiming coordinator turnover.
+
+**Source grade:** Owner-forwarded acknowledgment and reported IQA-008 reviewer origin remain SECONDARY_ATTRIBUTED externally; the exact archived IQA original and Git SHA are byte-verified, not human-signed.

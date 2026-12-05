@@ -138,3 +138,19 @@ OWNER GRANTED (local): activar desarrollo del estándar en `dev/portable`, nacid
 **`PCM-STATE-INTEGRITY-002-ENF-001-IQA-001`:** nueva revisión técnica pendiente. Emisor `PCM-002`, destinatario `PCM-TQA-001`, `ASSIGNED_NOT_STARTED`, control/identidad registrados en el mismo commit. `OWNER_TO_SEND_HANDOFF / ACK_NOT_RECEIVED / REPORT_PENDING`. No se le confiere permiso para modificar GitHub ni emitir aceptación del Owner.
 
 **Observación de entrada ajena al alcance de QA técnica:** retorno de IQA-008 sobre R8 recibido en conversación Owner como texto atribuido, dictamen declarado `DESIGN PASS`; no está publicado ni conciliado como informe original bajo este grant `ENF-002`. Estado `REPORT_RECEIVED_UNARCHIVED / NOT_OWNER_ACCEPTED`. Debe tramitarse bajo su propio gate de evidencia.
+
+
+---
+
+## PCM-CONTINUITY-003 — Decisions, artifacts, and explicit next actions / 2026-12-05
+
+| Work item | Source | Disposition / next |
+|---|---|---|
+| `PCM-CONTINUITY-003` | Owner directly directed contradiction repair, saturation/loss audit and prevention; transcribed SECONDARY_ATTRIBUTED externally | Documentary correction, state+checkpoint, 24 risk gaps, standby handoff. No technical deployment authorization inferred |
+| `PCM-STATE-INTEGRITY-002-ENF-001-IQA-001` | Original handoff `a42668bee4ffbeba9b973c85d3ce43443fe2af09` + Owner-forwarded TQA ACK | Old actor `NOT_VERIFIED`/BLOCKED contradiction superseded by R2; `ACK_REPORTED_OWNER_FORWARDED`, conflict/participation declaration pending, QA report not yet received |
+| `PCM-P1-VNEXT-DES-008-IQA-008` | exact source report from Library, SHA-256 `af31b08905261de9934084daaf5dbd77d118fb209c2ed8c2c776eaba2fc60578`, archived as blob `6061e0316e6f66845f426a7ded135c14951e5910` | Reviewer-reported DESIGN PASS for R8 exact; **NOT** Owner acceptance/adoption; editorial E01/E02 LOW pending future edition only |
+| `PCM-003_STANDBY` | Owner presaturation directive | Logical ID preallocated `RESERVED_NOT_ACTIVE`; standalone GitHub handoff prepared; no current activation, grant, platform actor or chat |
+| `PCM-002_CONTEXT_LOSS` | Git inventory 174 paths, available Library original and Owner-forwarded intake | Source preservation improved, historic chat-only decisions/summaries not exhaustively recoverable; next owner PCM-002/Owner |
+| `ENF-001 DEPLOYMENT` | dev code and CI run `47313745092` | QA then Markdown-to-JSON migration/adapter and required check **separate gated work**, no deployment claim |
+
+All earlier entries remain historical at their own date. **No code, rule, main/dev branch, release, or other adopter changes** follow from this documentary operation.

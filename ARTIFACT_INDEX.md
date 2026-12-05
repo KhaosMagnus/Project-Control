@@ -177,3 +177,23 @@ Dev snapshot `dev/portable@e022aee2dfcba6f13bba4d0f4ac57ba4a59154e6`, parent `6d
 | R8 IQA-008 incoming text | Owner-conversation original not yet published | `REPORTED DESIGN PASS`, not archived/accepted by this operation |
 
 All new ENF-002 meta paths above are resolved at the **single containing governance commit**, which must be read back after a conditional branch update. No false inference of a required GitHub status check or acceptance of the technical candidate.
+
+
+---
+
+## PCM-CONTINUITY-003 — Presaturation evidence map / 2026-12-05
+
+| Evidence | Path / exact identity | State |
+|---|---|---|
+| Owner corrective directive | `decisions/PCM-CONTINUITY-003_OWNER_CORRECTION_AND_PRESATURATION_DIRECTIVE_2026-12-05.md` | SECONDARY_ATTRIBUTED externally |
+| ENF old handoff | `meta@a42668bee4ffbeba9b973c85d3ce43443fe2af09:handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_READ_ONLY_2026-12-04.md` blob `a9ad715d64dd3c6cecbe5cd9fc27d9b8df46baec` | HISTORICAL contradictory intake, superseded operationally |
+| ENF operative intake R2 | `handoffs/PCM-STATE-INTEGRITY-002_ENF-001_IQA-001_PCM-TQA-001_INTAKE_CORRECTION_R2_2026-12-05.md` | corrected provisional ACK/actor limits, no QA verdict |
+| TQA forwarded ACK | `records/instances/PCM-TQA-001_OWNER_FORWARDED_ACK_RECEIPT_2026-12-05.md` | ACK_REPORTED_OWNER_FORWARDED; actor not verified |
+| **IQA-008 original report** | `reviews/vnext/PCM-P1-VNEXT-DES-008_IQA-008_INDEPENDENT_REPORT.md` blob `6061e0316e6f66845f426a7ded135c14951e5910`, SHA-256 `af31b08905261de9934084daaf5dbd77d118fb209c2ed8c2c776eaba2fc60578`, 34,078 B | reported DESIGN PASS on R8, not Owner accepted |
+| Chat loss audit | `audits/PCM-002_CONTEXT_LOSS_RISK_AUDIT_2026-12-05.md` | self-audit, 174 prepublication Git paths at cut |
+| Chat loss gap matrix | `inventory/PCM-002_CONTEXT_LOSS_GAP_MATRIX_2026-12-05.md` | 24 entries with grades and next owners |
+| Durable checkpoint | `operations/PCM-002_PRESATURATION_RECOVERY_CHECKPOINT_2026-12-05.md` | read-only future recovery entry |
+| Standby identity/handoff | `records/instances/PCM-003_STANDBY_REGISTRATION_2026-12-05.md`; `handoffs/PCM-003_STANDBY_RECOVERY_HANDOFF_2026-12-05.md` | reserved/not active; Owner must route |
+| Historical docs held outside public Git | earlier Grok CAL-002, restricted P0 custody originals, chat transcript | NOT ASSUMED PORTABLE, classifications pending |
+
+These new current-control documents resolve at this publication's **containing Git commit**; verify actual blob/parent/readback rather than inventing SHA before the commit exists.

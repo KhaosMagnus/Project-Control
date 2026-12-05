@@ -111,3 +111,10 @@ Owner direction: master develops the portable product; local control governs dev
 ## PCM-003-AUTHREQ-002 — GRANTED / 2026-12-05
 
 Owner granted combined artifact-store creation, bounded recurring public deposits, portable development and tests. Main accepts usable incremental candidates, not only an all-features final product; exact candidate acceptance and integration remain separate. [Grant](decisions/PCM-003-AUTHREQ-002_OWNER_GRANT_2026-12-05.md). Next: initialize artifact ref, prepare first product increment, register developer as needed, verify and record results. No main or cross-project changes.
+
+
+---
+
+## PCM-DEV-INCREMENT-001 / PCM-DEV-002 — 2026-12-05
+
+AUTHREQ-002 GRANTED. Artifact store initialized and first public synthetic deposit verified at ae4a77f6a010860e865688fae044bf84316ab2f5. Dev partial product increment 0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e: five new files, 12/12 author-side structural tests; not complete bootstrap, no acceptance. Main unchanged. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-DEV-002 REGISTERED_AWAITING_DISPATCH, bounded development and artifact deposit under grant, no main/meta-control writes. PCM-003 remains coordinator, not independent QA of own increment. Next: Owner dispatch to developer, usable package, then independent QA and exact Owner integration disposition. No wait for all improvements. [Receipt](operations/PCM-DEV-INCREMENT-001_PUBLICATION_RECEIPT_2026-12-05.md); [assignment](handoffs/PCM-DEV-002_PCM-DEV-001_PORTABLE_MVP_2026-12-05.md).

@@ -53,3 +53,10 @@
 
 Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
 CONTROL_COORDINATOR=PCM-003: ordinary bounded documentary recording and read-only delegation during recovery. DOCUMENTARY_RECOVERY_ANALYST=PCM-REC-001: PCM-RECOVERY-004 read-only recovery/report. Owner reserved rights unchanged. Existing QA scopes unchanged. [Grant](decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md).
+
+
+---
+
+## PCM-DEV-INCREMENT-001 / PCM-DEV-002 — 2026-12-05
+
+AUTHREQ-002 GRANTED. Artifact store initialized and first public synthetic deposit verified at ae4a77f6a010860e865688fae044bf84316ab2f5. Dev partial product increment 0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e: five new files, 12/12 author-side structural tests; not complete bootstrap, no acceptance. Main unchanged. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-DEV-002 REGISTERED_AWAITING_DISPATCH, bounded development and artifact deposit under grant, no main/meta-control writes. PCM-003 remains coordinator, not independent QA of own increment. Next: Owner dispatch to developer, usable package, then independent QA and exact Owner integration disposition. No wait for all improvements. [Receipt](operations/PCM-DEV-INCREMENT-001_PUBLICATION_RECEIPT_2026-12-05.md); [assignment](handoffs/PCM-DEV-002_PCM-DEV-001_PORTABLE_MVP_2026-12-05.md).

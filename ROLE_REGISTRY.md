@@ -45,3 +45,11 @@
 **INDEPENDENT_DESIGN_QA:** `PCM-IDQA-001`, Owner-delivered IQA-008 return reports R8 exact `DESIGN PASS`, original now archived. Reviewer identity limits and separate Owner product acceptance apply.
 
 **Owner-reserved rights unchanged:** policy-version adoption, actual implementation/integration/release, permissions, scope, and other projects' own control.
+
+
+---
+
+## CURRENT OPERATIVE OVERRIDE — PCM-003-AUTHREQ-001 / 2026-12-05
+
+Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
+CONTROL_COORDINATOR=PCM-003: ordinary bounded documentary recording and read-only delegation during recovery. DOCUMENTARY_RECOVERY_ANALYST=PCM-REC-001: PCM-RECOVERY-004 read-only recovery/report. Owner reserved rights unchanged. Existing QA scopes unchanged. [Grant](decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md).

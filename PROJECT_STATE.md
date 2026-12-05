@@ -147,3 +147,11 @@ Owner-approved `dev/portable` created from `main@6d6f3639bc0cb84bc76845ad66f859e
 - **Presaturation risk:** exact source-loss audit `audits/PCM-002_CONTEXT_LOSS_RISK_AUDIT_2026-12-05.md`, 24-gap matrix `inventory/PCM-002_CONTEXT_LOSS_GAP_MATRIX_2026-12-05.md`, current checkpoint `operations/PCM-002_PRESATURATION_RECOVERY_CHECKPOINT_2026-12-05.md`. No exact remaining ChatGPT capacity known. Full private chats NOT exhaustively archived.
 - **Standby recovery:** `PCM-003 RESERVED_NOT_ACTIVE` and `handoffs/PCM-003_STANDBY_RECOVERY_HANDOFF_2026-12-05.md`. Owner must explicitly designate successor and reader must independently verify GitHub head before using it as current.
 - **Continuing dependencies:** independent ENF-001 technical QA, R8/IMP-07 scope+Owner acceptance, Markdown adapter/migration, branch required status check with proof of blocking, restricted local source custody, historic Owner turn provenance. No automatic new Git rights.
+
+
+---
+
+## CURRENT OPERATIVE OVERRIDE — PCM-003-AUTHREQ-001 / 2026-12-05
+
+Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
+OPERATIONAL_STATE_RECOVERED / HISTORICAL_EVIDENCE_PARTIAL. [Checkpoint](operations/PCM-003_EMERGENCY_SUCCESSION_CHECKPOINT_2026-12-05.md) current recovery entry; CT/LC gaps qualified. R5 accepted design only, R8 reported DESIGN PASS, IMP-07/R8 decisions pending. ENF-001 dev CI pass, technical QA pending, not enforced on meta. Main README-only, dev candidate preserved. PCM-RECOVERY-004 registered, awaiting Owner dispatch; historical recovery does not block unrelated product planning.

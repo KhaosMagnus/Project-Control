@@ -68,3 +68,20 @@ This section is the **most recent effective identity projection** after publicat
 **Standby ID:** `records/instances/PCM-003_STANDBY_REGISTRATION_2026-12-05.md` and `handoffs/PCM-003_STANDBY_RECOVERY_HANDOFF_2026-12-05.md`. Prepared identity ≠ activation. On an actual Owner-recognized handoff, verify latest control HEAD and record succession before claiming coordinator turnover.
 
 **Source grade:** Owner-forwarded acknowledgment and reported IQA-008 reviewer origin remain SECONDARY_ATTRIBUTED externally; the exact archived IQA original and Git SHA are byte-verified, not human-signed.
+
+
+---
+
+## CURRENT OPERATIVE OVERRIDE — PCM-003-AUTHREQ-001 / 2026-12-05
+
+Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
+| Instance | Role | Effective status |
+|---|---|---|
+| PCM-001 | CONTROL_COORDINATOR | INACTIVE_PREDECESSOR |
+| PCM-002 | CONTROL_COORDINATOR | INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE |
+| PCM-003 | CONTROL_COORDINATOR | ACTIVE_BOUNDED_RECOVERY_COORDINATOR |
+| PCM-REC-001 | DOCUMENTARY_RECOVERY_ANALYST | ASSIGNED_PREFLIGHT_REPORTED / AWAITING_REGISTERED_DISPATCH, PCM-RECOVERY-004 |
+| PCM-IDQA-001 | INDEPENDENT_DESIGN_QA | IQA-008 REPORT_RECEIVED_OWNER_CONVEYED / OWNER_DISPOSITION_PENDING |
+| PCM-TQA-001 | INDEPENDENT_TECHNICAL_QA | ACK_REPORTED_OWNER_FORWARDED / REPORT_PENDING |
+
+[Instance event](records/instances/PCM-003_SUCCESSION_AND_PCM-REC-001_ASSIGNMENT_2026-12-05.md). [Recovery assignment](handoffs/PCM-RECOVERY-004_PCM-REC-001_READ_ONLY_2026-12-05.md). No new PCM-REV-001 or PCM-DEV-001 seat yet.

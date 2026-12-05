@@ -83,3 +83,11 @@ The root/identity/ledger repair was published at `meta/project-control@6b897e46f
 ### PCM-002 checkpoint publication verification / 2026-12-05
 
 The initial continuity tree was published and **18/18 exact Git blobs** independently read back at `meta/project-control@91a6c2b8b3ebda05e7054caa7b390bccd9e469f6` (9 new + 9 modified files; zero deletions; main and dev unchanged). [Execution/readback receipt](../operations/PCM-002_PRESATURATION_PUBLICATION_READBACK_2026-12-05.md) and [Owner copy-ready TQA/PCM-003 dispatch scripts](../handoffs/PCM-CONTINUITY-003_COPY_READY_DISPATCH_SCRIPTS_2026-12-05.md) are preserved in this subsequent control revision. Do not claim an independent fresh-chat recovery test yet; standby PCM-003 remains RESERVED_NOT_ACTIVE.
+
+
+---
+
+## CURRENT OPERATIVE OVERRIDE — PCM-003-AUTHREQ-001 / 2026-12-05
+
+Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
+Read [grant](../decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md), [checkpoint](../operations/PCM-003_EMERGENCY_SUCCESSION_CHECKPOINT_2026-12-05.md), [instance event](../records/instances/PCM-003_SUCCESSION_AND_PCM-REC-001_ASSIGNMENT_2026-12-05.md) and [registered PCM-RECOVERY-004 handoff](../handoffs/PCM-RECOVERY-004_PCM-REC-001_READ_ONLY_2026-12-05.md). Next: Owner dispatches to PCM-REC-001; PCM-003 receives pending TQA under existing R2, then registers critical review and technical preparation. Historical recovery parallel to bootstrap planning. R8 DESIGN PASS reported, IMP-07 scope/R8 acceptance pending. ENF-001 not enforced. Main/dev unchanged.

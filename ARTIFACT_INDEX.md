@@ -204,3 +204,18 @@ These new current-control documents resolve at this publication's **containing G
 - `operations/PCM-002_PRESATURATION_PUBLICATION_READBACK_2026-12-05.md`: exact parent `a42668bee4ffbeba9b973c85d3ce43443fe2af09`, committed `91a6c2b8b3ebda05e7054caa7b390bccd9e469f6`, 18/18 target blob readback, no main/dev change.
 - `handoffs/PCM-CONTINUITY-003_COPY_READY_DISPATCH_SCRIPTS_2026-12-05.md`: actual text prompts for PCM-TQA-001 corrected R2 continuation and PCM-003 **read-only** recovery rehearsal. Published Owner transport scripts, **not evidence that another chat received them**.
 - **Remaining open:** TQA effective QA and actor conflicts, independent recovery rehearsal, full original chat preservation, ENF-001 installed enforcement, and Owner dispositions for R8/IMP-07.
+
+
+---
+
+## CURRENT OPERATIVE OVERRIDE — PCM-003-AUTHREQ-001 / 2026-12-05
+
+Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
+| Artifact | Path | State |
+|---|---|---|
+| Owner grant | [grant](decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md) | GRANTED, attributed |
+| Succession/identity event | [instance event](records/instances/PCM-003_SUCCESSION_AND_PCM-REC-001_ASSIGNMENT_2026-12-05.md) | Effective upon publication/readback |
+| Recovery checkpoint | [checkpoint](operations/PCM-003_EMERGENCY_SUCCESSION_CHECKPOINT_2026-12-05.md) | Current recovery |
+| PCM-RECOVERY-004 | [assignment](handoffs/PCM-RECOVERY-004_PCM-REC-001_READ_ONLY_2026-12-05.md) | Registered, dispatch pending |
+
+All exact objects resolve at containing commit. No pre-claimed receipt.

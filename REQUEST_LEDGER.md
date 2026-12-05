@@ -154,3 +154,19 @@ OWNER GRANTED (local): activar desarrollo del estándar en `dev/portable`, nacid
 | `ENF-001 DEPLOYMENT` | dev code and CI run `47313745092` | QA then Markdown-to-JSON migration/adapter and required check **separate gated work**, no deployment claim |
 
 All earlier entries remain historical at their own date. **No code, rule, main/dev branch, release, or other adopter changes** follow from this documentary operation.
+
+
+---
+
+## CURRENT OPERATIVE OVERRIDE — PCM-003-AUTHREQ-001 / 2026-12-05
+
+Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
+| Work | Disposition | Next |
+|---|---|---|
+| PCM-003-AUTHREQ-001 | GRANTED bounded recovery and succession | PCM-003 records/readback |
+| PCM-RECOVERY-004 | REGISTERED / PREFLIGHT_REPORTED / AWAITING_REGISTERED_DISPATCH | Owner routes to PCM-REC-001; return to PCM-003 |
+| ENF-001 IQA-001 | Existing grant unchanged, report pending | Owner → PCM-003 |
+| IQA-008/R8/IMP-07 | DESIGN PASS reported; Owner dispositions pending | PCM-003 coordinates evaluation |
+| Critical review/bootstrap preparation | Proposed, not assigned | Register before dispatch |
+
+[Grant](decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md); [assignment](handoffs/PCM-RECOVERY-004_PCM-REC-001_READ_ONLY_2026-12-05.md); [checkpoint](operations/PCM-003_EMERGENCY_SUCCESSION_CHECKPOINT_2026-12-05.md).

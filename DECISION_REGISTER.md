@@ -80,3 +80,11 @@ La formulación MAJOR/MINOR/PATCH del borrador precedente sigue siendo propuesta
 **PCM-003:** standby `RESERVED_NOT_ACTIVE`, no current new coordinator rights or automatic takeover.
 
 **Unchanged reserved decisions:** code implementation, permissions, required-check rollout, main merge/release, frozen protocol version, cross-project adoption all require their own competent authorizations. This directive does not grant any such act.
+
+
+---
+
+## CURRENT OPERATIVE OVERRIDE — PCM-003-AUTHREQ-001 / 2026-12-05
+
+Effective at the containing published and read-back revision; prior dated states are historical. Direct Owner granted bounded emergency succession and recovery. PCM-003 is ACTIVE_BOUNDED_RECOVERY_COORDINATOR; PCM-002 is INACTIVE_PREDECESSOR / OWNER_REPORTED_UNAVAILABLE. No predecessor ACK required. Actor/account isolation NOT_VERIFIED. Outstanding returns route Owner → PCM-003. Frozen sources and reserved product/policy/permission/acceptance/integration/release decisions remain unchanged.
+[PCM-003-AUTHREQ-001](decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md) GRANTED, seven points/restrictions. Direct Owner decision observed, secondary attribution externally. PCM-003 may record material events and delegate read-only work during recovery. Owner direction: challenge inherited assumptions, reduce overhead, advance usable successor through ordinary branch development. No silent revocation of policy. PCM-RECOVERY-004 assigned under point 6. No product implementation, permission changes, main writes, acceptance or release authorized.

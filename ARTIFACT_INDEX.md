@@ -227,3 +227,11 @@ All exact objects resolve at containing commit. No pre-claimed receipt.
 
 Latest delta to emergency succession; previous projections historical for affected items. PCM-003 remains active bounded coordinator. RECOVERY-004 REPORT_RECEIVED / ORIGINALS_LOCATED / REVIEW_PENDING; ENF-001 IQA-001 REPORT_RECOVERED / ORIGINAL_HASH_VERIFIED / TECHNICAL_REVISE_REPORTED / OWNER_DISPOSITION_PENDING; ENF remains NOT_ENFORCED. No acceptance, product authorization or full historical recovery implied.
 [Return receipt](operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md) contains exact names, sizes and SHA-256 of two recovery report files and technical QA original, held privately. [Return envelope R1 draft](proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md) is an unadopted local pilot proposal. No private source bytes or locators published.
+
+
+---
+
+## PCM-003-STRATEGY-002 — 2026-12-05
+
+Owner direction: master develops the portable product; local control governs development, not substitutes for it. One bidirectional transfer protocol, not separate dispatch/return formats. Git-backed non-authoritative artifact deposits by assignment as normal path; promote relevant evidence/decisions to local control; classify public vs restricted. Extract useful adopter improvements into portable product. Ordinary authorized Git work and proportional QA; no universal physical-isolation blocker. PCM-RETURN-001 separate-envelope direction superseded, original preserved. Proposed product/staging grant PCM-003-AUTHREQ-002 pending; no new branch or product write authorized by recording this direction.
+[PCM-003-STRATEGY-002](decisions/PCM-003-STRATEGY-002_OWNER_PORTABLE_PRODUCT_AND_UNIFIED_TRANSFER_2026-12-05.md) contains Owner direction, verified Bot MO-SHI source pin and proposed next executable development scope. Historical PCM-RETURN-001 remains immutable, separate design superseded.

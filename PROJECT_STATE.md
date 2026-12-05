@@ -163,3 +163,11 @@ OPERATIONAL_STATE_RECOVERED / HISTORICAL_EVIDENCE_PARTIAL. [Checkpoint](operatio
 
 Latest delta to emergency succession; previous projections historical for affected items. PCM-003 remains active bounded coordinator. RECOVERY-004 REPORT_RECEIVED / ORIGINALS_LOCATED / REVIEW_PENDING; ENF-001 IQA-001 REPORT_RECOVERED / ORIGINAL_HASH_VERIFIED / TECHNICAL_REVISE_REPORTED / OWNER_DISPOSITION_PENDING; ENF remains NOT_ENFORCED. No acceptance, product authorization or full historical recovery implied.
 [Receipt](operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md) records actual recovery return and independently recalculated report hashes, not underlying custody certification. R5 design accepted; R8 DESIGN PASS reported, no scope/acceptance change. ENF report TECHNICAL REVISE, TQA-01..08, CI success preserved; no deployment. Return transport deficiency identified; [R1 draft](proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md) not adopted.
+
+
+---
+
+## PCM-003-STRATEGY-002 — 2026-12-05
+
+Owner direction: master develops the portable product; local control governs development, not substitutes for it. One bidirectional transfer protocol, not separate dispatch/return formats. Git-backed non-authoritative artifact deposits by assignment as normal path; promote relevant evidence/decisions to local control; classify public vs restricted. Extract useful adopter improvements into portable product. Ordinary authorized Git work and proportional QA; no universal physical-isolation blocker. PCM-RETURN-001 separate-envelope direction superseded, original preserved. Proposed product/staging grant PCM-003-AUTHREQ-002 pending; no new branch or product write authorized by recording this direction.
+Product status unchanged: main README only; dev/portable contains design/ENF, no successor package. Artifact store absent in master; verified Bot MO-SHI precedent. PCM-RETURN-001 draft superseded as separate method; unify transfer. [Direction](decisions/PCM-003-STRATEGY-002_OWNER_PORTABLE_PRODUCT_AND_UNIFIED_TRANSFER_2026-12-05.md).

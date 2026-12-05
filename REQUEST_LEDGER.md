@@ -184,3 +184,16 @@ Latest delta to emergency succession; previous projections historical for affect
 | PCM-RETURN-001 | Local pilot draft; Owner requested assessment, not formal policy adoption | PCM-003 use in next task-specific handoff, evaluate |
 
 [Receipt](operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md); [draft](proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md).
+
+
+---
+
+## PCM-003-STRATEGY-002 — 2026-12-05
+
+Owner direction: master develops the portable product; local control governs development, not substitutes for it. One bidirectional transfer protocol, not separate dispatch/return formats. Git-backed non-authoritative artifact deposits by assignment as normal path; promote relevant evidence/decisions to local control; classify public vs restricted. Extract useful adopter improvements into portable product. Ordinary authorized Git work and proportional QA; no universal physical-isolation blocker. PCM-RETURN-001 separate-envelope direction superseded, original preserved. Proposed product/staging grant PCM-003-AUTHREQ-002 pending; no new branch or product write authorized by recording this direction.
+| Item | State | Next |
+|---|---|---|
+| PCM-003-STRATEGY-002 | Owner direction received and recorded | PCM-003 |
+| PCM-RETURN-001 | Separate dispatch/return rejected; retain original | Incorporate useful fields into one transfer contract |
+| PCM-003-AUTHREQ-002 | PROPOSED / OWNER DISPOSITION PENDING | Combined artifact-store creation and successor development scope in [direction](decisions/PCM-003-STRATEGY-002_OWNER_PORTABLE_PRODUCT_AND_UNIFIED_TRANSFER_2026-12-05.md) |
+

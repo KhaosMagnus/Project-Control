@@ -99,3 +99,11 @@ Read [grant](../decisions/PCM-003-AUTHREQ-001_OWNER_GRANT_2026-12-05.md), [check
 
 Latest delta to emergency succession; previous projections historical for affected items. PCM-003 remains active bounded coordinator. RECOVERY-004 REPORT_RECEIVED / ORIGINALS_LOCATED / REVIEW_PENDING; ENF-001 IQA-001 REPORT_RECOVERED / ORIGINAL_HASH_VERIFIED / TECHNICAL_REVISE_REPORTED / OWNER_DISPOSITION_PENDING; ENF remains NOT_ENFORCED. No acceptance, product authorization or full historical recovery implied.
 See [receipt](../operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026-12-05.md) and [return envelope R1 draft](../proposals/PCM-RETURN-001_MINIMUM_RETURN_ENVELOPE_DRAFT-R1_2026-12-05.md). Next: PCM-003 review recovered reports, evaluate ENF correction/defer and register next specialist tasks; Owner retains reserved decisions. No repeat retrieval request to Owner. R8/IMP-07 pending.
+
+
+---
+
+## PCM-003-STRATEGY-002 — 2026-12-05
+
+Owner direction: master develops the portable product; local control governs development, not substitutes for it. One bidirectional transfer protocol, not separate dispatch/return formats. Git-backed non-authoritative artifact deposits by assignment as normal path; promote relevant evidence/decisions to local control; classify public vs restricted. Extract useful adopter improvements into portable product. Ordinary authorized Git work and proportional QA; no universal physical-isolation blocker. PCM-RETURN-001 separate-envelope direction superseded, original preserved. Proposed product/staging grant PCM-003-AUTHREQ-002 pending; no new branch or product write authorized by recording this direction.
+See [Owner direction and concrete development scope](../decisions/PCM-003-STRATEGY-002_OWNER_PORTABLE_PRODUCT_AND_UNIFIED_TRANSFER_2026-12-05.md). Next: Owner disposition of combined grant; then create master artifact store, develop first usable portable successor in dev/portable, verify tests. Do not repeat completed historical recovery.

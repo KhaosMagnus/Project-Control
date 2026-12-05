@@ -197,3 +197,10 @@ Owner direction: master develops the portable product; local control governs dev
 | PCM-RETURN-001 | Separate dispatch/return rejected; retain original | Incorporate useful fields into one transfer contract |
 | PCM-003-AUTHREQ-002 | PROPOSED / OWNER DISPOSITION PENDING | Combined artifact-store creation and successor development scope in [direction](decisions/PCM-003-STRATEGY-002_OWNER_PORTABLE_PRODUCT_AND_UNIFIED_TRANSFER_2026-12-05.md) |
 
+
+
+---
+
+## PCM-003-AUTHREQ-002 — GRANTED / 2026-12-05
+
+Owner granted combined artifact-store creation, bounded recurring public deposits, portable development and tests. Main accepts usable incremental candidates, not only an all-features final product; exact candidate acceptance and integration remain separate. [Grant](decisions/PCM-003-AUTHREQ-002_OWNER_GRANT_2026-12-05.md). Next: initialize artifact ref, prepare first product increment, register developer as needed, verify and record results. No main or cross-project changes.

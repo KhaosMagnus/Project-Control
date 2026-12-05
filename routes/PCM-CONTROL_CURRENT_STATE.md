@@ -107,3 +107,10 @@ See [receipt](../operations/PCM-003_RECOVERY-004_AND_ENF-001_RETURN_RECEIPT_2026
 
 Owner direction: master develops the portable product; local control governs development, not substitutes for it. One bidirectional transfer protocol, not separate dispatch/return formats. Git-backed non-authoritative artifact deposits by assignment as normal path; promote relevant evidence/decisions to local control; classify public vs restricted. Extract useful adopter improvements into portable product. Ordinary authorized Git work and proportional QA; no universal physical-isolation blocker. PCM-RETURN-001 separate-envelope direction superseded, original preserved. Proposed product/staging grant PCM-003-AUTHREQ-002 pending; no new branch or product write authorized by recording this direction.
 See [Owner direction and concrete development scope](../decisions/PCM-003-STRATEGY-002_OWNER_PORTABLE_PRODUCT_AND_UNIFIED_TRANSFER_2026-12-05.md). Next: Owner disposition of combined grant; then create master artifact store, develop first usable portable successor in dev/portable, verify tests. Do not repeat completed historical recovery.
+
+
+---
+
+## PCM-003-AUTHREQ-002 — GRANTED / 2026-12-05
+
+Owner granted combined artifact-store creation, bounded recurring public deposits, portable development and tests. Main accepts usable incremental candidates, not only an all-features final product; exact candidate acceptance and integration remain separate. [Grant](../decisions/PCM-003-AUTHREQ-002_OWNER_GRANT_2026-12-05.md). Next: initialize artifact ref, prepare first product increment, register developer as needed, verify and record results. No main or cross-project changes.

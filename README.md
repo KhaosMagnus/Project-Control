@@ -1,9 +1,7 @@
-# Project Control
+# Project Control artifact exchange
 
-This repository is reserved for the development of the portable Project Control standard.
+Non-authoritative documentary exchange for PROJECT_CONTROL_MASTER. Authority remains on meta/project-control. Product lives on main and dev/portable. Initialized under PCM-003-AUTHREQ-002 at control d33be86656b4dc61cf008734d803833238be87f7. This public branch is NOT a permission boundary.
 
-Status: PROVISIONAL — INFRASTRUCTURE GENESIS ONLY.
-No protocol, bootstrap package, adapter, or release is adopted or published by this commit.
-This repository does not govern any other project by implication.
+Deposits: assigned roles may add public-cleared originals only under their assignment namespace, with manifest of filenames, size, SHA-256, provenance and classification. No overwrite/delete of originals, secrets, private adopter data or uncontrolled conversation dumps. Verify expected HEAD, new paths, commit, blobs and readback. Use an authorized private locator with digest when public deposit is not appropriate. No authority is conferred by a deposit. Coordinator records relevant decisions and exact references in control; do not merge this branch into product or governance.
 
-Local documentary governance is maintained separately in the `meta/project-control` branch.
+Root genealogy: single parent is initial main commit 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb, as authorized fallback. No merging. Portable protocol/adapter are developed separately.

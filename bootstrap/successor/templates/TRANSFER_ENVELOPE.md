@@ -23,7 +23,6 @@ The envelope is a routing record, not a grant. Save full material envelope and o
 
 Example values above are synthetic, NOT proof of a grant or actual artifact. Use REPORT and ACK with reply_to equal to the earlier transfer ID. Reverse source/target for a reply. Use EVIDENCE or IMPROVEMENT for unsolicited material, referencing an intake assignment or registered intake namespace. AUTHORIZATION points to a decision by competent authority. For cross-project IMPROVEMENT include observed protocol version, issue, evidence, suggested change and compatibility impact. Artifacts may be empty for a self-contained message; required evidence cannot be omitted. RESTRICTED locators must themselves be safe to disclose or sent privately. Include exact candidate/product revision, limits and requested decision where applicable in subject or referenced original; do not confuse receipt with acceptance.
 
-Optional offline structural check (development tool, not a mandatory gate):
-python3 bootstrap/successor/transfer/validate_transfer.py envelope.json
+Run the optional offline check from the package root with `python3 transfer/validate_transfer.py envelope.json`. It checks JSON structure, including correlation for ACK and REPORT. Resolve Git revision fields to full commit IDs under the chosen adapter. The check does not resolve adapter-specific identifiers.
 
 Receiver: verify real authority and live control, exact sources/digests, identity and scope, then acknowledge or report a specific blocker. Do not treat STRUCTURE_VALID_ONLY as authorization or recovery success.

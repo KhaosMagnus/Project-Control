@@ -1,11 +1,11 @@
 ---
-artifact_id: GENERIC-PROJECT-CONTROL-PROTOCOL-successor-increment-01
+artifact_id: GENERIC-PROJECT-CONTROL-PROTOCOL-successor-dev-candidate
 artifact_type: portable_governance_protocol
 status: DEVELOPMENT_CANDIDATE_NOT_ADOPTED
 predecessor_blob: 1ac3689c1e811d1594291afee6b2c1c6efd093d0
 ---
 
-# Generic Project Control Protocol — successor increment 01 (draft)
+# Generic Project Control Protocol — successor development candidate
 
 ## 0. Status, audience and normative terms
 
@@ -38,6 +38,7 @@ At adoption, document these project-specific settings, with no required folder o
 | ROLE_DIRECTORY / ASSIGNMENTS | Role definitions, permitted writes, independent decision gates and active assignees |
 | STATE_LEDGER / REQUEST_LEDGER | Current state, explicit dispositions, dependencies and authorized baselines |
 | ARTIFACT_INDEX / HISTORY | Frozen records, successor links, protocol versions and search/recovery method |
+| ARTIFACT_STORE / EXCHANGE | Configured durable exchange and allowed actors, paths, classification, retention and retrieval, or approved equivalent |
 | EVIDENCE_POLICY | Which runtime/test layers count, recording/retention, digest and expiry policy |
 | INTEGRATION_POLICY | Authorized targets, allowed mechanics, tests and exact before/after identity proof |
 | BLOCKER_ROUTE | Recipient for each blocker class; default coordination authority |
@@ -113,7 +114,7 @@ One TRANSFER_ENVELOPE contract applies to every material exchange between instan
 
 The sender MUST identify the source and target project/instance/role, transfer ID, related assignment, correlation ID where applicable, exact governing control revision and authority reference, subject/action or result, referenced original artifacts with immutable locator/revision, digest, bytes and classification, and accountable next action. Report and ACK link the earlier transfer. A standalone report without a prior assignment uses EVIDENCE or IMPROVEMENT instead. Subject and next action MUST be sufficient to route; detailed scope, candidate identity, result, restrictions, limitations and decision needs MUST be in referenced evidence or in the envelope subject/action. UNKNOWN/N/A is explicit only when factually warranted; it never substitutes for missing required authority or immutable source.
 
-A project SHOULD configure a durable artifact exchange location distinct in authority from its governance and product records. Authorized roles deposit originals under the assignment namespace, using new paths, immutable object identities, provenance, SHA-256, classification and verified readback. A deposit is NON-AUTHORITATIVE until the competent receiver registers relevant facts, decisions or evidence in control. Keep original bytes and referenced decisions separate; no wholesale merge of exchange history. A repo branch is not a permission boundary. Restricted material MUST use approved private custody with a safe reference; never expose it on a public branch. Where transport is unavailable, use an explicitly labeled integrity-checked fallback, then reconcile; possession is not authority.
+A project SHOULD configure a durable artifact exchange location distinct in authority from its governance and product records. Authorized roles deposit originals under the assignment namespace, using new paths, immutable object identities, provenance, SHA-256, byte length, classification and verified readback. A deposit is NON-AUTHORITATIVE until the competent receiver registers relevant facts, decisions or evidence in control. Keep original bytes and referenced decisions separate; no wholesale merge of exchange history. A repo branch is not a permission boundary. Restricted material MUST use approved private custody with a safe reference; never expose it on a public branch. Where transport is unavailable, use an explicitly labeled integrity-checked fallback, then reconcile; possession is not authority.
 
 Receiver MUST resolve the referenced exact governing control and live applicable state, verify sender/recipient/assignment and scope (including legitimate independence requirements), retrieve and verify originals, identify contradictions and record receipt. The receiving actor distinguishes physical identity evidence from assigned logical role. Structural validation is not authentication, retrieval, authority, acceptance or permission proof. If facts are missing, recover the missing item; STOP only affected action on material mismatch, unsafe content, missing authority or unverifiable required evidence. Preserve both conflicting sources and unexecuted work. Do not repeat completed substantive work solely to repair transport. Owner or competent authority resolves conflicts.
 
@@ -243,8 +244,8 @@ An adopter MUST establish its own frozen product-specific scope, validation comm
 
 ## 17. Versioning, deviations and close-out
 
-The v1.0 predecessor is **FROZEN**. This draft changes §7 and candidate metadata only; other inherited rules remain subject to review. Accepting, versioning and releasing this successor requires a separate authorized decision. Do not edit historical bytes. Projects may define stricter local controls. A local exception that weakens an invariant is not a silent variant: require Owner/policy authority, explicit rationale/risk, affected rule, scope, duration, compensation and auditable immutable record, with independent QA/integration duties still bound by applicable authorization.
+The v1.0 predecessor is **FROZEN**. This candidate adds the unified transfer and artifact exchange to the inherited governance model. See `CHANGELOG.md` and `MIGRATION.md` for scope and compatibility. Accepting, versioning and releasing this successor requires a separate authorized decision. Do not edit historical bytes. Projects may define stricter local controls. A local exception that weakens an invariant is not a silent variant: require Owner/policy authority, explicit rationale/risk, affected rule, scope, duration, compensation and auditable immutable record, with independent QA/integration duties still bound by applicable authorization.
 
-Adoption, implementation work, integration and a Bootstrap SIP are **separate** decisions. This baseline is ready to inform a later *minimal bootstrap SIP* once Project Control authorizes that distinct activity. No SIP is created by this document.
+Adoption, implementation, integration and release require **separate** decisions. Use `START_HERE.md` to prepare authorized governance initialization against the receiving project's actual state.
 
-**Candidate disposition: partial increment; no release or adoption.**
+**Candidate disposition: development bootstrap submitted for independent review.**

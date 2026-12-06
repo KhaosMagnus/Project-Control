@@ -1,4 +1,5 @@
 """Offline structural validation. Not authentication, authority, or retrieval proof."""
+import argparse
 import json
 import re
 import sys
@@ -15,7 +16,7 @@ def check(message):
     for key in ("transfer_id", "assignment_id"):
         if not isinstance(message[key], str) or not ID.fullmatch(message[key]):
             raise ValueError(key)
-    if message["kind"] not in KINDS:
+    if not isinstance(message["kind"], str) or message["kind"] not in KINDS:
         raise ValueError("kind")
     reply = message["reply_to"]
     if reply is not None and (not isinstance(reply, str) or not ID.fullmatch(reply) or reply == message["transfer_id"]):
@@ -41,7 +42,7 @@ def check(message):
             raise ValueError("artifact digest")
         if type(item["bytes"]) is not int or item["bytes"] < 0:
             raise ValueError("artifact bytes")
-        if item["classification"] not in {"PUBLIC_CLEARED", "RESTRICTED"}:
+        if item["classification"] not in ("PUBLIC_CLEARED", "RESTRICTED"):
             raise ValueError("artifact classification")
         identity = (item["locator"], item["revision"])
         if identity in seen:
@@ -50,11 +51,23 @@ def check(message):
     return "STRUCTURE_VALID_ONLY"
 
 
+def unique_fields(pairs):
+    fields = {}
+    for key, value in pairs:
+        if key in fields:
+            raise ValueError(f"duplicate JSON field: {key}")
+        fields[key] = value
+    return fields
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("envelope", help="UTF-8 JSON envelope")
+    args = parser.parse_args()
     try:
-        with open(sys.argv[1], encoding="utf-8") as stream:
-            print(check(json.load(stream)))
-    except (IndexError, OSError, ValueError, TypeError, KeyError) as exc:
+        with open(args.envelope, encoding="utf-8") as stream:
+            print(check(json.load(stream, object_pairs_hook=unique_fields)))
+    except (OSError, ValueError) as exc:
         print(f"INVALID: {exc}", file=sys.stderr)
         return 1
     return 0

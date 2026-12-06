@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-DEV-003-IQA-001-T01",
+  "kind": "ASSIGNMENT",
+  "reply_to": "PCM-DEV-003-T03",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "assignment_id": "PCM-DEV-003-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-001 points 5–7; PCM-003-AUTHREQ-002 GRANTED",
+  "control_revision": "79b808a43efc706fd1294f10e5de29110e584bb0",
+  "subject": "Re-QA focalizada de PQA-01/PQA-02 sobre D2 3c57bde293d4805cd296484a8854541ec49ba477, fuente S2 4730706063f4cffbb9c155fd0cfc16c37102c992. Verificar correcciones, replay y reconstrucción del ZIP, sin reabrir el diseño histórico.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/79b808a43efc706fd1294f10e5de29110e584bb0/handoffs/PCM-DEV-003-IQA-001_PCM-PQA-001_FOCUSED_REQA_2026-12-06.md",
+      "revision": "79b808a43efc706fd1294f10e5de29110e584bb0",
+      "sha256": "73d40ff15a5c7b1db4505bfc8d25ed06a3bf484a3d982f126db4c99711de2eb5",
+      "bytes": 5157,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "Verificar encargo, registrar ACK antes de acción material y ejecutar re-QA focalizada. Depositar dictamen, evidencias y REPORT íntegro bajo PCM-DEV-003-IQA-001/. Retornar a PCM-003. No modificar producto, gobierno, main ni permisos; no aceptar ni integrar el candidato."
+}

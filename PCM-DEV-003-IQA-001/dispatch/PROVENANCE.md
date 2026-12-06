@@ -1,0 +1,1 @@
+PCM-003 / CONTROL_COORDINATOR. PUBLIC_CLEARED. Original outgoing assignment envelope, prepared from verified control 79b808a43efc706fd1294f10e5de29110e584bb0 under existing AUTHREQ-001/002; not proof of delivery or ACK.

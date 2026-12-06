@@ -1,0 +1,21 @@
+{
+  "transfer_id": "PCM-DEV-002-IQA-001-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-DEV-002-IQA-001-T01",
+  "source": {"project": "PROJECT_CONTROL_MASTER", "instance": "PCM-PQA-001", "role": "INDEPENDENT_PORTABLE_QA"},
+  "target": {"project": "PROJECT_CONTROL_MASTER", "instance": "PCM-003", "role": "CONTROL_COORDINATOR"},
+  "assignment_id": "PCM-DEV-002-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-001 GRANTED @ e3c2b7dd26c1ce4959952a52770b6432c9513a84 blob 16262e86a1c99a2570b1db3807d18270ca7e2519; PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7 blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "b69aeea5c718135bf2501d9eccd49c624e5f94f3",
+  "subject": "Registro documental del acuse emitido en la conversación antes de las pruebas materiales. Encargo, autoridad, revisiones y marco de independencia funcional cotejados. Identidad lógica PCM-PQA-001; sesión GitHub KhaosMagnus; no se acredita identidad física independiente.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/b69aeea5c718135bf2501d9eccd49c624e5f94f3/handoffs/PCM-DEV-002-IQA-001_PCM-PQA-001_BOOTSTRAP_MVP_2026-12-05.md",
+      "revision": "b69aeea5c718135bf2501d9eccd49c624e5f94f3",
+      "sha256": "9d1ef8aea28a8a32dcd16be02e5b420285336afeb3ca60043e3737288370cde4",
+      "bytes": 6807,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-PQA-001 ejecuta QA independiente sobre D y S y devuelve REPORT a PCM-003."
+}

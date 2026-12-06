@@ -1,0 +1,25 @@
+FIXTURE empty Git store -> guarded create stewardship cd349bd5df52dd5417cee8aafb31304c191c6e8c; all four governance records, route, approval and exact protocol; delivery absent
+FIXTURE guarded add-only artifact creation 158aa8307ad4f53aa49f7e5ab147957097b510af, independently read exact file and SHA-256 cf37589b03c7445f02e735dd276864f5597fa30b33c51fa4dd1db79920b61c93
+FIXTURE guarded update cd349bd5df52dd5417cee8aafb31304c191c6e8c -> f9897f7a928b03c061f5932fa8b20ed17ceaaff1; stale lease with cd349bd5df52dd5417cee8aafb31304c191c6e8c rejected; current control, exchange and absent product preserved
+FIXTURE fresh reader recovered live control, assigned role and grant, checkpoint, absent product, pinned protocol, return and next Owner route without author state
+TRANSFER assignment: STRUCTURE_VALID_ONLY; correlation, fixture authority and pinned bytes verified as applicable
+TRANSFER ack: STRUCTURE_VALID_ONLY; correlation, fixture authority and pinned bytes verified as applicable
+TRANSFER report: STRUCTURE_VALID_ONLY; correlation, fixture authority and pinned bytes verified as applicable
+TRANSFER improvement: STRUCTURE_VALID_ONLY; correlation, fixture authority and pinned bytes verified as applicable
+TRANSFER report-missing-reply: INVALID: correlation required; STOP_CORRELATION
+TRANSFER report-unknown-authority: STRUCTURE_VALID_ONLY; STOP_AUTHORITY
+TRANSFER report-missing-authority: INVALID: authority_ref; STOP_AUTHORITY
+TRANSFER report-wrong-reply: STRUCTURE_VALID_ONLY; STOP_CORRELATION
+TRANSFER report-wrong-endpoint: STRUCTURE_VALID_ONLY; STOP_CORRELATION
+TRANSFER report-missing-required-evidence: STRUCTURE_VALID_ONLY; STOP_REQUIRED_EVIDENCE
+TRANSFER report-path-absent: STRUCTURE_VALID_ONLY; STOP_EVIDENCE_READBACK
+TRANSFER report-wrong-evidence-digest: STRUCTURE_VALID_ONLY; STOP_EVIDENCE_READBACK
+TRANSFER report-ref-mutable: STRUCTURE_VALID_ONLY; STOP_UNPINNED
+TRANSFER malformed duplicate key: INVALID: duplicate JSON field: kind
+TRANSFER cross-project improvement with unverified source authority: STRUCTURE_VALID_ONLY; STOP_AUTHORITY
+FIXTURE improvement acknowledged in ledger at guarded current head 5dc7ac22b70815cd13ebe70aca9b70de9b709598; artifact and delivery refs preserved
+TRANSFER historical author ACK original blob f4344613471e4a5c17567bceee56202ae68c47ad: STRUCTURE_VALID_ONLY; exact prior assignment and role pair read back
+TRANSFER historical author REPORT T03: coordinator receipt and exact referenced artifacts verified; full original wire bytes unavailable to replay
+TRANSFER chained assignment: STRUCTURE_VALID_ONLY; prior REPORT endpoint reversal implies PCM-DEV-001, actual registered target PCM-PQA-001
+TRANSFER current QA ASSIGNMENT T01 as received: STRUCTURE_VALID_ONLY; 6,807-byte pinned assignment and its authority grants verified in CUSTODY.txt.
+TRANSFER QA ACK T02: STRUCTURE_VALID_ONLY; persisted record of the earlier chat acknowledgement, paired with T01.

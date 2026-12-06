@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-DEV-002-IQA-001-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-DEV-002-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-DEV-002-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-001 GRANTED, §§5–7 @ e3c2b7dd26c1ce4959952a52770b6432c9513a84, blob 16262e86a1c99a2570b1db3807d18270ca7e2519; PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7, blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "b69aeea5c718135bf2501d9eccd49c624e5f94f3",
+  "subject": "REVISE. D 43ec0c0ea6e3b39b86bbd2c2c3b8799b1d687740; S e056e2dc33435eb14981f57c0d19faeae01de85d. Empaquetado y reproducibilidad PASS, arranque y recuperación Git local PASS, transferencia REVISE por PQA-01/PQA-02. T03 histórico verificado por recibo y originales referenciados; JSON íntegro no disponible para replay. Depósito validado be41e2d5d219bf7ca4687cf9a65aecda403c7333.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/be41e2d5d219bf7ca4687cf9a65aecda403c7333/PCM-DEV-002-IQA-001/REPORT.md",
+      "revision": "be41e2d5d219bf7ca4687cf9a65aecda403c7333",
+      "sha256": "afb45ec5d98336d86c0c528e020129ee1bea1229da161868ba42aa13e4cef26b",
+      "bytes": 11523,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/be41e2d5d219bf7ca4687cf9a65aecda403c7333/PCM-DEV-002-IQA-001/MANIFEST.sha256",
+      "revision": "be41e2d5d219bf7ca4687cf9a65aecda403c7333",
+      "sha256": "c14273d8a384acc1fae11bb9c35f9e86f3cde2f996024d96e506bc7fdd8b0bb8",
+      "bytes": 722,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra REVISE, encarga PQA-01 y PQA-02 en un sucesor aditivo, recupera o recaptura evidencia de sobre íntegro y solicita re-QA focalizada sobre el nuevo S/D. La decisión de aceptación y la autorización de integración quedan reservadas al Owner."
+}

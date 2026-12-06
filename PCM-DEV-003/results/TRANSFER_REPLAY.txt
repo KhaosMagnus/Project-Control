@@ -1,0 +1,6 @@
+PASS | developer T03 receiver capture | original handoff, ACK, control receipt, 2/2 artifact byte counts and SHA-256
+LIMIT | field replay from a receiver transcription. Sender byte identity, transport authentication and historical ACK timing not inferred.
+PASS | captured developer T03 → exact QA assignment record | causal link, third role, new assignment
+PASS | exact QA T03 JSON and QA ACK → exact QA assignment record | direct endpoint and assignment checks, 2/2 report artifacts
+PASS | exact QA T03 JSON → current T01 received copy and pinned dispatch → durable T02 ACK | causal then direct, 1/1 assignment artifact
+PASS | receiver sequence fixture | absent and premature ACK block effect. VERIFY → recorded ACK → material action allowed.

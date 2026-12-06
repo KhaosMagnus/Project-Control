@@ -1,0 +1,16 @@
+source 4730706063f4cffbb9c155fd0cfc16c37102c992
+payload files 15
+manifest sha256 93007911f822c517483314e5d5beafad643139782bace6e0ca67c4dd8894a11d
+zip sha256 906b7107d7c8827d6e400428373c896f97e1d618895c5120b408b3076fffebdb
+source 4730706063f4cffbb9c155fd0cfc16c37102c992
+payload files 15
+manifest sha256 93007911f822c517483314e5d5beafad643139782bace6e0ca67c4dd8894a11d
+zip sha256 906b7107d7c8827d6e400428373c896f97e1d618895c5120b408b3076fffebdb
+ZIP and sidecar identical by cmp: PASS
+80531 /workspace/scratch/8bc0617a2ce0/pcm-003-build-a/PROJECT_CONTROL_BOOTSTRAP-dev-candidate.zip
+  110 /workspace/scratch/8bc0617a2ce0/pcm-003-build-a/PROJECT_CONTROL_BOOTSTRAP-dev-candidate.zip.sha256
+80641 total
+d6188385ef810a823aaef5d4d6249d813eef75e2
+92d379a26b564f3afa9f7cb561f95720a4a85ebd
+6a8a99b3b646c979c8a373bfcd8a3de2cf82c638de3c75ea0426831ede598c96  bootstrap/successor/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md
+f6e07d669e66145f50874d322931c11f0e20b735

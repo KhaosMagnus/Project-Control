@@ -74,3 +74,10 @@ Unified transfer PCM-DEV-002-T03 RECEIVED; evidence and ZIP intake integrity VER
 ## PCM-DEV-002-IQA-001 / PCM-DEV-003 — 2026-12-06
 
 Existing PORTABLE_DEVELOPER PCM-DEV-001 assigned focused PCM-DEV-003 under AUTHREQ-002. PCM-PQA-001 remains independent reviewer; future re-QA requires precise candidate assignment. Owner rights unchanged. [Receipt](operations/PCM-DEV-002-IQA-001_RETURN_RECEIPT_2026-12-06.md); [assignment](handoffs/PCM-DEV-003_PCM-DEV-001_FOCUSED_TRANSFER_REMEDIATION_2026-12-06.md).
+
+
+---
+
+## PCM-DEV-003 return / PCM-DEV-003-IQA-001 — 2026-12-06
+
+D2 3c57bde293d4805cd296484a8854541ec49ba477; S2 4730706063f4cffbb9c155fd0cfc16c37102c992. REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_FOCUSED_RE_QA. Six paths within scope, 9/9 evidence hashes and ZIP digest verified, full REPORT retained. Author 19/19 targeted, 57/57 regression, two identical builds and replay reported. PQA-01/02 correction delivered; independent closure pending. Prior D REVISE preserved, D2 NOT_ACCEPTED. PCM-DEV-001 delivery received; PCM-PQA-001 reused for PCM-DEV-003-IQA-001 REGISTERED_AWAITING_DISPATCH, read-only product/control, local tests and add-only public evidence only. No new implementation order. Next: focused re-QA, then Owner exact candidate/version/integration decision. Main unchanged. [Receipt](operations/PCM-DEV-003_RETURN_RECEIPT_2026-12-06.md); [assignment](handoffs/PCM-DEV-003-IQA-001_PCM-PQA-001_FOCUSED_REQA_2026-12-06.md).

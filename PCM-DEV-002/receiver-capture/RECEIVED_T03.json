@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-DEV-002-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-DEV-002-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-DEV-002",
+  "authority_ref": "PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7, blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "1dc39b07031dc623fbaba17ac6b3348db672ea8c",
+  "subject": "Candidato publicado y verificado en dev/portable. Fuente S e056e2dc33435eb14981f57c0d19faeae01de85d. Distribución D 43ec0c0ea6e3b39b86bbd2c2c3b8799b1d687740. El retorno documenta cambios, pruebas, límites y referencias exactas.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/62924aed9283d323adf3139bbf0a4da44dd4c75c/PCM-DEV-002/RETURN.md",
+      "revision": "62924aed9283d323adf3139bbf0a4da44dd4c75c",
+      "sha256": "7c111db8b5b828edb7999ce564bde2d749c98eab06fc65da3e7fac68ac821385",
+      "bytes": 2909,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/62924aed9283d323adf3139bbf0a4da44dd4c75c/PCM-DEV-002/MANIFEST.sha256",
+      "revision": "62924aed9283d323adf3139bbf0a4da44dd4c75c",
+      "sha256": "65c138c22808a0f70219a59876ae6febe2b4d4604aed18c2f9304dd9e3ab98af",
+      "bytes": 643,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra el retorno y encarga QA independiente sobre D, con S como revisión de entrada para reproducir el ZIP. La aceptación queda pendiente del dictamen y de la decisión del Owner."
+}

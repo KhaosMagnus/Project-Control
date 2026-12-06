@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-DEV-003-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-DEV-003-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-DEV-003",
+  "authority_ref": "PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7, blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "3fd82c9faafa582317c822a39697b11b941a457b",
+  "subject": "PQA-01 y PQA-02 corregidos. S2 4730706063f4cffbb9c155fd0cfc16c37102c992; D2 3c57bde293d4805cd296484a8854541ec49ba477; ZIP SHA-256 906b7107d7c8827d6e400428373c896f97e1d618895c5120b408b3076fffebdb. 19/19 pruebas focalizadas, 57/57 regresión local, dos builds idénticos y replay de la cadena desde la captura del T03. Alcance y límites en el informe.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/3622ea4a0e9e0e412671fcd53a54b3ffac434ba7/PCM-DEV-003/results/REPORT.md",
+      "revision": "3622ea4a0e9e0e412671fcd53a54b3ffac434ba7",
+      "sha256": "e1e830e20196d9c558c2a70d07410843f1dd54a9b4e8d65c02dbeeed33f91d5a",
+      "bytes": 4592,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/3622ea4a0e9e0e412671fcd53a54b3ffac434ba7/PCM-DEV-003/results/MANIFEST.sha256",
+      "revision": "3622ea4a0e9e0e412671fcd53a54b3ffac434ba7",
+      "sha256": "30511d1eb091f71848471d9537e8b5afbe9390d67f4a285441ef0a43d7d505a4",
+      "bytes": 736,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra el retorno y encarga re-QA focalizada a PCM-PQA-001 sobre D2, con S2 para reconstruir el ZIP. La aceptación y la integración requieren decisiones separadas del Owner."
+}

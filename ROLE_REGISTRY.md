@@ -67,3 +67,10 @@ AUTHREQ-002 GRANTED. Artifact store initialized and first public synthetic depos
 ## PCM-DEV-002 return / PCM-DEV-002-IQA-001 — 2026-12-05
 
 Unified transfer PCM-DEV-002-T03 RECEIVED; evidence and ZIP intake integrity VERIFIED (8/8 evidence manifest, 15/15 ZIP payload hashes). Source S e056e2dc33435eb14981f57c0d19faeae01de85d, distribution D 43ec0c0ea6e3b39b86bbd2c2c3b8799b1d687740, artifact deposit 62924aed9283d323adf3139bbf0a4da44dd4c75c. 53/53 author tests and fixture/reproducibility reported, independent QA pending. No acceptance, integration or release. PCM-DEV-001 REPORT_RECEIVED / QA_PENDING; PCM-PQA-001 / INDEPENDENT_PORTABLE_QA / PCM-DEV-002-IQA-001 REGISTERED_AWAITING_DISPATCH, read-only product/control, local synthetic tests, bounded classified public artifact deposits only. Functional independence/conflict declaration required. PCM-003 remains coordinator. Main unchanged. Next: Owner dispatches QA; PCM-003 verifies result and presents exact usable increment for Owner decision, with release scope isolated from unrelated dev experiments. INDEPENDENT_PORTABLE_QA: independent technical/functional judgement on D, not implementation/acceptance by Owner/integration. Artifact deposit limited to PCM-DEV-002-IQA-001/** under AUTHREQ-002. [Assignment](handoffs/PCM-DEV-002-IQA-001_PCM-PQA-001_BOOTSTRAP_MVP_2026-12-05.md).
+
+
+---
+
+## PCM-DEV-002-IQA-001 / PCM-DEV-003 — 2026-12-06
+
+Existing PORTABLE_DEVELOPER PCM-DEV-001 assigned focused PCM-DEV-003 under AUTHREQ-002. PCM-PQA-001 remains independent reviewer; future re-QA requires precise candidate assignment. Owner rights unchanged. [Receipt](operations/PCM-DEV-002-IQA-001_RETURN_RECEIPT_2026-12-06.md); [assignment](handoffs/PCM-DEV-003_PCM-DEV-001_FOCUSED_TRANSFER_REMEDIATION_2026-12-06.md).

@@ -256,3 +256,10 @@ AUTHREQ-002 GRANTED. Artifact store initialized and first public synthetic depos
 ## PCM-DEV-002 return / PCM-DEV-002-IQA-001 — 2026-12-05
 
 Unified transfer PCM-DEV-002-T03 RECEIVED; evidence and ZIP intake integrity VERIFIED (8/8 evidence manifest, 15/15 ZIP payload hashes). Source S e056e2dc33435eb14981f57c0d19faeae01de85d, distribution D 43ec0c0ea6e3b39b86bbd2c2c3b8799b1d687740, artifact deposit 62924aed9283d323adf3139bbf0a4da44dd4c75c. 53/53 author tests and fixture/reproducibility reported, independent QA pending. No acceptance, integration or release. PCM-DEV-001 REPORT_RECEIVED / QA_PENDING; PCM-PQA-001 / INDEPENDENT_PORTABLE_QA / PCM-DEV-002-IQA-001 REGISTERED_AWAITING_DISPATCH, read-only product/control, local synthetic tests, bounded classified public artifact deposits only. Functional independence/conflict declaration required. PCM-003 remains coordinator. Main unchanged. Next: Owner dispatches QA; PCM-003 verifies result and presents exact usable increment for Owner decision, with release scope isolated from unrelated dev experiments. [Receipt](operations/PCM-DEV-002_RETURN_RECEIPT_2026-12-05.md) pins the original developer evidence and ZIP. [QA assignment](handoffs/PCM-DEV-002-IQA-001_PCM-PQA-001_BOOTSTRAP_MVP_2026-12-05.md) is the operative transfer contract.
+
+
+---
+
+## PCM-DEV-002-IQA-001 / PCM-DEV-003 — 2026-12-06
+
+QA report at be41e2d5d219bf7ca4687cf9a65aecda403c7333, complete QA envelope at 39053deab7aa12f46d8aab5d9a5207011316f65f; receiver-captured earlier developer T03 at 1359c7609c5afd43b6b7b904e6cc1ff14b269a80, exact field transcription not original sender bytes. Receipt and corrective assignment indexed below. [Receipt](operations/PCM-DEV-002-IQA-001_RETURN_RECEIPT_2026-12-06.md); [assignment](handoffs/PCM-DEV-003_PCM-DEV-001_FOCUSED_TRANSFER_REMEDIATION_2026-12-06.md).

@@ -1,0 +1,1 @@
+PCM-003 / CONTROL_COORDINATOR. PUBLIC_CLEARED. Original outgoing JSON prepared from verified governance 3fd82c9faafa582317c822a39697b11b941a457b under AUTHREQ-001/002. Dispatch artifact, not proof of receipt or execution. Owner-mediated routing.

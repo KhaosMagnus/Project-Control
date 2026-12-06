@@ -1,0 +1,13 @@
+{
+  "transfer_id": "PCM-DEV-002-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-DEV-002-T01",
+  "source": {"project": "PROJECT_CONTROL_MASTER", "instance": "PCM-DEV-001", "role": "PORTABLE_DEVELOPER"},
+  "target": {"project": "PROJECT_CONTROL_MASTER", "instance": "PCM-003", "role": "CONTROL_COORDINATOR"},
+  "assignment_id": "PCM-DEV-002",
+  "authority_ref": "PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7, blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "1dc39b07031dc623fbaba17ac6b3348db672ea8c",
+  "subject": "Encargo blob d7c5aef2af46d714990076e246d9660aca540780, autoridad y referencias verificadas en GitHub. Base de desarrollo 0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e.",
+  "artifacts": [],
+  "next_action": "PCM-DEV-001 implementa y verifica el bootstrap sucesor dentro del alcance registrado."
+}

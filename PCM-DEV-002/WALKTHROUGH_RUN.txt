@@ -1,0 +1,4 @@
+ZIP digest, inventory, CRC and 15 payload digests: PASS
+Fixture governance absent-ref CAS, stale repeat rejected, 6 paths and protocol readback: PASS 44022d98f27437bca9253a9e42205009503e00c5
+Fixture artifact exchange immutable readback, two expected refs and governance preserved: PASS e4826eb7e0e0685397e5dbfa8b8862e9fa28a4b9
+Packaged checker from extracted root, correlated REPORT and uncorrelated failure: PASS

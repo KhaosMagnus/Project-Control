@@ -1,0 +1,21 @@
+{
+  "transfer_id": "PCM-DEV-003-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-DEV-003-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-DEV-003",
+  "authority_ref": "PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7, blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "3fd82c9faafa582317c822a39697b11b941a457b",
+  "subject": "Encargo, grants y refs verificados. Blob del encargo 74d6be29d61d0f66f14ac225256ecffc710529de. Base D 43ec0c0ea6e3b39b86bbd2c2c3b8799b1d687740.",
+  "artifacts": [],
+  "next_action": "Depositar este ACK antes de editar. Corregir PQA-01 y PQA-02, reproducir el ZIP y publicar evidencia para re-QA."
+}

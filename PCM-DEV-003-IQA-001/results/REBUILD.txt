@@ -1,0 +1,48 @@
+Runtime: git version 2.56.1
+Python 3.12.16
+Linux x86_64
+Execution started after durable ACK, UTC 2026-12-09T07:12:55Z
+Worktree a: clean checkout at 4730706063f4cffbb9c155fd0cfc16c37102c992
+source 4730706063f4cffbb9c155fd0cfc16c37102c992
+payload files 15
+manifest sha256 93007911f822c517483314e5d5beafad643139782bace6e0ca67c4dd8894a11d
+zip sha256 906b7107d7c8827d6e400428373c896f97e1d618895c5120b408b3076fffebdb
+cmp with published D2: exact bytes
+PROJECT_CONTROL_BOOTSTRAP-dev-candidate.zip: OK
+CHANGELOG.md: OK
+MIGRATION.md: OK
+PACKAGE_METADATA.md: OK
+START_HERE.md: OK
+VERSIONING_POLICY.md: OK
+adapters/GITHUB_DEFAULT.md: OK
+protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md: OK
+templates/AUTHORIZATION_REQUEST.md: OK
+templates/BOOTSTRAP_RETURN.md: OK
+templates/INSTANCE_REGISTRY.md: OK
+templates/PROJECT_STATE.md: OK
+templates/REQUEST_LEDGER.md: OK
+templates/ROLE_REGISTRY.md: OK
+templates/TRANSFER_ENVELOPE.md: OK
+transfer/validate_transfer.py: OK
+Worktree b: clean checkout at 4730706063f4cffbb9c155fd0cfc16c37102c992
+source 4730706063f4cffbb9c155fd0cfc16c37102c992
+payload files 15
+manifest sha256 93007911f822c517483314e5d5beafad643139782bace6e0ca67c4dd8894a11d
+zip sha256 906b7107d7c8827d6e400428373c896f97e1d618895c5120b408b3076fffebdb
+cmp with published D2: exact bytes
+PROJECT_CONTROL_BOOTSTRAP-dev-candidate.zip: OK
+CHANGELOG.md: OK
+MIGRATION.md: OK
+PACKAGE_METADATA.md: OK
+START_HERE.md: OK
+VERSIONING_POLICY.md: OK
+adapters/GITHUB_DEFAULT.md: OK
+protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md: OK
+templates/AUTHORIZATION_REQUEST.md: OK
+templates/BOOTSTRAP_RETURN.md: OK
+templates/INSTANCE_REGISTRY.md: OK
+templates/PROJECT_STATE.md: OK
+templates/REQUEST_LEDGER.md: OK
+templates/ROLE_REGISTRY.md: OK
+templates/TRANSFER_ENVELOPE.md: OK
+transfer/validate_transfer.py: OK

@@ -1,0 +1,12 @@
+Native commit lineage D 43ec0c0ea6e3b39b86bbd2c2c3b8799b1d687740 -> S2 4730706063f4cffbb9c155fd0cfc16c37102c992 -> D2 3c57bde293d4805cd296484a8854541ec49ba477; exact trees
+M bootstrap/successor/START_HERE.md 4e75c7ba15ef9a34416292b9d1acb19a2cab25ce
+M bootstrap/successor/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md f6e07d669e66145f50874d322931c11f0e20b735
+M bootstrap/successor/templates/TRANSFER_ENVELOPE.md 91bcef2c3bc384e2d0e7ef09f0def7b32edadd75
+M tests/test_transfer_contract.py b413620c10d6c794378a6a738d80ff29f9ef890b
+M bootstrap/dist/successor/PROJECT_CONTROL_BOOTSTRAP-dev-candidate.zip d6188385ef810a823aaef5d4d6249d813eef75e2
+M bootstrap/dist/successor/PROJECT_CONTROL_BOOTSTRAP-dev-candidate.zip.sha256 92d379a26b564f3afa9f7cb561f95720a4a85ebd
+Exactly 6 modified paths; frozen v1.0, R1–R8 and ENF, builder, structural checker and unchanged tests preserved by exact tree delta
+ZIP 80531 bytes SHA-256 906b7107d7c8827d6e400428373c896f97e1d618895c5120b408b3076fffebdb; published sidecar exact
+16/16 local and central ZIP headers and CRC; 15/15 S2 source/member byte comparisons; 12/15 payloads equal previous D ZIP
+D2 internal manifest SHA-256 93007911f822c517483314e5d5beafad643139782bace6e0ca67c4dd8894a11d
+Prior independent report pin verified. Developer evidence at distinct pin, all 9 manifest entries verified.

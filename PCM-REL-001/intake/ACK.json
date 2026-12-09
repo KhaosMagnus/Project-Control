@@ -1,0 +1,21 @@
+{
+  "transfer_id": "PCM-REL-001-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-REL-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-001",
+  "authority_ref": "PCM-003-AUTHREQ-003 A ACCEPT / B GRANTED / C HOLD @ 5541c5fb7958f6803c4a535a35a4c0470992c4cc, blob 77f25402fd65c2ff859ce9d2666a577887d63bc3",
+  "control_revision": "a22ec8451cb75cc180e60f178a0f5e5f73a2a5da",
+  "subject": "Autoridad, encargo y refs verificados. D2 3c57bde293d4805cd296484a8854541ec49ba477; release/bootstrap-v2.0.0 en 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb.",
+  "artifacts": [],
+  "next_action": "PCM-DEV-001 prepara RS/RD 2.0.0 y devuelve las evidencias para revisión independiente."
+}

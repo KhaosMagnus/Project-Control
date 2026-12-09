@@ -1,0 +1,6 @@
+Bare fixture starts empty. Separate synthetic Owner creates a preflight authority/dispatch store; product and governance refs absent.
+Pre-ACK negative: guarded bootstrap rejects governance creation and permits immutable recovery reads.
+Durable ACK read back before governance at 79f3d951e6a1516d02b3b9a1c1a047f1c0df4c5c, SHA-256 24762d700bcbeb4c923050c132dc508a0c663065c24be063e065b4bdf22636a7
+Guarded initial control creation b1048c776d20f412f718507a60c56c66430ce3c8; all four populated records, decision and exact extracted protocol; product absent.
+Distinct local commit 722df28b38eaf4bae0706fb925eee7a0e6d69c88 from b1048c776d20f412f718507a60c56c66430ce3c8 rejected as stale; winner b121e02b2cebb0ecdb2d690d07a40b0fce1873e7 and exchange 42c38c5fd7b463723f540a4de9b18b9e9a03f3ab preserved; product absent.
+Fresh, separate Git reader recovered exact live state b121e02b2cebb0ecdb2d690d07a40b0fce1873e7, adoption checkpoint b1048c776d20f412f718507a60c56c66430ce3c8, role, authority, ACK, protocol pin, return digest and next route. Original candidate status and bytes unchanged; external fixture-only adoption decision linked by pin.

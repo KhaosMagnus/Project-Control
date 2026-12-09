@@ -1,0 +1,48 @@
+git version 2.56.1
+Python 3.12.16
+Linux x86_64
+Execution started UTC 2026-12-09T08:37:57Z
+Clean checkout RS a
+source ff32d1bde7627885759cf907ede753dbbafcf00b
+payload files 15
+manifest sha256 6e9d74aef52aa139443fb3bbe7938e024efa6b12a4b496d14ce29e426c0813b4
+zip sha256 3d40eeb3564e801224a4d414c06f88aa223f5143cb291c611ee82bdc8fe8a333
+Binary matches RD
+PROJECT_CONTROL_BOOTSTRAP-v2.0.0.zip: OK
+CHANGELOG.md: OK
+MIGRATION.md: OK
+PACKAGE_METADATA.md: OK
+START_HERE.md: OK
+VERSIONING_POLICY.md: OK
+adapters/GITHUB_DEFAULT.md: OK
+protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md: OK
+templates/AUTHORIZATION_REQUEST.md: OK
+templates/BOOTSTRAP_RETURN.md: OK
+templates/INSTANCE_REGISTRY.md: OK
+templates/PROJECT_STATE.md: OK
+templates/REQUEST_LEDGER.md: OK
+templates/ROLE_REGISTRY.md: OK
+templates/TRANSFER_ENVELOPE.md: OK
+transfer/validate_transfer.py: OK
+Clean checkout RS b
+source ff32d1bde7627885759cf907ede753dbbafcf00b
+payload files 15
+manifest sha256 6e9d74aef52aa139443fb3bbe7938e024efa6b12a4b496d14ce29e426c0813b4
+zip sha256 3d40eeb3564e801224a4d414c06f88aa223f5143cb291c611ee82bdc8fe8a333
+Binary matches RD
+PROJECT_CONTROL_BOOTSTRAP-v2.0.0.zip: OK
+CHANGELOG.md: OK
+MIGRATION.md: OK
+PACKAGE_METADATA.md: OK
+START_HERE.md: OK
+VERSIONING_POLICY.md: OK
+adapters/GITHUB_DEFAULT.md: OK
+protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md: OK
+templates/AUTHORIZATION_REQUEST.md: OK
+templates/BOOTSTRAP_RETURN.md: OK
+templates/INSTANCE_REGISTRY.md: OK
+templates/PROJECT_STATE.md: OK
+templates/REQUEST_LEDGER.md: OK
+templates/ROLE_REGISTRY.md: OK
+templates/TRANSFER_ENVELOPE.md: OK
+transfer/validate_transfer.py: OK

@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-REL-001-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-REL-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-001",
+  "authority_ref": "PCM-003-AUTHREQ-003 A ACCEPT / B GRANTED / C HOLD @ 5541c5fb7958f6803c4a535a35a4c0470992c4cc, blob 77f25402fd65c2ff859ce9d2666a577887d63bc3",
+  "control_revision": "a22ec8451cb75cc180e60f178a0f5e5f73a2a5da",
+  "subject": "Bootstrap v2.0.0 preparado en release/bootstrap-v2.0.0. RS ff32d1bde7627885759cf907ede753dbbafcf00b, árbol 9d2276a107b7b95bd6b983d21b8e109f0936ddaf; RD 50d388d978cdf281154afe46add597196e29a1ca, árbol dc0de2a1d34ca42a9151875cd479823874e21c54. ZIP SHA-256 3d40eeb3564e801224a4d414c06f88aa223f5143cb291c611ee82bdc8fe8a333. Perímetro exacto de 21 rutas, dos builds idénticos y 34/34 pruebas locales en cada revisión. Inventario, delta y límites en el informe.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/602fccbb99eecee098ca1352cca37050231db5e5/PCM-REL-001/results/REPORT.md",
+      "revision": "602fccbb99eecee098ca1352cca37050231db5e5",
+      "sha256": "45d2a99ebb8d07c1ce06e1d6d8cd2804c94e76145d1bd0ec6c965baacfc7f497",
+      "bytes": 5041,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/602fccbb99eecee098ca1352cca37050231db5e5/PCM-REL-001/results/MANIFEST.sha256",
+      "revision": "602fccbb99eecee098ca1352cca37050231db5e5",
+      "sha256": "090d7ff6083af0263eb21e62a46e4e358b4bda8b3e468d4653c776327cd26b96",
+      "bytes": 903,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra el retorno y encarga a PCM-PQA-001 la revalidación independiente de RD y la reconstrucción desde RS. Las decisiones de aceptación, integración y release quedan pendientes."
+}

@@ -291,3 +291,10 @@ release/bootstrap-v2.0.0 created from exact main 6d6f3639bc0cb84bc76845ad66f859e
 ## PCM-REL-001 return / PCM-REL-001-IQA-001 — 2026-12-09
 
 Versioned RD 50d388d978cdf281154afe46add597196e29a1ca, RS ff32d1bde7627885759cf907ede753dbbafcf00b; REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_INDEPENDENT_QA, 21/21 paths and 11/11 evidence hashes verified; ZIP digest checked. Author 34/34 RS and RD and two builds reported. D2 remains Owner ACCEPTED; RD NOT_ACCEPTED. PCM-DEV-001 delivery received, PCM-PQA-001 / PCM-REL-001-IQA-001 REGISTERED_AWAITING_DISPATCH, focused independent QA/local tests/public evidence only. Main unchanged; permissions/protections unchanged, reviewer unresolved, integration/release NOT_AUTHORIZED. Next: dispatch QA then Owner disposition of exact RD and integration route. [Receipt](operations/PCM-REL-001_RETURN_RECEIPT_2026-12-09.md); [assignment](handoffs/PCM-REL-001-IQA-001_PCM-PQA-001_VERSIONED_CANDIDATE_QA_2026-12-09.md).
+
+
+---
+
+## PCM-REL-001-IQA-001 PASS / PCM-003-AUTHREQ-004 — 2026-12-09
+
+QA report a661460851d8613c055cabf566403e083b98d0bf blob ff660e3a5e3a529423b0bf30c2a9c0ae4be83d1e; full REPORT e966237ef214d7c5def3880557791797d8c5ae6b blob 90c689fe1bad671fc9760daf9c3852bc63354805; ACK and exact release identity in receipt. [Receipt](operations/PCM-REL-001-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](proposals/PCM-003-AUTHREQ-004_VERSIONED_CANDIDATE_ACCEPTANCE_2026-12-09.md).

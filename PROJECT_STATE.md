@@ -234,3 +234,10 @@ release/bootstrap-v2.0.0 created from exact main 6d6f3639bc0cb84bc76845ad66f859e
 ## PCM-REL-001 return / PCM-REL-001-IQA-001 — 2026-12-09
 
 Versioned RD 50d388d978cdf281154afe46add597196e29a1ca, RS ff32d1bde7627885759cf907ede753dbbafcf00b; REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_INDEPENDENT_QA, 21/21 paths and 11/11 evidence hashes verified; ZIP digest checked. Author 34/34 RS and RD and two builds reported. D2 remains Owner ACCEPTED; RD NOT_ACCEPTED. PCM-DEV-001 delivery received, PCM-PQA-001 / PCM-REL-001-IQA-001 REGISTERED_AWAITING_DISPATCH, focused independent QA/local tests/public evidence only. Main unchanged; permissions/protections unchanged, reviewer unresolved, integration/release NOT_AUTHORIZED. Next: dispatch QA then Owner disposition of exact RD and integration route. [Receipt](operations/PCM-REL-001_RETURN_RECEIPT_2026-12-09.md); [assignment](handoffs/PCM-REL-001-IQA-001_PCM-PQA-001_VERSIONED_CANDIDATE_QA_2026-12-09.md).
+
+
+---
+
+## PCM-REL-001-IQA-001 PASS / PCM-003-AUTHREQ-004 — 2026-12-09
+
+Bootstrap v2.0.0 RD 50d388d978cdf281154afe46add597196e29a1ca technical PASS. 21/21, 34/34 RS and RD, two reproducible builds, Git local fixture PASS reported. D2 accepted; RD acceptance pending. No new development required. External status record route verified in QA. [Receipt](operations/PCM-REL-001-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](proposals/PCM-003-AUTHREQ-004_VERSIONED_CANDIDATE_ACCEPTANCE_2026-12-09.md).

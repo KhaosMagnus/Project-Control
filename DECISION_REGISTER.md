@@ -146,3 +146,10 @@ D2 3c57bde293d4805cd296484a8854541ec49ba477; S2 4730706063f4cffbb9c155fd0cfc16c3
 ## PCM-DEV-003-IQA-001 PASS / PCM-003-AUTHREQ-003 — 2026-12-09
 
 PCM-003 accepts independent technical disposition PASS, not Owner acceptance. Proposed 2.0.0 version and narrow release prep, no effective grant. Wrong-target case recorded, no automatic enforcement. R-MAIN unchanged; separate review/authorization required. [Receipt](operations/PCM-DEV-003-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](proposals/PCM-003-AUTHREQ-003_MVP_ACCEPTANCE_AND_RELEASE_PREPARATION_2026-12-09.md).
+
+
+---
+
+## PCM-003-AUTHREQ-003 — 2026-12-09
+
+Owner A ACCEPT exact D2 3c57bde293d4805cd296484a8854541ec49ba477; B GRANTED target v2.0.0 and bounded release preparation; C HOLD permissions/protections; integration/release NOT_AUTHORIZED. Next: verify/create release/bootstrap-v2.0.0 from exact main genesis, then register developer preparation assignment. [Grant](decisions/PCM-003-AUTHREQ-003_OWNER_GRANT_2026-12-09.md).

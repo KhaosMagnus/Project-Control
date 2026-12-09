@@ -142,3 +142,10 @@ D 43ec0c0ea6e3b39b86bbd2c2c3b8799b1d687740 independent QA REVISE accepted as dis
 ## PCM-DEV-003 return / PCM-DEV-003-IQA-001 — 2026-12-06
 
 D2 3c57bde293d4805cd296484a8854541ec49ba477; S2 4730706063f4cffbb9c155fd0cfc16c37102c992. REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_FOCUSED_RE_QA. Six paths within scope, 9/9 evidence hashes and ZIP digest verified, full REPORT retained. Author 19/19 targeted, 57/57 regression, two identical builds and replay reported. PQA-01/02 correction delivered; independent closure pending. Prior D REVISE preserved, D2 NOT_ACCEPTED. PCM-DEV-001 delivery received; PCM-PQA-001 reused for PCM-DEV-003-IQA-001 REGISTERED_AWAITING_DISPATCH, read-only product/control, local tests and add-only public evidence only. No new implementation order. Next: focused re-QA, then Owner exact candidate/version/integration decision. Main unchanged. [Receipt](../operations/PCM-DEV-003_RETURN_RECEIPT_2026-12-06.md); [assignment](../handoffs/PCM-DEV-003-IQA-001_PCM-PQA-001_FOCUSED_REQA_2026-12-06.md).
+
+
+---
+
+## PCM-DEV-003-IQA-001 PASS / PCM-003-AUTHREQ-003 — 2026-12-09
+
+D2 3c57bde293d4805cd296484a8854541ec49ba477, S2 4730706063f4cffbb9c155fd0cfc16c37102c992: INDEPENDENT_TECHNICAL_PASS / PQA-01 CLOSED / PQA-02 CLOSED; owner acceptance pending. QA report c54610873e3ef993b1d023149403d75c79ef727d, full REPORT 83c1742e382f6d2035818d7e59685e3c47a885f4. Wrong-target negative case observed PASS. PCM-PQA-001 report received, no new assignment. AUTHREQ-003 proposed acceptance and release preparation (not granted); main 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb unchanged, reviewer eligibility NOT_ESTABLISHED (secondary read). Next: Owner decisions A/B and reviewer route. [Receipt](../operations/PCM-DEV-003-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](../proposals/PCM-003-AUTHREQ-003_MVP_ACCEPTANCE_AND_RELEASE_PREPARATION_2026-12-09.md).

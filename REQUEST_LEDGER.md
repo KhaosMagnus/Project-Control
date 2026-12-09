@@ -232,3 +232,10 @@ PCM-DEV-002-IQA-001: QA REVISE received and disposition accepted; PQA-01/PQA-02 
 ## PCM-DEV-003 return / PCM-DEV-003-IQA-001 — 2026-12-06
 
 D2 3c57bde293d4805cd296484a8854541ec49ba477; S2 4730706063f4cffbb9c155fd0cfc16c37102c992. REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_FOCUSED_RE_QA. Six paths within scope, 9/9 evidence hashes and ZIP digest verified, full REPORT retained. Author 19/19 targeted, 57/57 regression, two identical builds and replay reported. PQA-01/02 correction delivered; independent closure pending. Prior D REVISE preserved, D2 NOT_ACCEPTED. PCM-DEV-001 delivery received; PCM-PQA-001 reused for PCM-DEV-003-IQA-001 REGISTERED_AWAITING_DISPATCH, read-only product/control, local tests and add-only public evidence only. No new implementation order. Next: focused re-QA, then Owner exact candidate/version/integration decision. Main unchanged. [Receipt](operations/PCM-DEV-003_RETURN_RECEIPT_2026-12-06.md); [assignment](handoffs/PCM-DEV-003-IQA-001_PCM-PQA-001_FOCUSED_REQA_2026-12-06.md).
+
+
+---
+
+## PCM-DEV-003-IQA-001 PASS / PCM-003-AUTHREQ-003 — 2026-12-09
+
+PCM-DEV-003-IQA-001 CLOSED / PASS; PQA-01 and PQA-02 CLOSED at D2. PCM-003-AUTHREQ-003 PROPOSED / OWNER_DISPOSITION_PENDING (A exact MVP acceptance, B version and bounded prep, C reviewer route). Integration and release NOT_AUTHORIZED. [Receipt](operations/PCM-DEV-003-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](proposals/PCM-003-AUTHREQ-003_MVP_ACCEPTANCE_AND_RELEASE_PREPARATION_2026-12-09.md).

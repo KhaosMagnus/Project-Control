@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-REL-001-IQA-001-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-REL-001-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-001-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-003 A ACCEPT / B GRANTED / C HOLD @ 5541c5fb7958f6803c4a535a35a4c0470992c4cc, blob 77f25402fd65c2ff859ce9d2666a577887d63bc3; AUTHREQ-001/002",
+  "control_revision": "4f8d4018c45bab8bc5455f4d15a7ccd63021841e",
+  "subject": "Encargo, autoridad, roles y referencias exactas de RS, RD y D2 verificados. PCM-PQA-001 emitió la revisión de D2 y carece de contribuciones de autoría en RS/RD. Cuenta GitHub visible KhaosMagnus (328893145); identidad física independiente NOT_VERIFIED.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/4f8d4018c45bab8bc5455f4d15a7ccd63021841e/handoffs/PCM-REL-001-IQA-001_PCM-PQA-001_VERSIONED_CANDIDATE_QA_2026-12-09.md",
+      "revision": "4f8d4018c45bab8bc5455f4d15a7ccd63021841e",
+      "sha256": "acbd41d9cb728aea44403c1b14bc69eed1527f9747d7d634cdc29700b9c6c58e",
+      "bytes": 5305,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "Tras leer este ACK desde GitHub, PCM-PQA-001 ejecuta la revalidación independiente de RS/RD y retorna el REPORT a PCM-003."
+}

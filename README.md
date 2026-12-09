@@ -1,9 +1,7 @@
-# Project Control
+# Project Control Bootstrap v2.0.0
 
-This repository is reserved for the development of the portable Project Control standard.
+A portable package for initializing project governance with explicit authority, immutable evidence, and traceable transfers. This branch prepares the versioned candidate for independent QA and a subsequent Owner integration decision.
 
-Status: PROVISIONAL — INFRASTRUCTURE GENESIS ONLY.
-No protocol, bootstrap package, adapter, or release is adopted or published by this commit.
-This repository does not govern any other project by implication.
+Start with the [bootstrap guide](bootstrap/successor/START_HERE.md) and [package metadata](bootstrap/successor/PACKAGE_METADATA.md). The distribution commit carries the ZIP and SHA-256 sidecar in `bootstrap/dist/successor/`. [Versioning and historical references](bootstrap/successor/VERSIONING_POLICY.md) identify the frozen predecessor and the design references.
 
-Local documentary governance is maintained separately in the `meta/project-control` branch.
+Adoption requires an explicit decision and pin in each adopting project. Local documentary governance for this repository lives on `meta/project-control`.

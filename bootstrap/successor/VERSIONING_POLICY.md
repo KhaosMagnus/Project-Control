@@ -1,0 +1,7 @@
+# Versioning policy
+
+The current target version is **2.0.0**. Identify this candidate by its immutable source commit, protocol file digest and outer ZIP SHA-256. Pin the distribution commit and evidence separately. Acceptance, integration and release remain subject to their separate gates.
+
+Preserve the frozen v1.0 package and earlier designs. Use the pinned [v1.0 package metadata](https://github.com/KhaosMagnus/Project-Control/blob/0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e/bootstrap/PROJECT_CONTROL_BOOTSTRAP-v1.0/PACKAGE_METADATA.md), [v1.0 protocol](https://github.com/KhaosMagnus/Project-Control/blob/0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e/bootstrap/PROJECT_CONTROL_BOOTSTRAP-v1.0/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL-v1.0.md) and [R5 design](https://github.com/KhaosMagnus/Project-Control/blob/0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e/planning/vnext/PCM-P1-VNEXT-DES-005_R5_FOCUSED_CLOSURE_CORRECTIVE_SPEC_DRAFT_2026-12-02.md) as historical references. Issue a new version or an explicitly superseding candidate when the protocol or payload changes. Record the predecessor, normative changes, compatibility, required migration review and effective date. An adopter records its own approval, pin and effective control revision.
+
+Treat this candidate's unified transfer JSON as a distinct contract from historic v1.0 envelope materials. Preserve prior inputs and decisions at their original pins. See `MIGRATION.md` for a manual compatibility path.

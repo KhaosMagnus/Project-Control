@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-DEV-003-IQA-001-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-DEV-003-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-DEV-003-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-001 GRANTED, puntos 5–7 @ e3c2b7dd26c1ce4959952a52770b6432c9513a84 blob 16262e86a1c99a2570b1db3807d18270ca7e2519; PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7 blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "79b808a43efc706fd1294f10e5de29110e584bb0",
+  "subject": "Encargo, grants, roles, refs y pins verificados. El mensaje recibido coincide por campos con el despacho tras normalizar el enlace Markdown. PCM-PQA-001 emitió la revisión previa y carece de contribuciones de autoría a D2. La cuenta visible GitHub es KhaosMagnus; identidad física independiente NOT_VERIFIED.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/79b808a43efc706fd1294f10e5de29110e584bb0/handoffs/PCM-DEV-003-IQA-001_PCM-PQA-001_FOCUSED_REQA_2026-12-06.md",
+      "revision": "79b808a43efc706fd1294f10e5de29110e584bb0",
+      "sha256": "73d40ff15a5c7b1db4505bfc8d25ed06a3bf484a3d982f126db4c99711de2eb5",
+      "bytes": 5157,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "Tras verificar por lectura este ACK durable, PCM-PQA-001 inicia la re-QA focalizada de D2/S2 y devuelve REPORT a PCM-003."
+}

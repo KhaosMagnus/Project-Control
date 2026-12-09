@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-REL-001-IQA-001-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-REL-001-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-001-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-003 A ACCEPT / B GRANTED / C HOLD @ 5541c5fb7958f6803c4a535a35a4c0470992c4cc, blob 77f25402fd65c2ff859ce9d2666a577887d63bc3; AUTHREQ-001/002",
+  "control_revision": "4f8d4018c45bab8bc5455f4d15a7ccd63021841e",
+  "subject": "PASS técnico del candidato Bootstrap v2.0.0 RD 50d388d978cdf281154afe46add597196e29a1ca; RS ff32d1bde7627885759cf907ede753dbbafcf00b. Perímetro 21/21, equivalencia con D2, dos ZIP idénticos a RD, 34/34 pruebas en RS y RD y bootstrap Git sintético verificado. PQA-01 y PQA-02 conservan cierre.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/a661460851d8613c055cabf566403e083b98d0bf/PCM-REL-001-IQA-001/results/REPORT.md",
+      "revision": "a661460851d8613c055cabf566403e083b98d0bf",
+      "sha256": "38eb5aa1debb8631d878c5258f14c550b5bf09a0ddf40ba91615308945f5822c",
+      "bytes": 8963,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/a661460851d8613c055cabf566403e083b98d0bf/PCM-REL-001-IQA-001/results/MANIFEST.sha256",
+      "revision": "a661460851d8613c055cabf566403e083b98d0bf",
+      "sha256": "842defe80126655069f00a80da9718156c305c97e8aa6232aa0b37a4cd5f910a",
+      "bytes": 718,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra PASS técnico para el RD exacto, presenta ese pin al Owner para aceptación y acredita un revisor GitHub elegible antes de solicitar por separado autorización de PR, integración y release. Base de main 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb y árbol esperado dc0de2a1d34ca42a9151875cd479823874e21c54, sujetos a readback y revalidación de la identidad resultante."
+}

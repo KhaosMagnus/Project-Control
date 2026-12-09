@@ -1,0 +1,19 @@
+Python 3.12.16
+git version 2.56.1
+Linux 6.18.64 x86_64
+source ff32d1bde7627885759cf907ede753dbbafcf00b
+payload files 15
+manifest sha256 6e9d74aef52aa139443fb3bbe7938e024efa6b12a4b496d14ce29e426c0813b4
+zip sha256 3d40eeb3564e801224a4d414c06f88aa223f5143cb291c611ee82bdc8fe8a333
+source ff32d1bde7627885759cf907ede753dbbafcf00b
+payload files 15
+manifest sha256 6e9d74aef52aa139443fb3bbe7938e024efa6b12a4b496d14ce29e426c0813b4
+zip sha256 3d40eeb3564e801224a4d414c06f88aa223f5143cb291c611ee82bdc8fe8a333
+ZIP and sidecar identical by cmp: PASS
+81742 /workspace/scratch/8bc0617a2ce0/pcm-rel-build-a/PROJECT_CONTROL_BOOTSTRAP-v2.0.0.zip
+  103 /workspace/scratch/8bc0617a2ce0/pcm-rel-build-a/PROJECT_CONTROL_BOOTSTRAP-v2.0.0.zip.sha256
+81845 total
+cea56e75e1815cfcc7046fc82b1012c280a8588e
+b99e82faa17e7c4e3b90f6cd385588276c8a331f
+6cff2dd9c835faa209eadc05b4b847315cb4a324456830db90aa9fbd3f9538c8  bootstrap/successor/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md
+35f19507c91bc00cccffcbf1bea8a7221f252d51

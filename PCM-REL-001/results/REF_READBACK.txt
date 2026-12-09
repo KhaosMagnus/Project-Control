@@ -1,0 +1,5 @@
+3c57bde293d4805cd296484a8854541ec49ba477	refs/heads/dev/portable
+6d6f3639bc0cb84bc76845ad66f859e3fa1117bb	refs/heads/main
+a22ec8451cb75cc180e60f178a0f5e5f73a2a5da	refs/heads/meta/project-control
+52369d034dadc0083bc75aca2ea4328fe6732792	refs/heads/meta/project-control-artifacts
+50d388d978cdf281154afe46add597196e29a1ca	refs/heads/release/bootstrap-v2.0.0

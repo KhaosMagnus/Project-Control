@@ -1,0 +1,4 @@
+PASS 19 source paths and regular modes; 10 identical D2 source blobs; 8 bounded changes plus README
+PASS protocol conventions and §§1–16 exact; §17 rules retained; template, checker and transfer tests byte-identical
+PASS builder changes only identity literals; target archive marker consistent; guide/migration/versioning links resolve
+PASS frozen v1.0 package metadata/protocol and R5 design pinned by verified immutable commit and blob

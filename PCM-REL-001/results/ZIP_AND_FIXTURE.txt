@@ -1,0 +1,4 @@
+PASS archive | 15/15 source-to-member bytes, 16/16 ZIP members, fixed headers, CRC, manifest, sidecar
+PASS transfer intake | empty local bare repository, missing ACK blocks fixture, recorded direct ACK faab94dc2f649ec517e72ee890a5daee9b3792d0
+PASS fresh clone recovery | governance 9ef219b328e0826af6c8603f79b653f7a4d65cdf; custody cb20fbae2741cc0dcedd83f5ac11d3040f57afa0; stale create rejected; protocol, records and REPORT artifact verified
+LIMIT synthetic Git-local fixture. No adopter, provider identity, automatic routing or production concurrency tested.

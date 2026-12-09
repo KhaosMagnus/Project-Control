@@ -1,0 +1,99 @@
+--- 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb:README.md
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:README.md
+@@ -1 +1 @@
+-# Project Control
++# Project Control Bootstrap v2.0.0
+@@ -3 +3 @@
+-This repository is reserved for the development of the portable Project Control standard.
++A portable package for initializing project governance with explicit authority, immutable evidence, and traceable transfers. This branch prepares the versioned candidate for independent QA and a subsequent Owner integration decision.
+@@ -5,3 +5 @@
+-Status: PROVISIONAL — INFRASTRUCTURE GENESIS ONLY.
+-No protocol, bootstrap package, adapter, or release is adopted or published by this commit.
+-This repository does not govern any other project by implication.
++Start with the [bootstrap guide](bootstrap/successor/START_HERE.md) and [package metadata](bootstrap/successor/PACKAGE_METADATA.md). The distribution commit carries the ZIP and SHA-256 sidecar in `bootstrap/dist/successor/`. [Versioning and historical references](bootstrap/successor/VERSIONING_POLICY.md) identify the frozen predecessor and the design references.
+@@ -9 +7 @@
+-Local documentary governance is maintained separately in the `meta/project-control` branch.
++Adoption requires an explicit decision and pin in each adopting project. Local documentary governance for this repository lives on `meta/project-control`.
+--- 3c57bde293d4805cd296484a8854541ec49ba477:bootstrap/successor/CHANGELOG.md
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:bootstrap/successor/CHANGELOG.md
+@@ -1 +1,3 @@
+-# Candidate changes
++# Bootstrap v2.0.0 — candidate changes
++
++The target version identifies the candidate prepared from the accepted D2 MVP under PCM-003-AUTHREQ-003. The unified transfer contract differs from the frozen v1.0 contract. The [migration guide](MIGRATION.md) describes manual coexistence and cutover.
+@@ -6 +8 @@
+-- Implements the R5 packaging mechanics for the candidate inventory. The 14 R5 §9 document paths are joined by the bundled structural transfer checker at `transfer/validate_transfer.py`.
++- Implements the [R5 packaging mechanics](https://github.com/KhaosMagnus/Project-Control/blob/0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e/planning/vnext/PCM-P1-VNEXT-DES-005_R5_FOCUSED_CLOSURE_CORRECTIVE_SPEC_DRAFT_2026-12-02.md) for the candidate inventory. The 14 R5 §9 document paths are joined by the bundled structural transfer checker at `transfer/validate_transfer.py`.
+--- 3c57bde293d4805cd296484a8854541ec49ba477:bootstrap/successor/MIGRATION.md
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:bootstrap/successor/MIGRATION.md
+@@ -1 +1 @@
+-# Migration and coexistence
++# Bootstrap v2.0.0 migration and coexistence
+@@ -3 +3 @@
+-For a fresh project, follow `START_HERE.md`. For an existing project, inventory its actual control head, adopted protocol pin, open requests and instances, pending effects, frozen artifacts and current evidence routes. Keep the old records at their original revisions.
++For a fresh project, follow `START_HERE.md`. For source provenance and the frozen v1.0 pin, see the [versioning policy](VERSIONING_POLICY.md). For an existing project, inventory its actual control head, adopted protocol pin, open requests and instances, pending effects, frozen artifacts and current evidence routes. Keep the old records at their original revisions.
+--- 3c57bde293d4805cd296484a8854541ec49ba477:bootstrap/successor/PACKAGE_METADATA.md
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:bootstrap/successor/PACKAGE_METADATA.md
+@@ -3 +3 @@
+-Package **Project Control Bootstrap**. Distribution marker **dev-candidate**. Status **development candidate for independent QA**.
++Package **Project Control Bootstrap v2.0.0**. Status **versioned candidate for independent QA and a subsequent Owner integration decision**.
+@@ -7 +7 @@
+-All members are rooted at `PROJECT_CONTROL_BOOTSTRAP-dev-candidate/`, ordered by relative POSIX name and stored uncompressed. Entries use Unix regular-file mode 0644 and the fixed ZIP timestamp 1980-01-01 00:00:00. There are no directory entries, comments or extra fields. The internal manifest lists the SHA-256 of each payload member. The outer sidecar gives the digest of the completed ZIP. Verify publisher provenance separately. Source commit, protocol, manifest and ZIP digests are fixed in external build evidence.
++All members are rooted at `PROJECT_CONTROL_BOOTSTRAP-v2.0.0/`, ordered by relative POSIX name and stored uncompressed. Entries use Unix regular-file mode 0644 and the fixed ZIP timestamp 1980-01-01 00:00:00. There are no directory entries, comments or extra fields. The internal manifest lists the SHA-256 of each payload member. The outer sidecar gives the digest of the completed ZIP. Verify publisher provenance separately. Source commit, protocol, manifest and ZIP digests are fixed in external build evidence.
+@@ -11 +11 @@
+-This package preserves v1.0 separately and has no assigned release version. Using the candidate on a project requires that project's explicit decision, authority and recorded exact pin.
++The [versioning policy](VERSIONING_POLICY.md) records the immutable references for the frozen v1.0 predecessor and design basis. The assigned version identifies the candidate under review. Using the candidate on a project requires that project's explicit decision, authority and recorded exact pin.
+--- 3c57bde293d4805cd296484a8854541ec49ba477:bootstrap/successor/START_HERE.md
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:bootstrap/successor/START_HERE.md
+@@ -1 +1 @@
+-# Project Control Bootstrap — start here
++# Project Control Bootstrap v2.0.0 — start here
+@@ -3 +3 @@
+-This development candidate supports authorized governance initialization. Possession of the ZIP grants no authority to modify a project. Obtain or verify the receiving project's Owner-authorized bootstrap scope before writes. Do not run product implementation, validation, integration or release as a side effect.
++This versioned candidate supports authorized governance initialization and is prepared for independent QA. Possession of the ZIP grants no authority to modify a project. Obtain or verify the receiving project's Owner-authorized bootstrap scope before writes. Do not run product implementation, validation, integration or release as a side effect.
+@@ -9 +9 @@
+-Verify the ZIP against its separately supplied SHA-256, inspect archive paths, extract into an isolated directory and verify `MANIFEST.sha256` from the package root (for example `sha256sum -c MANIFEST.sha256`). All payload files except the manifest itself must be listed, with no extras. The manifest detects byte changes; it is not proof of publisher authenticity. Establish the trusted source separately. Read `PACKAGE_METADATA.md`.
++Verify the ZIP against its separately supplied SHA-256, inspect archive paths, extract into an isolated directory and verify `MANIFEST.sha256` from the package root (for example `sha256sum -c MANIFEST.sha256`). All payload files except the manifest itself must be listed, with no extras. The manifest detects byte changes; it is not proof of publisher authenticity. Establish the trusted source separately. Read `PACKAGE_METADATA.md` for the `PROJECT_CONTROL_BOOTSTRAP-v2.0.0` archive root and profile.
+--- 3c57bde293d4805cd296484a8854541ec49ba477:bootstrap/successor/VERSIONING_POLICY.md
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:bootstrap/successor/VERSIONING_POLICY.md
+@@ -3 +3 @@
+-The candidate identity is the immutable Project Control source commit, with the protocol file digest and outer ZIP SHA-256. The ZIP filename uses a development marker. A later Owner decision must assign a release version and fix the associated source, distribution and evidence identities.
++The current target version is **2.0.0**. Identify this candidate by its immutable source commit, protocol file digest and outer ZIP SHA-256. Pin the distribution commit and evidence separately. Acceptance, integration and release remain subject to their separate gates.
+@@ -5 +5 @@
+-Preserve the frozen v1.0 package and earlier designs. Issue a new version or an explicitly superseding candidate when the protocol or payload changes. Record the predecessor, normative changes, compatibility, required migration review and effective date. An adopter records its own approval, pin and effective control revision.
++Preserve the frozen v1.0 package and earlier designs. Use the pinned [v1.0 package metadata](https://github.com/KhaosMagnus/Project-Control/blob/0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e/bootstrap/PROJECT_CONTROL_BOOTSTRAP-v1.0/PACKAGE_METADATA.md), [v1.0 protocol](https://github.com/KhaosMagnus/Project-Control/blob/0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e/bootstrap/PROJECT_CONTROL_BOOTSTRAP-v1.0/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL-v1.0.md) and [R5 design](https://github.com/KhaosMagnus/Project-Control/blob/0c7936bc0e4f5f7aa3fd41c7699acbec3ee1ba8e/planning/vnext/PCM-P1-VNEXT-DES-005_R5_FOCUSED_CLOSURE_CORRECTIVE_SPEC_DRAFT_2026-12-02.md) as historical references. Issue a new version or an explicitly superseding candidate when the protocol or payload changes. Record the predecessor, normative changes, compatibility, required migration review and effective date. An adopter records its own approval, pin and effective control revision.
+--- 3c57bde293d4805cd296484a8854541ec49ba477:bootstrap/successor/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:bootstrap/successor/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md
+@@ -2 +2 @@
+-artifact_id: GENERIC-PROJECT-CONTROL-PROTOCOL-successor-dev-candidate
++artifact_id: GENERIC-PROJECT-CONTROL-PROTOCOL-v2.0.0
+@@ -4 +4,2 @@
+-status: DEVELOPMENT_CANDIDATE_NOT_ADOPTED
++version: 2.0.0
++status: VERSIONED_CANDIDATE_PENDING_INDEPENDENT_QA_NOT_ADOPTED
+@@ -8 +9 @@
+-# Generic Project Control Protocol — successor development candidate
++# Generic Project Control Protocol v2.0.0 — candidate
+@@ -12 +13 @@
+-This is a **development candidate, not a frozen or adopted successor** intended for projects with changeable specifications, implementations, tests, approval gates and/or operational handoffs. Adoption into any project, including a replacement of an existing project protocol, requires that project's authorized governance decision. Publication of this document alone does not authorize implementation, integration, migration or a bootstrap action.
++This **versioned candidate is pending independent QA** and is intended for projects with changeable specifications, implementations, tests, approval gates and/or operational handoffs. Adoption into any project, including a replacement of an existing project protocol, requires that project's authorized governance decision. Publication of this document alone does not authorize implementation, integration, migration or a bootstrap action.
+@@ -258 +259 @@
+-The v1.0 predecessor is **FROZEN**. This candidate adds the unified transfer and artifact exchange to the inherited governance model. See `CHANGELOG.md` and `MIGRATION.md` for scope and compatibility. Accepting, versioning and releasing this successor requires a separate authorized decision. Do not edit historical bytes. Projects may define stricter local controls. A local exception that weakens an invariant is not a silent variant: require Owner/policy authority, explicit rationale/risk, affected rule, scope, duration, compensation and auditable immutable record, with independent QA/integration duties still bound by applicable authorization.
++The v1.0 predecessor is **FROZEN**. This candidate adds the unified transfer and artifact exchange to the inherited governance model. See the [changelog](../CHANGELOG.md) and [migration guide](../MIGRATION.md) for scope and compatibility. Separate authorized decisions govern acceptance, integration and release of the versioned candidate. Do not edit historical bytes. Projects may define stricter local controls. A local exception that weakens an invariant is not a silent variant: require Owner/policy authority, explicit rationale/risk, affected rule, scope, duration, compensation and auditable immutable record, with independent QA/integration duties still bound by applicable authorization.
+@@ -262 +263 @@
+-**Candidate disposition: development bootstrap submitted for independent review.**
++**Candidate disposition: Bootstrap v2.0.0 prepared for independent QA.**
+--- 3c57bde293d4805cd296484a8854541ec49ba477:tests/test_build_portable.py
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:tests/test_build_portable.py
+@@ -52,0 +53,3 @@
++        self.assertEqual(BUILD["ARCHIVE_ROOT"], "PROJECT_CONTROL_BOOTSTRAP-v2.0.0")
++        self.assertEqual(BUILD["ARCHIVE_NAME"], "PROJECT_CONTROL_BOOTSTRAP-v2.0.0.zip")
++        self.assertEqual(BUILD["SIDECAR_NAME"], "PROJECT_CONTROL_BOOTSTRAP-v2.0.0.zip.sha256")
+--- 3c57bde293d4805cd296484a8854541ec49ba477:tools/build_portable.py
++++ ff32d1bde7627885759cf907ede753dbbafcf00b:tools/build_portable.py
+@@ -1 +1 @@
+-"""Build an offline, byte-reproducible Project Control development candidate."""
++"""Build an offline, byte-reproducible Project Control Bootstrap v2.0.0 candidate."""
+@@ -17 +17 @@
+-ARCHIVE_ROOT = "PROJECT_CONTROL_BOOTSTRAP-dev-candidate"
++ARCHIVE_ROOT = "PROJECT_CONTROL_BOOTSTRAP-v2.0.0"

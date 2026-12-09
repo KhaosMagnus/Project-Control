@@ -1,0 +1,20 @@
+# PCM-REL-001 — prepare Bootstrap v2.0.0 candidate
+PROJECT: PROJECT_CONTROL_MASTER
+TRANSFER_ID: PCM-REL-001-T01
+KIND: ASSIGNMENT
+REPLY_TO: PCM-DEV-003-IQA-001-T03
+SOURCE: PCM-003 / CONTROL_COORDINATOR
+TARGET: PCM-DEV-001 / PORTABLE_DEVELOPER
+ASSIGNMENT: PCM-REL-001
+AUTHORITY: PCM-003-AUTHREQ-003 A ACCEPT / B GRANTED / C HOLD @ 5541c5fb7958f6803c4a535a35a4c0470992c4cc, blob 77f25402fd65c2ff859ce9d2666a577887d63bc3; documentary/public evidence authority under AUTHREQ-001/002.
+MODE: BOUNDED RELEASE PREPARATION / NO INTEGRATION / NO RELEASE
+Verify live refs, grants, exact pins and branch genesis; record durable correlated ACK before material action. release/bootstrap-v2.0.0 created and read back at 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb. [Genesis receipt](../operations/PCM-REL-001_BRANCH_GENESIS_RECEIPT_2026-12-09.md). If unexpected drift STOP affected write and report.
+## Exact inputs
+Accepted D2 3c57bde293d4805cd296484a8854541ec49ba477, S2 4730706063f4cffbb9c155fd0cfc16c37102c992, ZIP blob d6188385ef810a823aaef5d4d6249d813eef75e2, SHA-256 906b7107d7c8827d6e400428373c896f97e1d618895c5120b408b3076fffebdb. Independent PASS report c54610873e3ef993b1d023149403d75c79ef727d blob aa3cd2a50856c5b9f9a77da7b623ae846b79deff. Exact 20-path/blob perimeter in [authorized proposal](../proposals/PCM-003-AUTHREQ-003_MVP_ACCEPTANCE_AND_RELEASE_PREPARATION_2026-12-09.md) @ 968c7473b352bac3dad8344974df8e03a86d9834, blob 07aa14d86bd4ce9f760595c5fa8fa274d535ea9f. Main genesis README blob 56fd6d6560434e067c126c152ab86298bd57d61f.
+## Deliverable
+1. Select 18 source/tool/test paths from D2 exactly; add to release branch based on main, not wholesale dev or its 34 unrelated paths. Adjust only necessary version/status references in permitted protocol, guide, metadata, changelog, migration, versioning, builder/test files and README. Maintain normative semantics, transfer schema and 15 payload paths. Status versioned candidate prepared for independent QA/Owner integration, NOT published stable release or adopter activation. README truthful for candidate. Refer to historical v1.0/R5 by immutable accessible pins rather than absent local paths; do not import history. Unexpected dependency/material behavior change STOP and report.
+2. Build source RS (parent main genesis), exact selected source plus bounded edits. Two clean worktrees at RS, fresh external destinations. Archive root/name PROJECT_CONTROL_BOOTSTRAP-v2.0.0 and corresponding sidecar. Verify ZIP repeatability, 15/15 input equivalence, 16 members, profile/CRC/manifests and sidecars. RD sole parent RS, adds only versioned ZIP and sidecar under bootstrap/dist/successor/. Final tree 21 paths (18 selected source/tool/test, README, ZIP pair), no dev-candidate files, ENF code/tests, designs or unrelated material. Document renames, full inventory and changed blobs.
+3. Run all tests present (expected 34: 19 transfer + 15 builder, 23 historic ENF excluded). Check version markers, semantic equivalence against D2, clean projected checkout without unrelated files, guide/migration/versioning/historical references, local Git bootstrap/transfer recovery where affected. Report actual tests and limitations; no claim of 57 in release tree or real adoption/automatic authority proof.
+4. Publish only RS/RD on release/bootstrap-v2.0.0 via non-forced expected-head update from 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb; pre/post refs, parents, trees, modes, blobs and binary ZIP/sidecar readback. Preserve main/dev/meta/historical objects. No blind retry on UNKNOWN.
+## Return and limits
+Add-only public-cleared evidence under meta/project-control-artifacts/PCM-REL-001/**, manifest/provenance/readback. Preserve full ACK and REPORT. REPORT reply_to PCM-REL-001-T01, exact RS/RD/trees/ZIP, full inventory, differences vs D2, builds/tests and limitations. PCM-PQA-001 will independently revalidate exact versioned candidate after receipt. No acceptance of RD, PR, merge, tag, release, main write, other branch creation, permissions/ruleset change or external adopter writes. Reviewer eligibility separate. Do not reopen deferred R5/R8/IMP-07/ENF.

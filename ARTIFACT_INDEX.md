@@ -277,3 +277,10 @@ D2 3c57bde293d4805cd296484a8854541ec49ba477; S2 4730706063f4cffbb9c155fd0cfc16c3
 ## PCM-DEV-003-IQA-001 PASS / PCM-003-AUTHREQ-003 — 2026-12-09
 
 QA report c54610873e3ef993b1d023149403d75c79ef727d blob aa3cd2a50856c5b9f9a77da7b623ae846b79deff; full envelope 83c1742e382f6d2035818d7e59685e3c47a885f4 blob 563c303aebb8513f69a16f4b44b8cff37243faf4. ACK exact pin in receipt. Proposal fixes 20-path D2 perimeter. [Receipt](operations/PCM-DEV-003-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](proposals/PCM-003-AUTHREQ-003_MVP_ACCEPTANCE_AND_RELEASE_PREPARATION_2026-12-09.md).
+
+
+---
+
+## PCM-REL-001 — 2026-12-09
+
+release/bootstrap-v2.0.0 created from exact main 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb, readback verified, no product content yet. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-REL-001 REGISTERED_AWAITING_DISPATCH under AUTHREQ-003; version preparation only. D2 Owner accepted; RS/RD and independent QA pending. Main unchanged, integration/release NOT_AUTHORIZED. [Genesis receipt](operations/PCM-REL-001_BRANCH_GENESIS_RECEIPT_2026-12-09.md); [assignment](handoffs/PCM-REL-001_PCM-DEV-001_BOOTSTRAP_V2_PREPARATION_2026-12-09.md).

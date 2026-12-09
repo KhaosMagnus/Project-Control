@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-DEV-003-IQA-001-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-DEV-003-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-DEV-003-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-001 GRANTED, puntos 5–7 @ e3c2b7dd26c1ce4959952a52770b6432c9513a84 blob 16262e86a1c99a2570b1db3807d18270ca7e2519; PCM-003-AUTHREQ-002 GRANTED @ d33be86656b4dc61cf008734d803833238be87f7 blob 24db19c8240ffc35a4573e765dc045a1f0e6d4ec",
+  "control_revision": "79b808a43efc706fd1294f10e5de29110e584bb0",
+  "subject": "PASS técnico del MVP en D2 3c57bde293d4805cd296484a8854541ec49ba477; S2 4730706063f4cffbb9c155fd0cfc16c37102c992. PQA-01 CLOSED y PQA-02 CLOSED. 19/19 pruebas focalizadas, 57/57 en la suite total y dos builds idénticos al ZIP de D2. Replay histórico verificado por campos de la captura del receptor.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/c54610873e3ef993b1d023149403d75c79ef727d/PCM-DEV-003-IQA-001/results/REPORT.md",
+      "revision": "c54610873e3ef993b1d023149403d75c79ef727d",
+      "sha256": "1033e438a881d8631f5f02a474b42385b5896592e76594af10c46a915936f1fe",
+      "bytes": 8784,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/c54610873e3ef993b1d023149403d75c79ef727d/PCM-DEV-003-IQA-001/results/MANIFEST.sha256",
+      "revision": "c54610873e3ef993b1d023149403d75c79ef727d",
+      "sha256": "17966feb80dec71bdc469fa9e2b059af1e299ab4c5d0ddb8c267bb1f8fccb97d",
+      "bytes": 727,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra el cierre y el PASS exacto. Presenta al Owner el candidato, inventario y versión para decisión de aceptación. Acredita revisor GitHub elegible y fija perímetro, destino, método y revalidación de la identidad resultante antes de solicitar autorización de integración."
+}

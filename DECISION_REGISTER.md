@@ -160,3 +160,10 @@ Owner A ACCEPT exact D2 3c57bde293d4805cd296484a8854541ec49ba477; B GRANTED targ
 ## PCM-REL-001-IQA-001 PASS / PCM-003-AUTHREQ-004 — 2026-12-09
 
 Coordinator accepts technical disposition PASS, not Owner acceptance. Proposed exact RD acceptance and preservation of reviewed bytes; external status record accompanies distribution. Squash proposed for future integration, not authorized. R-MAIN unchanged. [Receipt](operations/PCM-REL-001-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](proposals/PCM-003-AUTHREQ-004_VERSIONED_CANDIDATE_ACCEPTANCE_2026-12-09.md).
+
+
+---
+
+## PCM-003-BOOTSTRAP-DIRECTION-003 / AUTHREQ-005 — 2026-12-12
+
+Owner confirms D01–D08, one modular self-contained transport-neutral product, main finished product only, useful validated operational tools allowed, development-only tests/build tools and nested ZIP excluded. Coordinator selects A INITIALIZE / B ADOPT / C MIGRATE (shared protocol), unresolved route safe diagnosis only. RD 50d388d978cdf281154afe46add597196e29a1ca historical technical PASS preserved but DESIGN_REVISE / OWNER_ACCEPTANCE_WITHHELD; AUTHREQ-004 HOLD pending corrected candidate; D2 prior acceptance preserved. AUTHREQ-005 proposed bounded correction, not granted; no product work ordered yet. Main unchanged, AUTHREQ-003 C HOLD permissions/protections and integration/release not authorized. [Direction](decisions/PCM-003-BOOTSTRAP-DIRECTION-003_OWNER_ARCHITECTURE_CLARIFICATION_2026-12-12.md); [proposal](proposals/PCM-003-AUTHREQ-005_BOOTSTRAP_PRODUCT_BOUNDARY_AND_ENTRY_ROUTES_2026-12-12.md).

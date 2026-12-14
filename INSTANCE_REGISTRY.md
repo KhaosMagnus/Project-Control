@@ -149,3 +149,10 @@ Versioned RD 50d388d978cdf281154afe46add597196e29a1ca, RS ff32d1bde7627885759cf9
 ## PCM-REL-001-IQA-001 PASS / PCM-003-AUTHREQ-004 — 2026-12-09
 
 PCM-PQA-001 / PCM-REL-001-IQA-001 REPORT_RECEIVED / INTEGRITY_VERIFIED / TECHNICAL_PASS / DELIVERY_COMPLETE. Functional independence declared, physical actor NOT_VERIFIED. PCM-DEV-001 delivery complete. No new instance. [Receipt](operations/PCM-REL-001-IQA-001_PASS_RECEIPT_2026-12-09.md); [proposal](proposals/PCM-003-AUTHREQ-004_VERSIONED_CANDIDATE_ACCEPTANCE_2026-12-09.md).
+
+
+---
+
+## PCM-003-AUTHREQ-005 GRANTED / PCM-REL-002 — 2026-12-13
+
+Owner GRANTED exact proposal @ d178b2a20ea2f5b2bd57da862164f8087dc94e2a, blob 15bd813d327e470ee81f21ed0c6a44555ff114c8. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-REL-002 REGISTERED_AWAITING_DISPATCH. Correct existing release candidate 50d388d978cdf281154afe46add597196e29a1ca to 17-file transport-neutral modular product, A INITIALIZE/B ADOPT/C MIGRATE; focused tests outside product, existing roles, no new branches. Prior RD technical PASS preserved, DESIGN_REVISE / acceptance withheld, AUTHREQ-004 HOLD; D2 prior acceptance preserved. Next: canonical dispatch and durable ACK, bounded successor, independent QA, Owner file audit. Main unchanged, AUTHREQ-003 C HOLD; PR/integration/release/permissions not authorized. [Grant](decisions/PCM-003-AUTHREQ-005_OWNER_GRANT_2026-12-13.md); [assignment](handoffs/PCM-REL-002_PCM-DEV-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_2026-12-13.md).

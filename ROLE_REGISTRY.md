@@ -130,3 +130,10 @@ Successor 32b3ea0d2752c34b06df84f384b7028d0294b2e6, tree 71e68141eee1077514a43fd
 ## PCM-REL-002-IQA-001 REVISE / AUTHREQ-006 — 2026-12-13
 
 Exact successor 32b3ea0d2752c34b06df84f384b7028d0294b2e6: REVISE accepted as independent disposition, F01/F02 OPEN, NOT_ACCEPTED. 12/12 QA evidence hashes verified, full REPORT 32f024f18954a1f37e8f0cfce9ff1dd08958d716, QA af7070930f232f0a455296ea065f99bf8fd1b62b; perimeter/transport/invariants/19 regressions/local Git PASS preserved. PCM-PQA-001 delivery received; no new assignment. F01 guide/return mismatch for no adoption, limited use, same-pin recovery; F02 manual classification incomplete. Coordinator AC matrix omission acknowledged, canonical mapping pinned in proposal. AUTHREQ-006 PROPOSED (not granted), three-path correction only: START_HERE, BOOTSTRAP_RETURN, MANIFEST, same tree inventory, new exact successor on existing release branch. No product writes ordered. Main/dev unchanged, AUTHREQ-003 C HOLD; Owner audit/acceptance after focused re-QA. [Receipt](operations/PCM-REL-002-IQA-001_REVISE_RECEIPT_2026-12-13.md); [proposal](proposals/PCM-003-AUTHREQ-006_FOCUSED_RETURN_AND_MANUAL_CLASSIFICATION_2026-12-13.md).
+
+
+---
+
+## PCM-003-AUTHREQ-006 GRANTED / PCM-REL-003 — 2026-12-13
+
+Owner GRANTED exact proposal @ fb7f16179b0b47e6c959f48f3e15cfb70e5f87b2, blob cf24ffafb24c07b3174be659482bb8006969f10e. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-REL-003 REGISTERED_AWAITING_DISPATCH. F01/F02 only, exact successor from 32b3ea0d2752c34b06df84f384b7028d0294b2e6, 3 modified paths (guide/return/manifest), 14 identical, 17 final; no dev writes. Prior QA REVISE and positives retained, successor NOT_ACCEPTED. Next canonical dispatch, durable ACK, bounded correction, focused independent re-QA, Owner file audit/acceptance. AUTHREQ-003 C HOLD; main/dev unchanged; no PR/integration/release/permissions/adopter changes. [Grant](decisions/PCM-003-AUTHREQ-006_OWNER_GRANT_2026-12-13.md); [assignment](handoffs/PCM-REL-003_PCM-DEV-001_FOCUSED_F01_F02_REMEDIATION_2026-12-13.md).

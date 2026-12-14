@@ -116,3 +116,10 @@ Existing developer and independent QA roles complete assigned work. Owner exact 
 ## PCM-003-AUTHREQ-005 GRANTED / PCM-REL-002 — 2026-12-13
 
 Owner GRANTED exact proposal @ d178b2a20ea2f5b2bd57da862164f8087dc94e2a, blob 15bd813d327e470ee81f21ed0c6a44555ff114c8. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-REL-002 REGISTERED_AWAITING_DISPATCH. Correct existing release candidate 50d388d978cdf281154afe46add597196e29a1ca to 17-file transport-neutral modular product, A INITIALIZE/B ADOPT/C MIGRATE; focused tests outside product, existing roles, no new branches. Prior RD technical PASS preserved, DESIGN_REVISE / acceptance withheld, AUTHREQ-004 HOLD; D2 prior acceptance preserved. Next: canonical dispatch and durable ACK, bounded successor, independent QA, Owner file audit. Main unchanged, AUTHREQ-003 C HOLD; PR/integration/release/permissions not authorized. [Grant](decisions/PCM-003-AUTHREQ-005_OWNER_GRANT_2026-12-13.md); [assignment](handoffs/PCM-REL-002_PCM-DEV-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_2026-12-13.md).
+
+
+---
+
+## PCM-REL-002 return / PCM-REL-002-IQA-001 — 2026-12-13
+
+Successor 32b3ea0d2752c34b06df84f384b7028d0294b2e6, tree 71e68141eee1077514a43fd9ab9ee231dce59cb3: REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_INDEPENDENT_QA. 17/17 paths, 15/15 product hashes, 10/10 evidence hashes, 9 unchanged blobs; author 19/19 transfer, 19/19 synthetic scenarios, 3/3 local Git checks and three delivery forms reported. No optional dev commit. PCM-DEV-001 delivery received; PCM-PQA-001 / PCM-REL-002-IQA-001 REGISTERED_AWAITING_DISPATCH, focused QA, read-only product/control, local tests and add-only public evidence. Successor NOT_ACCEPTED; prior RD historical PASS/DESIGN_REVISE, D2 historical acceptance preserved. Owner file audit after QA. Main unchanged; AUTHREQ-003 C HOLD; no PR/integration/release/permission changes. [Receipt](operations/PCM-REL-002_RETURN_RECEIPT_2026-12-13.md); [assignment](handoffs/PCM-REL-002-IQA-001_PCM-PQA-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_QA_2026-12-13.md).

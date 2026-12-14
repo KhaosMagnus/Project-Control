@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-REL-002-IQA-001-T01",
+  "kind": "ASSIGNMENT",
+  "reply_to": "PCM-REL-002-T03",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "assignment_id": "PCM-REL-002-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-005 GRANTED @ 5e805f4e6a829d7a73d3409a92979cc656d578be, blob 31940cbd0323cbcbae2a25fd859f3485b80dafac; AUTHREQ-001/002; AUTHREQ-003 C HOLD",
+  "control_revision": "ea7f487ada93cdc53f83e960b21e5683934170b6",
+  "subject": "QA independiente del sucesor 32b3ea0d2752c34b06df84f384b7028d0294b2e6: perímetro de 17 archivos, D01–D08, rutas A/B/C, independencia del transporte, invariantes y regresión de transferencias. Evaluar adecuación al uso, no solo fixtures.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/ea7f487ada93cdc53f83e960b21e5683934170b6/handoffs/PCM-REL-002-IQA-001_PCM-PQA-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_QA_2026-12-13.md",
+      "revision": "ea7f487ada93cdc53f83e960b21e5683934170b6",
+      "sha256": "d8392009cf10c7e05f5b2085c228bd73b3903abe1810a398e583e8f2f9bd6997",
+      "bytes": 6556,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "Verificar encargo, autoridad, candidato y refs; registrar ACK durable; ejecutar QA focalizada y depositar evidencia reproducible y REPORT íntegro bajo PCM-REL-002-IQA-001/. Retornar a PCM-003. Solo lectura de producto y gobierno, sin integración, release, permisos ni cambios de ramas de producto."
+}

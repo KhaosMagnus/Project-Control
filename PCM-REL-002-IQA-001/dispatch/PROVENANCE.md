@@ -1,0 +1,1 @@
+PCM-003 / CONTROL_COORDINATOR. PUBLIC_CLEARED. Canonical outgoing QA assignment from verified control ea7f487ada93cdc53f83e960b21e5683934170b6 under AUTHREQ-005 and AUTHREQ-001/002. Deposit does not prove receipt or execution.

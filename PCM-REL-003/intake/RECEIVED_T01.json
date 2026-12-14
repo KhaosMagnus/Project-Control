@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-REL-003-T01",
+  "kind": "ASSIGNMENT",
+  "reply_to": "PCM-REL-002-IQA-001-T03",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "assignment_id": "PCM-REL-003",
+  "authority_ref": "PCM-003-AUTHREQ-006 GRANTED @ 224729298d6838a6a428e482b790a6b0474e4399, blob fd7727f26457fbc26601c11db4f4a1bf0c919a32; AUTHREQ-001/002; AUTHREQ-003 C HOLD",
+  "control_revision": "224729298d6838a6a428e482b790a6b0474e4399",
+  "subject": "Cerrar exclusivamente F01/F02 sobre 32b3ea0d2752c34b06df84f384b7028d0294b2e6: START_HERE, BOOTSTRAP_RETURN y MANIFEST; 14 blobs idénticos, 17 archivos finales. Sin rediseño.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/224729298d6838a6a428e482b790a6b0474e4399/handoffs/PCM-REL-003_PCM-DEV-001_FOCUSED_F01_F02_REMEDIATION_2026-12-13.md",
+      "revision": "224729298d6838a6a428e482b790a6b0474e4399",
+      "sha256": "fda792ae133cccdb68bb17e8ef5c81d61d974189fa54ec9952a5b7c2aed4e6a6",
+      "bytes": 5341,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "Verificar alcance, autoridad y refs, registrar ACK durable y ejecutar corrección y pruebas focalizadas. Publicar sucesor no forzado en release/bootstrap-v2.0.0; depositar evidencia y REPORT íntegro bajo PCM-REL-003/ y retornar a PCM-003. Sin main, dev, ramas nuevas, PR, integración, release ni permisos."
+}

@@ -1,0 +1,21 @@
+{
+  "transfer_id": "PCM-REL-003-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-REL-003-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-003",
+  "authority_ref": "PCM-003-AUTHREQ-006 GRANTED @ 224729298d6838a6a428e482b790a6b0474e4399, blob fd7727f26457fbc26601c11db4f4a1bf0c919a32; AUTHREQ-001/002; AUTHREQ-003 C HOLD",
+  "control_revision": "224729298d6838a6a428e482b790a6b0474e4399",
+  "subject": "Encargo, grant, alcance F01/F02, QA previa y refs verificados. Base 32b3ea0d2752c34b06df84f384b7028d0294b2e6.",
+  "artifacts": [],
+  "next_action": "PCM-DEV-001 corrige las tres rutas autorizadas y devuelve el sucesor exacto para re-QA focalizada."
+}

@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-REL-002-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-REL-002-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-002",
+  "authority_ref": "PCM-003-AUTHREQ-005 GRANTED @ 5e805f4e6a829d7a73d3409a92979cc656d578be, blob 31940cbd0323cbcbae2a25fd859f3485b80dafac; AUTHREQ-003 C HOLD",
+  "control_revision": "5e805f4e6a829d7a73d3409a92979cc656d578be",
+  "subject": "Sucesor 32b3ea0d2752c34b06df84f384b7028d0294b2e6, árbol 71e68141eee1077514a43fd9ab9ee231dce59cb3, único padre RD 50d388d978cdf281154afe46add597196e29a1ca. Producto autocontenido de 17 rutas, D01–D08 y rutas A INITIALIZE, B ADOPT y C MIGRATE. 19/19 regresiones de transferencia, 19/19 escenarios sintéticos y 3/3 verificaciones Git locales. Las tres vías de entrega coinciden por archivo.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/b1937dcba349f5996fef2db35a5240976c2a03c1/PCM-REL-002/results/REPORT.md",
+      "revision": "b1937dcba349f5996fef2db35a5240976c2a03c1",
+      "sha256": "cc3d5f4f00c498a2417349d4cb9b0dcd50d7cc8b71a799318e00076efbd8de66",
+      "bytes": 6084,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/b1937dcba349f5996fef2db35a5240976c2a03c1/PCM-REL-002/results/MANIFEST.sha256",
+      "revision": "b1937dcba349f5996fef2db35a5240976c2a03c1",
+      "sha256": "1fc005d6154a7ccb2691954b18ad72f77965c5770d96c9b13bc31f464de04ecf",
+      "bytes": 824,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra el retorno y encarga QA independiente a PCM-PQA-001 sobre el sucesor exacto. Después procede la auditoría del Owner y su decisión de aceptación."
+}

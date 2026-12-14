@@ -288,3 +288,10 @@ Owner GRANTED exact proposal @ d178b2a20ea2f5b2bd57da862164f8087dc94e2a, blob 15
 ## PCM-REL-002 return / PCM-REL-002-IQA-001 — 2026-12-13
 
 Successor 32b3ea0d2752c34b06df84f384b7028d0294b2e6, tree 71e68141eee1077514a43fd9ab9ee231dce59cb3: REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_INDEPENDENT_QA. 17/17 paths, 15/15 product hashes, 10/10 evidence hashes, 9 unchanged blobs; author 19/19 transfer, 19/19 synthetic scenarios, 3/3 local Git checks and three delivery forms reported. No optional dev commit. PCM-DEV-001 delivery received; PCM-PQA-001 / PCM-REL-002-IQA-001 REGISTERED_AWAITING_DISPATCH, focused QA, read-only product/control, local tests and add-only public evidence. Successor NOT_ACCEPTED; prior RD historical PASS/DESIGN_REVISE, D2 historical acceptance preserved. Owner file audit after QA. Main unchanged; AUTHREQ-003 C HOLD; no PR/integration/release/permission changes. [Receipt](operations/PCM-REL-002_RETURN_RECEIPT_2026-12-13.md); [assignment](handoffs/PCM-REL-002-IQA-001_PCM-PQA-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_QA_2026-12-13.md).
+
+
+---
+
+## PCM-REL-002-IQA-001 REVISE / AUTHREQ-006 — 2026-12-13
+
+Exact successor 32b3ea0d2752c34b06df84f384b7028d0294b2e6: REVISE accepted as independent disposition, F01/F02 OPEN, NOT_ACCEPTED. 12/12 QA evidence hashes verified, full REPORT 32f024f18954a1f37e8f0cfce9ff1dd08958d716, QA af7070930f232f0a455296ea065f99bf8fd1b62b; perimeter/transport/invariants/19 regressions/local Git PASS preserved. PCM-PQA-001 delivery received; no new assignment. F01 guide/return mismatch for no adoption, limited use, same-pin recovery; F02 manual classification incomplete. Coordinator AC matrix omission acknowledged, canonical mapping pinned in proposal. AUTHREQ-006 PROPOSED (not granted), three-path correction only: START_HERE, BOOTSTRAP_RETURN, MANIFEST, same tree inventory, new exact successor on existing release branch. No product writes ordered. Main/dev unchanged, AUTHREQ-003 C HOLD; Owner audit/acceptance after focused re-QA. [Receipt](operations/PCM-REL-002-IQA-001_REVISE_RECEIPT_2026-12-13.md); [proposal](proposals/PCM-003-AUTHREQ-006_FOCUSED_RETURN_AND_MANUAL_CLASSIFICATION_2026-12-13.md).

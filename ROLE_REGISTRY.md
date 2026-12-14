@@ -137,3 +137,10 @@ Exact successor 32b3ea0d2752c34b06df84f384b7028d0294b2e6: REVISE accepted as ind
 ## PCM-003-AUTHREQ-006 GRANTED / PCM-REL-003 — 2026-12-13
 
 Owner GRANTED exact proposal @ fb7f16179b0b47e6c959f48f3e15cfb70e5f87b2, blob cf24ffafb24c07b3174be659482bb8006969f10e. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-REL-003 REGISTERED_AWAITING_DISPATCH. F01/F02 only, exact successor from 32b3ea0d2752c34b06df84f384b7028d0294b2e6, 3 modified paths (guide/return/manifest), 14 identical, 17 final; no dev writes. Prior QA REVISE and positives retained, successor NOT_ACCEPTED. Next canonical dispatch, durable ACK, bounded correction, focused independent re-QA, Owner file audit/acceptance. AUTHREQ-003 C HOLD; main/dev unchanged; no PR/integration/release/permissions/adopter changes. [Grant](decisions/PCM-003-AUTHREQ-006_OWNER_GRANT_2026-12-13.md); [assignment](handoffs/PCM-REL-003_PCM-DEV-001_FOCUSED_F01_F02_REMEDIATION_2026-12-13.md).
+
+
+---
+
+## PCM-REL-003 return / PCM-REL-003-IQA-001 — 2026-12-14 UTC
+
+Successor 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, tree 8d178111845c062db7fc80412e86c55145db7af0, parent 32b3ea0d2752c34b06df84f384b7028d0294b2e6: REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_FOCUSED_RE_QA. 17/17 paths, 3 permitted modifications, 14 unchanged, 15/15 product hashes, 9/9 results and 3/3 intake hashes; author 12/12 outcomes, 7/7 classifications, 4/4 custody/tool and 19/19 transfer regressions reported. F01/F02 pending independent closure. PCM-DEV-001 delivery received; PCM-PQA-001 / PCM-REL-003-IQA-001 REGISTERED_AWAITING_DISPATCH; read-only product/control, local tests, add-only public evidence. Prior PASS preserved, successor NOT_ACCEPTED; Owner audit/acceptance after re-QA. Main/dev unchanged, AUTHREQ-003 C HOLD; no PR/integration/release/permission changes. [Receipt](operations/PCM-REL-003_RETURN_RECEIPT_2026-12-14.md); [assignment](handoffs/PCM-REL-003-IQA-001_PCM-PQA-001_FOCUSED_F01_F02_REQA_2026-12-14.md).

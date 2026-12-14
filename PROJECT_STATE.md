@@ -283,3 +283,10 @@ Owner GRANTED exact proposal @ fb7f16179b0b47e6c959f48f3e15cfb70e5f87b2, blob cf
 ## PCM-REL-003 return / PCM-REL-003-IQA-001 — 2026-12-14 UTC
 
 Successor 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, tree 8d178111845c062db7fc80412e86c55145db7af0, parent 32b3ea0d2752c34b06df84f384b7028d0294b2e6: REPORT_RECEIVED / INTEGRITY_PASS / READY_FOR_FOCUSED_RE_QA. 17/17 paths, 3 permitted modifications, 14 unchanged, 15/15 product hashes, 9/9 results and 3/3 intake hashes; author 12/12 outcomes, 7/7 classifications, 4/4 custody/tool and 19/19 transfer regressions reported. F01/F02 pending independent closure. PCM-DEV-001 delivery received; PCM-PQA-001 / PCM-REL-003-IQA-001 REGISTERED_AWAITING_DISPATCH; read-only product/control, local tests, add-only public evidence. Prior PASS preserved, successor NOT_ACCEPTED; Owner audit/acceptance after re-QA. Main/dev unchanged, AUTHREQ-003 C HOLD; no PR/integration/release/permission changes. [Receipt](operations/PCM-REL-003_RETURN_RECEIPT_2026-12-14.md); [assignment](handoffs/PCM-REL-003-IQA-001_PCM-PQA-001_FOCUSED_F01_F02_REQA_2026-12-14.md).
+
+
+---
+
+## PCM-REL-003-IQA-001 PASS / AUTHREQ-007 — 2026-12-14 UTC
+
+Exact successor 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, tree 8d178111845c062db7fc80412e86c55145db7af0: INDEPENDENT_TECHNICAL_PASS / F01 CLOSED / F02 CLOSED / OWNER_ACCEPTANCE_PENDING. 12/12 canonical AC, 10/10 QA evidence hashes verified, full REPORT 8b342833fef265497e03edc265e8def6dade33c2; QA 9d9a1c104aa39851945d982426f44126e8d63fd2. PQA-01/02 remain closed. PCM-PQA-001 report received, no new assignment or product work. AUTHREQ-007 PROPOSED for Owner direct file audit and exact candidate acceptance only. Earlier RD proposal held; historical QA/acceptance preserved. Main/dev unchanged, AUTHREQ-003 C HOLD; integration/release/permissions/adoption not authorized, reviewer eligibility NOT_ESTABLISHED. [Receipt](operations/PCM-REL-003-IQA-001_PASS_RECEIPT_2026-12-14.md); [proposal](proposals/PCM-003-AUTHREQ-007_OWNER_AUDIT_AND_EXACT_CANDIDATE_ACCEPTANCE_2026-12-14.md).

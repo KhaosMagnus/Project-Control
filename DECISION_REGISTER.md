@@ -188,3 +188,10 @@ Exact successor 32b3ea0d2752c34b06df84f384b7028d0294b2e6: REVISE accepted as ind
 ## PCM-003-AUTHREQ-006 GRANTED / PCM-REL-003 — 2026-12-13
 
 Owner GRANTED exact proposal @ fb7f16179b0b47e6c959f48f3e15cfb70e5f87b2, blob cf24ffafb24c07b3174be659482bb8006969f10e. PCM-DEV-001 / PORTABLE_DEVELOPER / PCM-REL-003 REGISTERED_AWAITING_DISPATCH. F01/F02 only, exact successor from 32b3ea0d2752c34b06df84f384b7028d0294b2e6, 3 modified paths (guide/return/manifest), 14 identical, 17 final; no dev writes. Prior QA REVISE and positives retained, successor NOT_ACCEPTED. Next canonical dispatch, durable ACK, bounded correction, focused independent re-QA, Owner file audit/acceptance. AUTHREQ-003 C HOLD; main/dev unchanged; no PR/integration/release/permissions/adopter changes. [Grant](decisions/PCM-003-AUTHREQ-006_OWNER_GRANT_2026-12-13.md); [assignment](handoffs/PCM-REL-003_PCM-DEV-001_FOCUSED_F01_F02_REMEDIATION_2026-12-13.md).
+
+
+---
+
+## PCM-REL-003-IQA-001 PASS / AUTHREQ-007 — 2026-12-14 UTC
+
+Exact successor 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, tree 8d178111845c062db7fc80412e86c55145db7af0: INDEPENDENT_TECHNICAL_PASS / F01 CLOSED / F02 CLOSED / OWNER_ACCEPTANCE_PENDING. 12/12 canonical AC, 10/10 QA evidence hashes verified, full REPORT 8b342833fef265497e03edc265e8def6dade33c2; QA 9d9a1c104aa39851945d982426f44126e8d63fd2. PQA-01/02 remain closed. PCM-PQA-001 report received, no new assignment or product work. AUTHREQ-007 PROPOSED for Owner direct file audit and exact candidate acceptance only. Earlier RD proposal held; historical QA/acceptance preserved. Main/dev unchanged, AUTHREQ-003 C HOLD; integration/release/permissions/adoption not authorized, reviewer eligibility NOT_ESTABLISHED. [Receipt](operations/PCM-REL-003-IQA-001_PASS_RECEIPT_2026-12-14.md); [proposal](proposals/PCM-003-AUTHREQ-007_OWNER_AUDIT_AND_EXACT_CANDIDATE_ACCEPTANCE_2026-12-14.md).

@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-REL-003-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-REL-003-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-003",
+  "authority_ref": "PCM-003-AUTHREQ-006 GRANTED @ 224729298d6838a6a428e482b790a6b0474e4399, blob fd7727f26457fbc26601c11db4f4a1bf0c919a32; AUTHREQ-001/002; AUTHREQ-003 C HOLD",
+  "control_revision": "224729298d6838a6a428e482b790a6b0474e4399",
+  "subject": "F01/F02 corregidos en 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, árbol 8d178111845c062db7fc80412e86c55145db7af0, único padre 32b3ea0d2752c34b06df84f384b7028d0294b2e6. 17 archivos, 3 rutas modificadas y 14 blobs idénticos. 12/12 escenarios de retorno, 7/7 clasificaciones, 4/4 casos de custodia y herramientas y 19/19 regresiones de transferencia.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/309ec2361f7ba7015003d461d6c87570a2c2fed7/PCM-REL-003/results/REPORT.md",
+      "revision": "309ec2361f7ba7015003d461d6c87570a2c2fed7",
+      "sha256": "87cb626f2ae9d4d0259c6eccf3a6fb1d57c1d4f26a8eb9ea0f7f1bdf0c738782",
+      "bytes": 6080,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/309ec2361f7ba7015003d461d6c87570a2c2fed7/PCM-REL-003/results/MANIFEST.sha256",
+      "revision": "309ec2361f7ba7015003d461d6c87570a2c2fed7",
+      "sha256": "41ad7823ca4322eab6285dac67ddd10f5032b4be7fcfb6df26da899434a95edb",
+      "bytes": 748,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra el retorno y encarga a PCM-PQA-001 la re-QA focalizada de F01/F02 sobre el sucesor exacto. Después corresponde la auditoría y la decisión de aceptación del Owner."
+}

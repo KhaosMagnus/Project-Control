@@ -1,0 +1,13 @@
+case	outcome	reference_pin	formal_pin	adoption_checkpoint	observed_head	publication_revision	scope_checkpoint	applicability_rationale
+A missing grant	BOOTSTRAP BLOCKED	candidate	N/A	N/A	NOT ESTABLISHED (verified absence)	N/A	N/A	Missing authority. No ref created.
+A missing ACK	BOOTSTRAP BLOCKED	candidate	N/A	N/A	NOT ESTABLISHED (verified absence)	N/A	N/A	Grant present. Missing ACK. No ref created.
+A initial adoption	PROJECT CONTROL BOOTSTRAP COMPLETE	old-pin	old-pin	86b55b7139156abd2ca38813c3088c0e5ac8e964	86b55b7139156abd2ca38813c3088c0e5ac8e964	86b55b7139156abd2ca38813c3088c0e5ac8e964	N/A	Actual authorized adoption checkpoint.
+A stale expectation	BOOTSTRAP BLOCKED	competing	old-pin	86b55b7139156abd2ca38813c3088c0e5ac8e964	86b55b7139156abd2ca38813c3088c0e5ac8e964	N/A	N/A	Git rejected distinct candidate with stale expected absence.
+B competent no adoption	NO ADOPTION	evaluated candidate	N/A	N/A	13ec4def77f9f0e6a07169ade5be0c0bcbf4a02f	N/A	N/A	Existing process and ref retained. Diagnostic record outside control.
+B undecided	PROPOSED	candidate	N/A	N/A	13ec4def77f9f0e6a07169ade5be0c0bcbf4a02f	N/A	N/A	No competent final disposition. No adoption claimed.
+B limited	LIMITED ADOPTION COMPLETE	reference-pin	N/A	N/A	8727d4694d78434c730178e30dfda82b1ff35c65	8727d4694d78434c730178e30dfda82b1ff35c65	8727d4694d78434c730178e30dfda82b1ff35c65	No formal pin. Scoped record, exclusions and invariants preserved.
+B full	PROJECT CONTROL BOOTSTRAP COMPLETE	adopted-v1-pin	adopted-v1-pin	de79a8435a8421086c4c8842eb7cfee3ebaef0fb	de79a8435a8421086c4c8842eb7cfee3ebaef0fb	de79a8435a8421086c4c8842eb7cfee3ebaef0fb	N/A	Formal decision creates actual adoption checkpoint.
+C same pin recovery	RECOVERY COMPLETE	adopted-v1-pin	adopted-v1-pin	de79a8435a8421086c4c8842eb7cfee3ebaef0fb	8c46b85201aaf1503746718ff57539b3b006cbc1	N/A	N/A	Read-only. Distinct current head. UNKNOWN stays open.
+C dependent effect	BOOTSTRAP BLOCKED	adopted-v1-pin	adopted-v1-pin	de79a8435a8421086c4c8842eb7cfee3ebaef0fb	8c46b85201aaf1503746718ff57539b3b006cbc1	N/A	N/A	UNKNOWN blocks dependent effect. No ref movement.
+C same pin reconciliation	RECONCILIATION COMPLETE	adopted-v1-pin	adopted-v1-pin	de79a8435a8421086c4c8842eb7cfee3ebaef0fb	e1af45a25523f94863c2ffebca839aa6bc2143e8	e1af45a25523f94863c2ffebca839aa6bc2143e8	N/A	Authorized publication remains separate from original checkpoint.
+C changed pin migration	PROJECT CONTROL BOOTSTRAP COMPLETE	adopted-v2-pin	adopted-v2-pin	bfa65c2c515a538736946f5490a8f526d1e90361	bfa65c2c515a538736946f5490a8f526d1e90361	bfa65c2c515a538736946f5490a8f526d1e90361	N/A	New actual adoption checkpoint. Predecessor, active assignment and UNKNOWN intact.

@@ -1,0 +1,6 @@
+PASS exact parent and tree, 17/17 regular paths, 14 identical blobs, 3 changes, 15/15 manifest
+Manifest SHA-256 a152ba510eb3bda800ae9245c292142b317c1176438b247223e8d6d2057b21c1
+PASS documentary seven outcomes, return fields and 46 relative links/anchors
+PASS 12/12 synthetic outcome/field vectors with local Git observations
+PASS 7/7 structural parity cases and 4/4 custody/tool vectors
+PASS 19/19 historical transfer regressions using the candidate checker

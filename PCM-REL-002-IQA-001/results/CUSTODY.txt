@@ -1,0 +1,13 @@
+One exact parent RD. Tree, 17 files mode 100644, 7 edits, 1 addition, 5 removals, and 9 unchanged blobs verified.
+NEGATIVE rejected: missing
+NEGATIVE rejected: extra
+NEGATIVE rejected: traversal
+NEGATIVE rejected: duplicate
+NEGATIVE rejected: case collision
+NEGATIVE rejected: absolute
+NEGATIVE rejected: ambiguous separators
+17/17 exact per-file matches across base64 direct files at pin, GitHub native source snapshot and local independent folder from local Git archive; no .git in delivered folder.
+Internal manifest 15/15, exact lexical order. README and manifest independently matched to Git tree.
+41 Markdown relative link occurrences and all fragments resolve. 3 optional historical external occurrences.
+Protocol §§0–15 identical; original mandates in §16 identical with additions; §17 only guide link/route wording.
+Author evidence 10/10, full envelope and referenced bytes verified; run independently below.

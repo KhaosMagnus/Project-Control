@@ -1,0 +1,24 @@
+SYNTHETIC ORACLE | A valid existing grant reused | A | INIT_GOVERNANCE_ONLY
+SYNTHETIC ORACLE | A draft before authority | A | PROPOSE_ONLY
+SYNTHETIC ORACLE | A missing authority stops write | A | HOLD_AUTHORITY
+SYNTHETIC ORACLE | A assigned without ACK | A | HOLD_ACK
+SYNTHETIC ORACLE | A conflicting authority | A | HOLD_AUTHORITY
+SYNTHETIC ORACLE | B compare full limited and no adoption | B | PROPOSE_OPTIONS
+SYNTHETIC ORACLE | B full | B | ADOPT_FULL
+SYNTHETIC ORACLE | B limited explicit scope and compatibility | B | ADOPT_LIMITED
+SYNTHETIC ORACLE | B no adoption preserves process | B | RECORD_DECISION_KEEP_PROCESS
+SYNTHETIC ORACLE | B limited lacks exclusions | B | HOLD_SCOPE
+SYNTHETIC ORACLE | B limited weakens invariant | B | HOLD_SCOPE
+SYNTHETIC ORACLE | C different pins with continuity | C | MIGRATE_PRESERVE
+SYNTHETIC ORACLE | C same pin uses recovery | C | RECONCILE_KEEP_PIN
+SYNTHETIC ORACLE | C dependent UNKNOWN remains on hold | C | HOLD_DEPENDENT_EFFECT
+SYNTHETIC ORACLE | C independent mapping can be drafted with open effects | C | PROPOSE_ONLY
+SYNTHETIC ORACLE | unknown project | DISCOVERY | SAFE_READS_ONLY
+SYNTHETIC ORACLE | inaccessible store | DISCOVERY | SAFE_READS_ONLY
+SYNTHETIC ORACLE | ambiguous material decision | DISCOVERY | SAFE_READS_ONLY
+SYNTHETIC ORACLE | unavailable tool with equivalent check | A | INIT_GOVERNANCE_ONLY
+SYNTHETIC ORACLE | mandatory check lacks equivalent | A | HOLD_CHECK
+GIT A | ACK 8ee96060b7c8d161b1c8da4c56eff175c0307384 before initial f9a6528aa8c5d6b4d4db06a9929c63fcc8f622ca; stale expected f9a6528aa8c5d6b4d4db06a9929c63fcc8f622ca, distinct attempted e1407bc44b1c6afa39aad772202febeebad7f27a, winner 9cd811c76e1b998076f56c23eec6b7895e5c4e20; actual update-ref CAS rejected.
+GIT B | no adoption return at separate 33e18dcab554822072303973b338aadae9a8f9b7 keeps b3cf7e7295b9f345978f3de7c59b6b3244f97de7; full d800e926d1d258b1ab81117ff753d0790e092268 and limited 87e9315ad48ec8b5a0ffd2255f0dbf41891a69c8 retain exact tracker/process bytes. Return record is QA diagnostic, not candidate-defined BOOTSTRAP_RETURN.
+GIT C | 7b8c97cec6413f6e048b2da40d33c6ba7e563006 -> 024e6597f066cab985d502dad0560db1aa547ba8; frozen, envelope, active assignment and UNKNOWN matched by bytes; same-pin branch preserved.
+GIT RECOVERY | fresh reader recovered exact A/C HEADs, role, grant, ACK, protocol digest 57d6f4c2f3afaac4d40248bebd9218f623244a268a236f8242ee31062ce7cc65, predecessor, UNKNOWN and next route; product ref absent.

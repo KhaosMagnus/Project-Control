@@ -1,0 +1,18 @@
+README.md	7
+bootstrap/successor/PACKAGE_METADATA.md	21
+bootstrap/successor/START_HERE.md	80
+bootstrap/successor/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md	269
+bootstrap/successor/MIGRATION.md	11
+bootstrap/successor/VERSIONING_POLICY.md	7
+bootstrap/successor/templates/PROJECT_STATE.md	72
+bootstrap/successor/templates/BOOTSTRAP_RETURN.md	29
+
+Borradores PROPOSED a partir de insumos ficticios y documentos entregados
+
+A INITIALIZE. Caso Atlas confirmado nuevo; Owner por verificar. Proponer almacén de gobierno, registro vacío, roles y ref reservada de producto. Baseline NOT ESTABLISHED. Solicitar decisión sobre almacén y alcance antes de publicar.
+
+B ADOPT. Caso Boreal con expedientes locales y tracker, sin pin adoptado. Comparar beneficio y costo de adopción completa, parcial y nula. Propuesta parcial de gobernar únicamente recepción y trazabilidad. Excluir flujo operativo existente sin debilitar invariantes de lo adoptado. Preparar mapeo y reversión.
+
+C MIGRATE. Caso Cierzo con pin sintético v1.0 confirmado. Inventariar abiertos, decisiones congeladas y efectos UNKNOWN. Proponer mapa, corte y recuperación. Mantener caso UNKNOWN y su efecto dependiente retenido. Con pin idéntico, reconciliar.
+
+Trecho de publicación pendiente de acceso real, estado, autoridad y evidencia. Ningún repositorio de proyecto fue escrito por esta sesión.

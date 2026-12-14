@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-REL-003-IQA-001-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-REL-003-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-003-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-006 GRANTED @ 224729298d6838a6a428e482b790a6b0474e4399, blob fd7727f26457fbc26601c11db4f4a1bf0c919a32; AUTHREQ-001/002; AUTHREQ-003 C HOLD",
+  "control_revision": "b7c8108d16954c9b4a47448bc7234e1faa4a7f5e",
+  "subject": "PASS técnico sobre 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, árbol 8d178111845c062db7fc80412e86c55145db7af0. F01 CLOSED y F02 CLOSED. 17 archivos, 3 modificaciones autorizadas, 14 blobs idénticos, 15/15 huellas, 19/19 regresiones de transferencia y pruebas focalizadas de retorno, clasificación y Git local.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/9d9a1c104aa39851945d982426f44126e8d63fd2/PCM-REL-003-IQA-001/results/REPORT.md",
+      "revision": "9d9a1c104aa39851945d982426f44126e8d63fd2",
+      "sha256": "ee5901749f9ca889ca99cc79ebacb4fff2217eeb94d1541ffdc5aa56e1412c9a",
+      "bytes": 7710,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/9d9a1c104aa39851945d982426f44126e8d63fd2/PCM-REL-003-IQA-001/results/MANIFEST.sha256",
+      "revision": "9d9a1c104aa39851945d982426f44126e8d63fd2",
+      "sha256": "b6b822fc76ae7a20049147cdcba8d94cba7cb1336a965ac569f749f2320afdd3",
+      "bytes": 796,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra F01/F02 CLOSED y PASS técnico en el pin exacto. Encauza la auditoría de archivos del Owner desde README y START_HERE, seguida de la decisión explícita de aceptación. AUTHREQ-003 C HOLD sigue vigente para integración, release y permisos."
+}

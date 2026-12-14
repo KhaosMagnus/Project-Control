@@ -246,6 +246,12 @@ If control transport is unavailable, use an explicitly labeled immutable fallbac
 
 ## 16. Adoption constraints and minimum initial state
 
+The product is identified by its immutable file set independently of delivery. The receiving project MUST verify provenance and the file identities required for adoption. Reading and preparing a proposal may proceed using the locally delivered [product files](../PACKAGE_METADATA.md). Actual writes require the applicable authorized target, verified current state and access.
+
+Enter through [INITIALIZE, ADOPT or MIGRATE](../START_HERE.md#2-choose-the-entry-route) based on observed project state. When project identity, existing governance, adopted pin, objectives, architecture, scope, dependencies, use or acceptance criteria remain materially ambiguous, the receiver MUST limit work to safe discovery and clarify the decision with the competent authority before the affected effect. A limited adoption MUST record its scope, excluded controls and compatibility. It carries no claim of full protocol conformity. Mandatory invariants for adopted operations remain in force. If the adopted pin already equals the target pin, use recovery or reconciliation; preserve the existing adoption history.
+
+A verified existing grant MAY be reused if it covers the actual actor, operation, scope, target and applicable conditions. Obtain clarification or authority for material gaps only. When a tool is unavailable, a documented, materially equivalent check MAY satisfy the same requirement. If a mandatory check cannot be verified by any available authorized means, STOP the affected effect; safe diagnostic work may continue. The checker in §7 is optional, and structural validation never substitutes for semantic verification.
+
 A new project MUST establish, at minimum, a durable identified control authority and revision mechanism; Owner/delegation and control-coordinator roles; a current state/request ledger (even if empty); an adopted versioned protocol and artifact lifecycle; role/instance assignments; source-of-truth/contradiction rules; a route for blocked requests; explicit integration/acceptance decision responsibilities; an evidence provenance policy; and a conditional update mechanism.
 
 Its first product baseline MAY be `NOT ESTABLISHED`; integration target, validated candidate and execution environment MAY be `N/A`. Do not fabricate historical commits or initial RUNs. Adoption MUST explicitly record the effective control revision and which project-specific adapter choices implement the semantic requirements.
@@ -258,6 +264,6 @@ An adopter MUST establish its own frozen product-specific scope, validation comm
 
 The v1.0 predecessor is **FROZEN**. This candidate adds the unified transfer and artifact exchange to the inherited governance model. See the [changelog](../CHANGELOG.md) and [migration guide](../MIGRATION.md) for scope and compatibility. Separate authorized decisions govern acceptance, integration and release of the versioned candidate. Do not edit historical bytes. Projects may define stricter local controls. A local exception that weakens an invariant is not a silent variant: require Owner/policy authority, explicit rationale/risk, affected rule, scope, duration, compensation and auditable immutable record, with independent QA/integration duties still bound by applicable authorization.
 
-Adoption, implementation, integration and release require **separate** decisions. Use `START_HERE.md` to prepare authorized governance initialization against the receiving project's actual state.
+Adoption, implementation, integration and release require **separate** decisions. Use the [entry guide](../START_HERE.md) to prepare authorized governance work against the receiving project's actual state.
 
 **Candidate disposition: Bootstrap v2.0.0 prepared for independent QA.**

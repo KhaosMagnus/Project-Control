@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-REL-002-IQA-001-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-REL-002-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-002-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-005 GRANTED @ 5e805f4e6a829d7a73d3409a92979cc656d578be, blob 31940cbd0323cbcbae2a25fd859f3485b80dafac; AUTHREQ-001/002; AUTHREQ-003 C HOLD",
+  "control_revision": "ea7f487ada93cdc53f83e960b21e5683934170b6",
+  "subject": "REVISE para 32b3ea0d2752c34b06df84f384b7028d0294b2e6, árbol 71e68141eee1077514a43fd9ab9ee231dce59cb3. Perímetro 17/17, tres entregas equivalentes por archivo, 19/19 regresiones y Git local PASS. F01 retorno común de no adopción, uso limitado y recuperación; F02 enumeración incompleta para verificación manual de clasificación.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/af7070930f232f0a455296ea065f99bf8fd1b62b/PCM-REL-002-IQA-001/results/REPORT.md",
+      "revision": "af7070930f232f0a455296ea065f99bf8fd1b62b",
+      "sha256": "6c8337bfd7398441fd439f660d945f7e9410d3cb01721cb7b11c45d62dfd52e9",
+      "bytes": 9783,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/af7070930f232f0a455296ea065f99bf8fd1b62b/PCM-REL-002-IQA-001/results/MANIFEST.sha256",
+      "revision": "af7070930f232f0a455296ea065f99bf8fd1b62b",
+      "sha256": "40713e9fcb66b44cb979d844b2e44b9c00826de9965b28e1bd6fef1a8c91847c",
+      "bytes": 973,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 registra REVISE sobre el pin exacto y acota F01/F02. Pide re-QA de los desenlaces de retorno y del contrato manual en un sucesor. Mantiene la auditoría de archivos y la aceptación del Owner como decisiones separadas bajo AUTHREQ-003 C HOLD."
+}

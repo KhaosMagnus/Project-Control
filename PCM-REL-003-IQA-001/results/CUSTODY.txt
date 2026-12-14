@@ -1,0 +1,4 @@
+Exact parent, both trees, 17 regular paths, three allowed modifications, fourteen unchanged blobs, no adds or deletions; extracted files 17/17 byte-identical.
+Internal manifest 15/15 hashes, two changed input entries, SHA-256 a152ba510eb3bda800ae9245c292142b317c1176438b247223e8d6d2057b21c1
+46 relative link occurrences verified including anchors. All 3 external link occurrences are in identical files; no new mandatory dependencies.
+Author evidence 9/9, report/fixture/matrix pins, complete wire, sidecar and pinned report artifacts independently verified. Author harness not used as QA oracle.

@@ -1,0 +1,35 @@
+RETURN PASS | A validated initial checkpoint | PROJECT CONTROL BOOTSTRAP COMPLETE
+RETURN PASS | B full maps existing process | PROJECT CONTROL BOOTSTRAP COMPLETE
+RETURN PASS | C effective new pin | PROJECT CONTROL BOOTSTRAP COMPLETE
+RETURN PASS | B limited reference only, excludes deployment | LIMITED ADOPTION COMPLETE
+RETURN PASS | B limited existing scope with no receiving write or scope checkpoint | LIMITED ADOPTION COMPLETE
+RETURN PASS | B limited cannot weaken used invariants | BOOTSTRAP BLOCKED
+RETURN PASS | B decision against adoption no receiving write | NO ADOPTION
+RETURN PASS | B competent diagnosis records verified absence | NO ADOPTION
+RETURN PASS | B competent decision with independent adoption evidence, control HEAD unavailable | NO ADOPTION
+RETURN PASS | B no adoption without authorized return destination | BOOTSTRAP BLOCKED
+RETURN PASS | B unavailable state material to classification | BOOTSTRAP BLOCKED
+RETURN PASS | B undecided without write request | PROPOSED
+RETURN PASS | B effect missing grant | BOOTSTRAP BLOCKED
+RETURN PASS | A missing correlated ACK | BOOTSTRAP BLOCKED
+RETURN PASS | C same pin read-only, other UNKNOWN persists | RECOVERY COMPLETE
+RETURN PASS | C same pin independently authorized reconciliation | RECONCILIATION COMPLETE
+RETURN PASS | C requested dependent effect UNKNOWN | BOOTSTRAP BLOCKED
+RETURN PASS | C incomplete mandatory verification | BOOTSTRAP BLOCKED
+MANUAL/CHECKER PASS | public | field form True
+MANUAL/CHECKER PASS | restricted exact | field form True
+MANUAL/CHECKER PASS | lowercase | field form False
+MANUAL/CHECKER PASS | wrong enum | field form False
+MANUAL/CHECKER PASS | missing | field form False
+MANUAL/CHECKER PASS | null | field form False
+MANUAL/CHECKER PASS | integer | field form False
+MANUAL/CHECKER PASS | boolean | field form False
+MANUAL/CHECKER PASS | array | field form False
+CUSTODY ORACLE PASS | authorized private and safe | FORM_ONLY_PRIVATE_ROUTE
+CUSTODY ORACLE PASS | public destination for restricted | STOP_CUSTODY
+CUSTODY ORACLE PASS | unsafe locator for restricted | STOP_CUSTODY
+CUSTODY ORACLE PASS | no tool and no equivalent | STOP_UNVERIFIED
+CUSTODY ORACLE PASS | equivalent structural check | FORM_ONLY
+GIT A PASS | ACK 4b86a6cb5305c4ac08fbf1ca6a6ec8f1f29b8331, checkpoint a93fe44d3d19467c0823714da382633dc1295e1c, winner b4585c49d66ee680d22ccdb5d2953b7bea445509, distinct stale candidate 93b7dca2f1895d360a3fc2ccf92a468712f62714 refused.
+GIT B PASS | No-adoption return at evidence 2bcb748cac4fb3db6b7e0ec668434109316982ac preserved f7b372afd28b2ce7bc5e61ee76bb716320ce2427; limited scope publication 577dfb621e5930182dff2a2d8be5a51d0db47316 separately retained both records.
+GIT C PASS | Read-only recovery held 7bf7e5011df10545e16271dcda4a401300995e28; authorized reconciliation 0b29fd75ba97edb2064d8e6b45cf8055a9639625 retained 2c8ca1cdc04e18cef5ac3f1cfaebbcf4e87fde66, pin, legacy and UNKNOWN. Fresh reader recovered predecessor and held effect; product ref absent.

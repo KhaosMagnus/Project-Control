@@ -1,0 +1,9 @@
+# PCM-REL-003-IQA-001 · Procedencia y reproducción
+
+PUBLIC_CLEARED. Insumos de un repositorio público y fixtures sintéticos de PCM-PQA-001. 14 de diciembre de 2026, 01:37 en adelante, hora de Ciudad de México. Linux, Git 2.56.1, CPython 3.12.16. El manifiesto excluye su propia huella. ACK en f3fe94a92dc9a8d11c370c638eefff330bd4e5cf, verificado 07:37:21 UTC antes de ejecutar pruebas.
+
+1. Clonar Project-Control como bare local. Fijar el candidato 7d7365d93a396aa2cd10b5941da4149d8a3f6de5. Extraer su árbol a una carpeta desechable con `git -C REPO archive PIN | tar -x -C PRODUCTO`.
+2. Ejecutar `python3 custody.py REPO PRODUCTO SALIDAS/INVENTORY.tsv`. Verifica árbol, manifest, todos los bytes, enlaces internos/fragmentos y artefactos de autor por pines. La salida CUSTODY.txt conserva el resumen de la corrida independiente.
+3. Ejecutar `PYTHONDONTWRITEBYTECODE=1 python3 focused.py PRODUCTO DIRECTORIO_FIXTURE_NUEVO SALIDAS`. Usa Markdown y checker extraídos. Registra 18 casos de retorno, 9 formas, 5 casos de custodia o alternativa y tres grupos de Git locales. RETURN_CASES.tsv son registros de oráculo de QA con IDs de ejemplo para los checkpoints. Los commits reales sintéticos están en FOCUSED_RUN.txt y varían con metadatos de ejecución.
+4. Para las regresiones, copiar el módulo exacto a `HARNESS/bootstrap/successor/` y extraer con `git show 50d388d978cdf281154afe46add597196e29a1ca:tests/test_transfer_contract.py` a `HARNESS/tests/test_transfer_contract.py`. Confirmar blob b413620c10d6c794378a6a738d80ff29f9ef890b y ejecutar `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v` desde HARNESS.
+5. CRITERIA.md aplica exclusivamente la numeración canónica de la propuesta congelada. REPORT.md consigna estado, pins, evidencia nueva y heredada y límites. El arnés del autor se verificó por hash y no determinó las pruebas independientes.

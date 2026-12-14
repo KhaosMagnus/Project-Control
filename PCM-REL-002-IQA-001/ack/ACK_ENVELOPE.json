@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-REL-002-IQA-001-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-REL-002-IQA-001-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-PQA-001",
+    "role": "INDEPENDENT_PORTABLE_QA"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-002-IQA-001",
+  "authority_ref": "PCM-003-AUTHREQ-005 GRANTED @ 5e805f4e6a829d7a73d3409a92979cc656d578be, blob 31940cbd0323cbcbae2a25fd859f3485b80dafac; AUTHREQ-001/002; AUTHREQ-003 C HOLD",
+  "control_revision": "ea7f487ada93cdc53f83e960b21e5683934170b6",
+  "subject": "Despacho, autoridad y refs verificados. Sucesor 32b3ea0d2752c34b06df84f384b7028d0294b2e6, árbol 71e68141eee1077514a43fd9ab9ee231dce59cb3, padre RD 50d388d978cdf281154afe46add597196e29a1ca. PCM-PQA-001 revisó D2 y RD, sin autoría en el sucesor. Cuenta visible KhaosMagnus; identidad física NOT_VERIFIED.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/ea7f487ada93cdc53f83e960b21e5683934170b6/handoffs/PCM-REL-002-IQA-001_PCM-PQA-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_QA_2026-12-13.md",
+      "revision": "ea7f487ada93cdc53f83e960b21e5683934170b6",
+      "sha256": "d8392009cf10c7e05f5b2085c228bd73b3903abe1810a398e583e8f2f9bd6997",
+      "bytes": 6556,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "Tras leer el ACK durable en GitHub, ejecutar QA focalizada bajo el encargo y retornar REPORT a PCM-003."
+}

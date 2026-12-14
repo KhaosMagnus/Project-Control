@@ -1,0 +1,21 @@
+{
+  "transfer_id": "PCM-REL-002-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-REL-002-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-002",
+  "authority_ref": "PCM-003-AUTHREQ-005 GRANTED @ 5e805f4e6a829d7a73d3409a92979cc656d578be, blob 31940cbd0323cbcbae2a25fd859f3485b80dafac; AUTHREQ-003 C HOLD",
+  "control_revision": "5e805f4e6a829d7a73d3409a92979cc656d578be",
+  "subject": "Encargo completo, grant, dirección D01–D08, antecedentes y refs verificados. Base RD 50d388d978cdf281154afe46add597196e29a1ca en release/bootstrap-v2.0.0.",
+  "artifacts": [],
+  "next_action": "PCM-DEV-001 corrige el producto, verifica las rutas A/B/C y devuelve el candidato exacto a PCM-003."
+}

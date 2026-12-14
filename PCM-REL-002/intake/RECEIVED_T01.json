@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-REL-002-T01",
+  "kind": "ASSIGNMENT",
+  "reply_to": "PCM-REL-001-IQA-001-T03",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-DEV-001",
+    "role": "PORTABLE_DEVELOPER"
+  },
+  "assignment_id": "PCM-REL-002",
+  "authority_ref": "PCM-003-AUTHREQ-005 GRANTED @ 5e805f4e6a829d7a73d3409a92979cc656d578be, blob 31940cbd0323cbcbae2a25fd859f3485b80dafac; AUTHREQ-003 C HOLD",
+  "control_revision": "5e805f4e6a829d7a73d3409a92979cc656d578be",
+  "subject": "Corregir Bootstrap v2.0.0 desde RD 50d388d978cdf281154afe46add597196e29a1ca: producto autocontenido de 17 archivos, distribución neutral, rutas A INITIALIZE/B ADOPT/C MIGRATE y D01–D08. Preservar invariantes y evidencia histórica.",
+  "artifacts": [
+    {
+      "locator": "[https://github.com/KhaosMagnus/Project-Control/blob/5e805f4e6a829d7a73d3409a92979cc656d578be/handoffs/PCM-REL-002_PCM-DEV-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_2026-12-13.md](https://github.com/KhaosMagnus/Project-Control/blob/5e805f4e6a829d7a73d3409a92979cc656d578be/handoffs/PCM-REL-002_PCM-DEV-001_PRODUCT_BOUNDARY_ENTRY_ROUTES_2026-12-13.md)",
+      "revision": "5e805f4e6a829d7a73d3409a92979cc656d578be",
+      "sha256": "5093dec1cdbc19350283799e4fac34e5db96df5002118bbe51df4959b9a1ec43",
+      "bytes": 6340,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "Leer alcance autorizado completo, verificar refs y registrar ACK durable. Ejecutar corrección y pruebas acotadas, publicar sucesor en release/bootstrap-v2.0.0 y depositar evidencia y REPORT íntegro bajo PCM-REL-002/. Retornar a PCM-003. Solo test nuevo opcional en dev/portable según grant; no main, nuevas ramas, PR, integración, release ni permisos."
+}

@@ -1,0 +1,7 @@
+PASS | 17 regular files | 7 permitted edits, 1 manifest added, 5 paths removed, 9 blobs identical
+PASS | 15 manifest entries, README and manifest covered by full tree, no self-hash
+PASS | 17/17 file bytes identical across pinned GitHub direct files, native source snapshot and standalone local folder
+PASS | 41 relative links and applicable heading anchors
+PASS | protocol §§0–15 byte-identical including §7; prior §16 invariants retained; scoped §17 link; adapter, templates and checker unchanged
+Manifest SHA-256 4ca78f48e8b5c72f263ac61647690dba3a030e7461b0d64498cfc6595b13dc26
+Protocol SHA-256 57d6f4c2f3afaac4d40248bebd9218f623244a268a236f8242ee31062ce7cc65

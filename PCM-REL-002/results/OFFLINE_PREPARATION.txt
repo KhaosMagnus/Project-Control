@@ -1,0 +1,22 @@
+LIMIT kernel network isolation unavailable; offline preparation uses local files only and PATH without network tools or Python.
+CHANGELOG.md: OK
+MIGRATION.md: OK
+PACKAGE_METADATA.md: OK
+START_HERE.md: OK
+VERSIONING_POLICY.md: OK
+adapters/GITHUB_DEFAULT.md: OK
+protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md: OK
+templates/AUTHORIZATION_REQUEST.md: OK
+templates/BOOTSTRAP_RETURN.md: OK
+templates/INSTANCE_REGISTRY.md: OK
+templates/PROJECT_STATE.md: OK
+templates/REQUEST_LEDGER.md: OK
+templates/ROLE_REGISTRY.md: OK
+templates/TRANSFER_ENVELOPE.md: OK
+transfer/validate_transfer.py: OK
+# Synthetic local preparation draft
+Route A INITIALIZE: confirmed new project, no existing store.
+Objective: establish minimal governance for an offline sample.
+Decision: PROPOSED ONLY; Owner scope pending; no governance writes.
+Inputs read: guide, package inventory, protocol and authorization template. Complete local file set checked.
+PASS local reading and draft preparation with no origin, network calls, Python, archive or builder

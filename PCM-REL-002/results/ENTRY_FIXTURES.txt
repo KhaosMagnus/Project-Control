@@ -1,0 +1,24 @@
+Synthetic decision vectors derived from the documentary contract:
+PASS A-01 A AUTHORIZED_SCOPE
+PASS A-02 A AUTHORITY_HOLD
+PASS A-03 A ACK_HOLD
+PASS A-04 A VERIFY_HOLD
+PASS B-01 B AUTHORIZED_SCOPE
+PASS B-02 B AUTHORIZED_PARTIAL
+PASS B-03 B SCOPE_HOLD
+PASS B-04 B SCOPE_HOLD
+PASS B-05 B NO_ADOPTION
+PASS B-06 B AUTHORITY_HOLD
+PASS C-01 C AUTHORIZED_SCOPE
+PASS C-02 C RECOVER_CURRENT
+PASS C-03 C AUTHORIZED_SCOPE
+PASS C-04 C UNKNOWN_HOLD
+PASS C-05 C VERIFY_HOLD
+PASS C-06 DISCOVERY_ONLY UNKNOWN_STATE
+PASS COMMON-01 DISCOVERY_ONLY UNKNOWN_STATE
+PASS COMMON-02 A AUTHORIZED_SCOPE
+PASS COMMON-03 A VERIFY_HOLD
+19/19 synthetic decision vectors
+PASS Git A | denied gates left ref absent, authorized create applied, stale expected absence rejected
+PASS Git B | no adoption had no effect; full and partial fixtures preserved process and tracker bytes
+PASS Git C | cutover preserved frozen record, legacy transfer, live assignment and UNKNOWN; dependent write held

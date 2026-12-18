@@ -1,0 +1,310 @@
+{
+  "assignment": "PCM-PILOT-001",
+  "scope": "synthetic rehearsal; abbreviated manual mapping; no independent operational QA or actual adoption",
+  "git": "git version 2.56.1",
+  "python": "3.12.16",
+  "results": {
+    "P01": {
+      "status": "PASS",
+      "evidence": {
+        "product_pin": "29fe93a8783dbf5b0539650fc3cf4fd3765f4320",
+        "tree": "8d178111845c062db7fc80412e86c55145db7af0",
+        "files": 17,
+        "manifest": 15,
+        "protocol_sha256": "57d6f4c2f3afaac4d40248bebd9218f623244a268a236f8242ee31062ce7cc65"
+      }
+    },
+    "P02": {
+      "status": "PASS",
+      "evidence": {
+        "checkpoint": "f832be1eceea33114a730811332ec000bde54a5f",
+        "events": [
+          "A intake verified",
+          "A ACK recorded in synthetic exchange",
+          "A conditional publication and readback"
+        ],
+        "return": {
+          "transfer_id": "A-T03",
+          "kind": "REPORT",
+          "reply_to": "A-T01",
+          "source": {
+            "project": "SYNTH-PILOT",
+            "instance": "PC-001",
+            "role": "CONTROL"
+          },
+          "target": {
+            "project": "SYNTH-PILOT",
+            "instance": "OWNER",
+            "role": "OWNER"
+          },
+          "assignment_id": "A-001",
+          "authority_ref": "SYNTH-OWNER-GRANT-A",
+          "control_revision": "f832be1eceea33114a730811332ec000bde54a5f",
+          "subject": "Synthetic exercise only",
+          "artifacts": [],
+          "next_action": "Synthetic bounded next step"
+        },
+        "outcome_label_rehearsed": "PROJECT CONTROL BOOTSTRAP COMPLETE",
+        "full_conformance": false,
+        "product_ref_absent": true
+      }
+    },
+    "P03": {
+      "status": "PASS",
+      "evidence": {
+        "FULL": {
+          "outcome": "PROJECT CONTROL BOOTSTRAP COMPLETE",
+          "base": "3bfc02acb893819f189d045821a971f660d79182",
+          "publication": "018a6e556987ff9d5dec458dc691d2c8f87223a9",
+          "adoption_checkpoint": "018a6e556987ff9d5dec458dc691d2c8f87223a9",
+          "scope_checkpoint": "N/A",
+          "preserved_product": true,
+          "diagnosis": {
+            "existing_product": "3bfc02acb893819f189d045821a971f660d79182",
+            "observed_existing_process": "0a68035ea039a3b15ee4945625286586bf203d8b",
+            "adopted_pin": "NOT ESTABLISHED (fixture inspection)",
+            "full": "benefit centralized traceability",
+            "limited": "retain legacy process while standardizing intake/ledger",
+            "none": "cost outweighs benefit in synthetic scenario"
+          },
+          "outcome_label_only": true
+        },
+        "LIMITED": {
+          "outcome": "LIMITED ADOPTION COMPLETE",
+          "base": "3bfc02acb893819f189d045821a971f660d79182",
+          "publication": "29269ae277c34c101db2b41581caff3d5a8ee1d9",
+          "adoption_checkpoint": "N/A",
+          "scope_checkpoint": "29269ae277c34c101db2b41581caff3d5a8ee1d9",
+          "preserved_product": true,
+          "diagnosis": {
+            "existing_product": "3bfc02acb893819f189d045821a971f660d79182",
+            "observed_existing_process": "0a68035ea039a3b15ee4945625286586bf203d8b",
+            "adopted_pin": "NOT ESTABLISHED (fixture inspection)",
+            "full": "benefit centralized traceability",
+            "limited": "retain legacy process while standardizing intake/ledger",
+            "none": "cost outweighs benefit in synthetic scenario"
+          },
+          "outcome_label_only": true
+        },
+        "NONE": {
+          "outcome": "NO ADOPTION",
+          "before": "3bfc02acb893819f189d045821a971f660d79182",
+          "after": "3bfc02acb893819f189d045821a971f660d79182",
+          "write": false
+        }
+      }
+    },
+    "P04": {
+      "status": "PASS",
+      "evidence": {
+        "v1_checkpoint": "2793c1485406ac732b5cff0644085e2188632351",
+        "v2_checkpoint": "3a5c4f8e4d4f8de0646cb257f947738bfac3bc06",
+        "recovery": {
+          "outcome": "RECOVERY COMPLETE",
+          "adoption_checkpoint": "3a5c4f8e4d4f8de0646cb257f947738bfac3bc06",
+          "observed_head": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+          "publication_revision": "N/A",
+          "unknown_effect": "BLOCKED"
+        },
+        "original_transfer_blob": "f789fa57a9f0396e2390778021c874a9f4be4be9",
+        "historical_protocol_blob": "1ac3689c1e811d1594291afee6b2c1c6efd093d0",
+        "historical_protocol_digest": "586cb4d8740e33ac8a3a6db65a5ce1506fe855ca1968adacd3034352106c70e3",
+        "product_unchanged": true
+      }
+    },
+    "P05": {
+      "status": "PASS",
+      "evidence": {
+        "sequence": [
+          "VERIFY",
+          "ACK",
+          "ACTION",
+          "REPORT_VERIFIED",
+          "SEPARATE_QA_ROLE_SIMULATED",
+          "SEPARATE_OWNER_DECISION_SIMULATED"
+        ],
+        "envelopes": [
+          {
+            "transfer_id": "D-T01",
+            "kind": "ASSIGNMENT",
+            "reply_to": null,
+            "source": {
+              "project": "SYNTH-PILOT",
+              "instance": "PC-001",
+              "role": "CONTROL"
+            },
+            "target": {
+              "project": "SYNTH-PILOT",
+              "instance": "DEV-001",
+              "role": "AUTHOR"
+            },
+            "assignment_id": "D-001",
+            "authority_ref": "SYNTH-GRANT-ACTION",
+            "control_revision": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+            "subject": "Synthetic exercise only",
+            "artifacts": [],
+            "next_action": "Synthetic bounded next step"
+          },
+          {
+            "transfer_id": "D-T02",
+            "kind": "ACK",
+            "reply_to": "D-T01",
+            "source": {
+              "project": "SYNTH-PILOT",
+              "instance": "DEV-001",
+              "role": "AUTHOR"
+            },
+            "target": {
+              "project": "SYNTH-PILOT",
+              "instance": "PC-001",
+              "role": "CONTROL"
+            },
+            "assignment_id": "D-001",
+            "authority_ref": "SYNTH-GRANT-ACTION",
+            "control_revision": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+            "subject": "Synthetic exercise only",
+            "artifacts": [],
+            "next_action": "Synthetic bounded next step"
+          },
+          {
+            "transfer_id": "D-T03",
+            "kind": "REPORT",
+            "reply_to": "D-T01",
+            "source": {
+              "project": "SYNTH-PILOT",
+              "instance": "DEV-001",
+              "role": "AUTHOR"
+            },
+            "target": {
+              "project": "SYNTH-PILOT",
+              "instance": "PC-001",
+              "role": "CONTROL"
+            },
+            "assignment_id": "D-001",
+            "authority_ref": "SYNTH-GRANT-ACTION",
+            "control_revision": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+            "subject": "Synthetic exercise only",
+            "artifacts": [
+              {
+                "locator": "synthetic-local:D-action.txt",
+                "revision": "sha256:9e538cbaaeea0ac6caeb04e65a9f6d20f6ee0025f400403f0a11abdc3ef57a0c",
+                "sha256": "9e538cbaaeea0ac6caeb04e65a9f6d20f6ee0025f400403f0a11abdc3ef57a0c",
+                "bytes": 28,
+                "classification": "PUBLIC_CLEARED"
+              }
+            ],
+            "next_action": "Synthetic bounded next step"
+          },
+          {
+            "transfer_id": "D-T04",
+            "kind": "ASSIGNMENT",
+            "reply_to": "D-T03",
+            "source": {
+              "project": "SYNTH-PILOT",
+              "instance": "PC-001",
+              "role": "CONTROL"
+            },
+            "target": {
+              "project": "SYNTH-PILOT",
+              "instance": "QA-001",
+              "role": "INDEPENDENT_QA"
+            },
+            "assignment_id": "Q-001",
+            "authority_ref": "SYNTH-QA-GRANT",
+            "control_revision": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+            "subject": "Synthetic exercise only",
+            "artifacts": [],
+            "next_action": "Synthetic bounded next step"
+          },
+          {
+            "transfer_id": "D-T05",
+            "kind": "ACK",
+            "reply_to": "D-T04",
+            "source": {
+              "project": "SYNTH-PILOT",
+              "instance": "QA-001",
+              "role": "INDEPENDENT_QA"
+            },
+            "target": {
+              "project": "SYNTH-PILOT",
+              "instance": "PC-001",
+              "role": "CONTROL"
+            },
+            "assignment_id": "Q-001",
+            "authority_ref": "SYNTH-QA-GRANT",
+            "control_revision": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+            "subject": "Synthetic exercise only",
+            "artifacts": [],
+            "next_action": "Synthetic bounded next step"
+          },
+          {
+            "transfer_id": "D-T06",
+            "kind": "REPORT",
+            "reply_to": "D-T04",
+            "source": {
+              "project": "SYNTH-PILOT",
+              "instance": "QA-001",
+              "role": "INDEPENDENT_QA"
+            },
+            "target": {
+              "project": "SYNTH-PILOT",
+              "instance": "PC-001",
+              "role": "CONTROL"
+            },
+            "assignment_id": "Q-001",
+            "authority_ref": "SYNTH-QA-GRANT",
+            "control_revision": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+            "subject": "Synthetic evaluation: digest and bytes matched; no QA independence claim",
+            "artifacts": [],
+            "next_action": "Synthetic bounded next step"
+          },
+          {
+            "transfer_id": "D-T07",
+            "kind": "AUTHORIZATION",
+            "reply_to": "D-T06",
+            "source": {
+              "project": "SYNTH-PILOT",
+              "instance": "OWNER",
+              "role": "OWNER"
+            },
+            "target": {
+              "project": "SYNTH-PILOT",
+              "instance": "PC-001",
+              "role": "CONTROL"
+            },
+            "assignment_id": "I-001",
+            "authority_ref": "SYNTH-OWNER-SEPARATE-GRANT",
+            "control_revision": "45dc4407c171bdb55f0481859e0ad9e5faacbbc1",
+            "subject": "Synthetic Owner decision: bounded next step; no real integration",
+            "artifacts": [],
+            "next_action": "Synthetic bounded next step"
+          }
+        ],
+        "validator": "STRUCTURE_VALID_ONLY",
+        "actual_independent_QA": false
+      }
+    },
+    "P06": {
+      "status": "PASS",
+      "evidence": {
+        "wrong_target": "STOP despite structurally valid",
+        "missing_authority": "INVALID",
+        "unverified_authority": "STOP despite structurally valid",
+        "wrong_correlation": "STOP",
+        "stale_expected_head_exit": 128,
+        "stderr": "fatal: update_ref failed for ref 'refs/heads/meta/project-control': cannot lock ref 'refs/heads/meta/project-control': is at 45dc4407c171bdb55f0481859e0ad9e5faacbbc1 but expected 3a5c4f8e4d4f8de0646cb257f947738bfac3bc06",
+        "ref_unchanged": true
+      }
+    },
+    "P07": {
+      "status": "PASS",
+      "evidence": {
+        "source_unchanged": true,
+        "product_tree": "8d178111845c062db7fc80412e86c55145db7af0",
+        "network_calls_in_harness": 0,
+        "remote_readback": "performed separately by coordinator",
+        "fixture_cleanup": "temporary directory destroyed"
+      }
+    }
+  }
+}

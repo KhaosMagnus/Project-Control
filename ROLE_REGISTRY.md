@@ -200,3 +200,10 @@ PR #1 CLOSED/MERGED via protected squash; live main 29fe93a8783dbf5b0539650fc3cf
 ## PCM-003-AUTHREQ-008 B/C GRANTED — 2026-12-18
 
 Owner directed advance after recommendation of B formal v2.0.0 release and C isolated operational simulation. Recorded bounded B/C grant; exact main 29fe93a8783dbf5b0539650fc3cf4fd3765f4320, tree 8d178111845c062db7fc80412e86c55145db7af0; A integrated/closed. B tag/release only on exact main, GitHub native archive, verification required; C PCM-PILOT-001 local synthetic fixtures/report, no actual adopter or new independent QA, no product edits. Both pending execution as of intake; no access/rules changes. [Grant](decisions/PCM-003-AUTHREQ-008_BC_OWNER_GRANT_RELEASE_AND_PILOT_2026-12-18.md); [Pilot plan](operations/PCM-PILOT-001_SYNTHETIC_OPERATIONAL_TEST_PLAN_2026-12-18.md).
+
+
+---
+
+## AUTHREQ-008 C CLOSED / B BLOCKED — 2026-12-18
+
+PCM-PILOT-001 bounded synthetic rehearsal P01–P07 PASS, evidence read back 4/4 at 3e667b85115ab92131099223274b95c1bf805fd4 report blob 7cdc057b03a66aadce276439be2ca703992436dc. Not independent QA, not adopter conformity or real E2E. C execution closed for approved scope; no actual adoption. B remains GRANTED/BLOCKED (publication interface safety review rejected browser operation; no tag/release observed on readback). Do not bypass or retry blindly. main 29fe93a8783dbf5b0539650fc3cf4fd3765f4320 and tree 8d178111845c062db7fc80412e86c55145db7af0 unchanged, candidate and dev refs unchanged. No new permission, product or adopter changes. Proposed next: resolve authorized stable release publication and verify pinned tag/release; then Owner selects one bounded actual adopter pilot. See [receipt](operations/PCM-PILOT-001_RESULT_AND_RELEASE_BLOCKER_2026-12-18.md) and [report](https://github.com/KhaosMagnus/Project-Control/blob/3e667b85115ab92131099223274b95c1bf805fd4/PCM-PILOT-001/results/REPORT.md).

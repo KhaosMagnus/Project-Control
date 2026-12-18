@@ -237,3 +237,10 @@ R-MAIN 27709862 exact authorized required_approving_review_count 1→0, rest unc
 ## PCM-REL-004-INT-002 PASS / AUTHREQ-008 A CLOSED — 2026-12-18
 
 PR #1 CLOSED/MERGED via protected squash; live main 29fe93a8783dbf5b0539650fc3cf4fd3765f4320, sole parent 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb; exact accepted tree 8d178111845c062db7fc80412e86c55145db7af0, 17/17 path/mode/blob, 15/15 actual post-merge manifest SHA-256 verified independently by integrator and PCM-003. Source release 7d7365d93a396aa2cd10b5941da4149d8a3f6de5 and dev 3c57bde293d4805cd296484a8854541ec49ba477 unchanged. AUTHREQ-009 APPLIED_VERIFIED/CLOSED, all rulesets unchanged from policy readback; no additional permission/protection change. PCM-INT-001 / PCM-REL-004-INT-002 REPORT_RECEIVED / VERIFIED_PASS / CLOSED; T03 canonical 008ccb54f59b6557cf1704aacb9c3430461ef8de, report 88873da533de9c720a989e4ddcd8f80c851e6733; previous blocked route superseded prospectively. Bootstrap 2.0.0 integrated, NOT formally tagged/released or adopted. AUTHREQ-008 B/C not granted; next Owner disposition of release and isolated operational simulation. [Receipt](operations/PCM-REL-004-INT-002_MAIN_INTEGRATION_PASS_RECEIPT_2026-12-18.md).
+
+
+---
+
+## PCM-003-AUTHREQ-008 B/C GRANTED — 2026-12-18
+
+Owner directed advance after recommendation of B formal v2.0.0 release and C isolated operational simulation. Recorded bounded B/C grant; exact main 29fe93a8783dbf5b0539650fc3cf4fd3765f4320, tree 8d178111845c062db7fc80412e86c55145db7af0; A integrated/closed. B tag/release only on exact main, GitHub native archive, verification required; C PCM-PILOT-001 local synthetic fixtures/report, no actual adopter or new independent QA, no product edits. Both pending execution as of intake; no access/rules changes. [Grant](decisions/PCM-003-AUTHREQ-008_BC_OWNER_GRANT_RELEASE_AND_PILOT_2026-12-18.md); [Pilot plan](operations/PCM-PILOT-001_SYNTHETIC_OPERATIONAL_TEST_PLAN_2026-12-18.md).

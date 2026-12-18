@@ -172,3 +172,10 @@ Owner instructs immediate delegated integration into main. A GRANTED exact 7d736
 ## PCM-REL-004-INT-001 return / AUTHREQ-009 PROPOSED — 2026-12-18
 
 PCM-INT-001 report received, durable ACK 1d76d78fb0ee32c452767670f49bdddefd65e844 blob 9f82947a030598ff2da5d1f303bb338f2f1c06ef. PR #1 OPEN (actual author KhaosMagnus OWNER), base 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb, head 7d7365d93a396aa2cd10b5941da4149d8a3f6de5; 17/17 exact PR path/blob readback, mergeable=true, mergeable_state=blocked, reviews=[]; main unchanged. BLOCKED_AT_PLATFORM_REVIEW_GATE, no merge attempted, no permission/protection changes, no new QA. Owner ACCEPT and QA PASS remain effective. AUTHREQ-009 PROPOSED to reconcile local single-Owner rule or eligible distinct actor, no change granted yet. AUTHREQ-008 A scoped grant retained, B/C not granted. Next Owner decision; after recorded resolution revalidate/re-delegate exact PR. [Receipt](operations/PCM-REL-004-INT-001_PR1_BLOCKED_RECEIPT_2026-12-18.md); [Proposal](proposals/PCM-003-AUTHREQ-009_SINGLE_OWNER_GITHUB_PR_POLICY_2026-12-18.md).
+
+
+---
+
+## PCM-003-AUTHREQ-009 GRANTED — 2026-12-18
+
+Owner GRANTED Option A local single-Owner policy scope: in R-MAIN 27709862 reduce only required_approving_review_count 1→0, no other changes, permanent policy adaptation; preserve all other protections/permissions. QA and recorded Owner acceptance/integration remain separate control gates, platform no longer enforces review; no new human QA. Policy application PENDING / NOT VERIFIED, PR #1 BLOCKED at intake. AUTHREQ-008 A specific integration remains authorized only after valid policy application and preflight, B/C not granted. Next: verify observable access, apply via authorized supported interface/Owner UI, verify exact rule and protected state, then resume PCM-INT-001 exact PR integration. [Grant](decisions/PCM-003-AUTHREQ-009_OWNER_GRANT_SINGLE_OWNER_GITHUB_PR_POLICY_2026-12-18.md).

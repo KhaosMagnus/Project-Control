@@ -1,9 +1,7 @@
-# Project Control
+# Project Control Bootstrap v2.0.0
 
-This repository is reserved for the development of the portable Project Control standard.
+A portable, self-contained candidate for setting up or changing project governance with explicit authority and traceable evidence. [Start here](bootstrap/successor/START_HERE.md) to diagnose the receiving project and choose **A INITIALIZE**, **B ADOPT** or **C MIGRATE**. Each route uses the same [Project Control protocol](bootstrap/successor/protocol/GENERIC_PROJECT_CONTROL_PROTOCOL.md).
 
-Status: PROVISIONAL — INFRASTRUCTURE GENESIS ONLY.
-No protocol, bootstrap package, adapter, or release is adopted or published by this commit.
-This repository does not govern any other project by implication.
+Use the files from an exact GitHub revision, a native source snapshot or an equivalent local folder. The [package inventory](bootstrap/successor/PACKAGE_METADATA.md) and [integrity manifest](bootstrap/successor/MANIFEST.sha256) document what to verify. The complete folder contains what you need to read the protocol and prepare a proposal offline. Writes require verified target state, access and authority.
 
-Local documentary governance is maintained separately in the `meta/project-control` branch.
+This candidate is prepared for independent QA. Each adopter decides its own scope and records an exact pin. Local documentary governance for this repository lives on `meta/project-control`.

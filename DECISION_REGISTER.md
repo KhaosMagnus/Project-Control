@@ -223,3 +223,10 @@ PCM-INT-001 report received, durable ACK 1d76d78fb0ee32c452767670f49bdddefd65e84
 ## PCM-003-AUTHREQ-009 GRANTED — 2026-12-18
 
 Owner GRANTED Option A local single-Owner policy scope: in R-MAIN 27709862 reduce only required_approving_review_count 1→0, no other changes, permanent policy adaptation; preserve all other protections/permissions. QA and recorded Owner acceptance/integration remain separate control gates, platform no longer enforces review; no new human QA. Policy application PENDING / NOT VERIFIED, PR #1 BLOCKED at intake. AUTHREQ-008 A specific integration remains authorized only after valid policy application and preflight, B/C not granted. Next: verify observable access, apply via authorized supported interface/Owner UI, verify exact rule and protected state, then resume PCM-INT-001 exact PR integration. [Grant](decisions/PCM-003-AUTHREQ-009_OWNER_GRANT_SINGLE_OWNER_GITHUB_PR_POLICY_2026-12-18.md).
+
+
+---
+
+## PCM-003-AUTHREQ-009 APPLIED_VERIFIED / PCM-REL-004-INT-002 — 2026-12-18
+
+R-MAIN 27709862 exact authorized required_approving_review_count 1→0, rest unchanged except timestamp; active PR, linear history, no deletion/force, squash/rebase, no bypass. Other rulesets identical. Direct collaborators UI 0 (not comprehensive installed integration audit). QA and Owner acceptance/integration remain distinct, governance-only control (not GitHub auto-enforced). PR #1 OPEN/CLEAN, exact main 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb, candidate 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, tree 8d178111845c062db7fc80412e86c55145db7af0; refs unchanged. AUTHREQ-008 A continues; PCM-INT-001 / PCM-REL-004-INT-002 REGISTERED_FOR_DISPATCH for exact squash and post-readback; no new PR, no tag/release/pilot/other policy or permission change. [Policy readback](operations/PCM-003-AUTHREQ-009_RMAIN_POLICY_READBACK_2026-12-18.md); [Continuation](handoffs/PCM-REL-004-INT-002_PCM-INT-001_PR1_RESUME_2026-12-18.md).

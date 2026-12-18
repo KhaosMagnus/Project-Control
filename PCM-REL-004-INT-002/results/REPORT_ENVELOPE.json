@@ -1,0 +1,36 @@
+{
+  "transfer_id": "PCM-REL-004-INT-002-T03",
+  "kind": "REPORT",
+  "reply_to": "PCM-REL-004-INT-002-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-INT-001",
+    "role": "INTEGRATION_EXECUTOR"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-004-INT-002",
+  "authority_ref": "AUTHREQ-008 A GRANTED @ 7e79237d38a5110f244bf6e9f135ca9dd385d565 blob 0bf9dae91297f1b8c03db6d13f4d1016f1fcc115; AUTHREQ-009 GRANTED @ aacdb8a2b28100bf3532272cc3480bdf82a8f8a9 blob 05a88081742327ba6153c7e29ae46aa1e7af4e54, applied and verified at 7bd3f2d7f8d6e4ce51282f2cf55795afc90ae74f",
+  "control_revision": "7bd3f2d7f8d6e4ce51282f2cf55795afc90ae74f",
+  "subject": "MERGED / EXACT READBACK PASS. One guarded squash of PR #1, closed and merged by KhaosMagnus 2026-12-18T08:12:58Z. Main actual 29fe93a8783dbf5b0539650fc3cf4fd3765f4320 sole parent 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb, tree exact 8d178111845c062db7fc80412e86c55145db7af0, 17/17 path-mode-blob and 15/15 actual SHA-256 manifest inputs verified; protocol digest 57d6f4c2f3afaac4d40248bebd9218f623244a268a236f8242ee31062ce7cc65. Release/dev/control refs unchanged; 3 rulesets unchanged. Only add-only authorized ACK/report artifact records. No tags/release, pilot, approvals, policy/access or other product changes. No physical identity or concurrency guarantees.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/88873da533de9c720a989e4ddcd8f80c851e6733/PCM-REL-004-INT-002/results/REPORT.md",
+      "revision": "88873da533de9c720a989e4ddcd8f80c851e6733",
+      "sha256": "4c821aaadf99ffc450472c3c4ed19014583e9603b16754304dd4df1803f52eb2",
+      "bytes": 6472,
+      "classification": "PUBLIC_CLEARED"
+    },
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/ca2fa0668d0a7b85b309db37c531033880f9b195/PCM-REL-004-INT-002/ack/ACK_ENVELOPE.json",
+      "revision": "ca2fa0668d0a7b85b309db37c531033880f9b195",
+      "sha256": "b23d6dc870e73b50bc3cf69b5f8a37dc5724b77e6595db9b83f1d895d64a5ce2",
+      "bytes": 2385,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-003 independently verify integration outcome and reconcile authoritative registers; B tag/release and C pilot remain not granted."
+}

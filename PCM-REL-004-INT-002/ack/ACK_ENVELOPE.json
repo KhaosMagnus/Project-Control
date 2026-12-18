@@ -1,0 +1,29 @@
+{
+  "transfer_id": "PCM-REL-004-INT-002-T02",
+  "kind": "ACK",
+  "reply_to": "PCM-REL-004-INT-002-T01",
+  "source": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-INT-001",
+    "role": "INTEGRATION_EXECUTOR"
+  },
+  "target": {
+    "project": "PROJECT_CONTROL_MASTER",
+    "instance": "PCM-003",
+    "role": "CONTROL_COORDINATOR"
+  },
+  "assignment_id": "PCM-REL-004-INT-002",
+  "authority_ref": "AUTHREQ-008 A GRANTED @ 7e79237d38a5110f244bf6e9f135ca9dd385d565 blob 0bf9dae91297f1b8c03db6d13f4d1016f1fcc115; AUTHREQ-009 GRANTED @ aacdb8a2b28100bf3532272cc3480bdf82a8f8a9 blob 05a88081742327ba6153c7e29ae46aa1e7af4e54, applied and verified at 7bd3f2d7f8d6e4ce51282f2cf55795afc90ae74f",
+  "control_revision": "7bd3f2d7f8d6e4ce51282f2cf55795afc90ae74f",
+  "subject": "ACK verified T01 and immutable handoff (blob dd888c1cb3b33854a1b6210d71dc4ddc7a584357, SHA-256 and bytes exact). Owner ACCEPT and independent QA PASS verified at original exact sources. Live control 7bd3f2d7f8d6e4ce51282f2cf55795afc90ae74f, main 6d6f3639bc0cb84bc76845ad66f859e3fa1117bb, release/bootstrap-v2.0.0 7d7365d93a396aa2cd10b5941da4149d8a3f6de5, candidate tree 8d178111845c062db7fc80412e86c55145db7af0, dev/portable 3c57bde293d4805cd296484a8854541ec49ba477, previous artifact ref 1d76d78fb0ee32c452767670f49bdddefd65e844. PR #1 OPEN/CLEAN mergeable true, exact base/head, 17/17 paths/blobs match candidate regular mode 100644. R-MAIN 27709862 active, required PR / approvals count 0 / squash-rebase / no bypass; other protection rules intact. No new QA, PR, approval, ruleset/access changes, tags/release, pilot or other writes. Functional separation declared; no physical independence or concurrency guarantees. No merge attempted before ACK.",
+  "artifacts": [
+    {
+      "locator": "https://github.com/KhaosMagnus/Project-Control/blob/7bd3f2d7f8d6e4ce51282f2cf55795afc90ae74f/handoffs/PCM-REL-004-INT-002_PCM-INT-001_PR1_RESUME_2026-12-18.md",
+      "revision": "7bd3f2d7f8d6e4ce51282f2cf55795afc90ae74f",
+      "sha256": "a11ac5a329d3d33b79d8cf2d351042608c2fefb6b9a16c2f7a55e5c27b6b72f1",
+      "bytes": 2447,
+      "classification": "PUBLIC_CLEARED"
+    }
+  ],
+  "next_action": "PCM-INT-001 after durable ACK readback: verify fresh rules, exact pins, protected refs, PR clean and guard; execute one authorized squash merge or stop, verify actual result and return evidence to PCM-003."
+}

@@ -289,3 +289,10 @@ PCM-PILOT-001 bounded synthetic rehearsal P01–P07 PASS, evidence read back 4/4
 ## PCM-GOV-AUTHREQ-INC-001 — OPEN / AUTHREQ-008 B/C attribution clarification — 2026-12-18
 
 Owner challenged ambiguous browser authorization request. Existing pinned Bootstrap template has eleven required request fields and protocol requires exact authority/STOP ambiguity. Historical R2 AR-T08 anticipated the behavior (historical proposed, no implied adoption). Confirmed application nonconformity; no demonstrated product content defect. Prior B/C record preserved, its collective interpretation requires clarification. B unexecuted and blocked (authority clarification and publication capability), no tag or release observed; C completed synthetic execution preserved, historical intent pending clarification, no replay; A separate integrated closure unchanged. [Incident](../operations/PCM-GOV-AUTHREQ-INC-001_OWNER_OBSERVATION_AND_RECONCILIATION_2026-12-18.md); [explicit clarification](../proposals/PCM-003-AUTHREQ-008_BC_CLARIFICATION_001_2026-12-18.md). No new release or product authority and no automatic policy adoption.
+
+
+---
+
+## PCM-003-AUTHREQ-008-CLAR-001 — DECIDED — 2026-12-18
+
+Owner explicit separate response B GRANTED / C CONFIRM PRIOR INTENT. B exact stable release/tag on pinned main, conditional on permitted publication interface, no other effects; GRANTED / NOT EXECUTED as of preflight, environment blocker remains. C historical intent confirmed, existing bounded completed simulation and original evidence preserved, no replay. A integrated and closed unchanged. Authority-attribution clarification resolved; incident application finding and proposed targeted evaluation remain recorded; no new product work authorized. [Owner decision](../decisions/PCM-003-AUTHREQ-008-CLAR-001_OWNER_DECISION_2026-12-18.md).

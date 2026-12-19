@@ -386,3 +386,10 @@ Owner challenged ambiguous browser authorization request. Existing pinned Bootst
 ## PCM-003-AUTHREQ-008-CLAR-001 — DECIDED — 2026-12-18
 
 Owner explicit separate response B GRANTED / C CONFIRM PRIOR INTENT. B exact stable release/tag on pinned main, conditional on permitted publication interface, no other effects; GRANTED / NOT EXECUTED as of preflight, environment blocker remains. C historical intent confirmed, existing bounded completed simulation and original evidence preserved, no replay. A integrated and closed unchanged. Authority-attribution clarification resolved; incident application finding and proposed targeted evaluation remain recorded; no new product work authorized. [Owner decision](decisions/PCM-003-AUTHREQ-008-CLAR-001_OWNER_DECISION_2026-12-18.md).
+
+
+---
+
+## AUTHREQ-008 B VERIFIED_COMPLETE / CLOSED — 2026-12-18
+
+Bootstrap v2.0.0 stable release published and read back at https://github.com/KhaosMagnus/Project-Control/releases/tag/v2.0.0; release ID 488818244, tag direct commit 29fe93a8783dbf5b0539650fc3cf4fd3765f4320, tree 8d178111845c062db7fc80412e86c55145db7af0, title Project Control Bootstrap v2.0.0, draft=false, prerelease=false, assets=[] (native archives), GitHub immutable=false (no enforced release immutability claim; no settings changed). All protected/product refs unchanged. A integrated and C bounded simulation closed; B publication scope consumed. No actual adopter, no further release or product changes authorized. [Publication receipt](operations/PCM-REL-004_B_RELEASE_V2_0_0_PUBLICATION_RECEIPT_2026-12-18.md). Proposed next single real adopter pilot subject to separate scoped authority; incident regression remains proposed only.
